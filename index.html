@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Perpustakaan Fiqah Syafie</title>
+<meta name="description" content="Senarai kitab fiqah mazhab Syafie dan pembaca PDF luar talian.">
+<meta name="theme-color" content="#f2df9f" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1d1a12" media="(prefers-color-scheme: dark)">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="utama">
+  <header>
+    <h1>Perpustakaan Fiqah Syafie</h1>
+    <nav aria-label="Bahagian">
+      <a href="#katalog">Katalog</a>
+      <a href="#pdf">PDF saya <span id="bil-pdf"></span></a>
+    </nav>
+  </header>
+  <main>
+    <section id="v-katalog">
+      <input type="search" id="cari" placeholder="Cari kitab atau pengarang" aria-label="Cari kitab atau pengarang" autocomplete="off">
+      <div id="tapis" role="group" aria-label="Tapis ikut tahap"></div>
+      <p id="kiraan" role="status"></p>
+      <ul id="senarai" class="grid"></ul>
+    </section>
+    <section id="v-pdf" hidden>
+      <button id="import" class="utama">Simpan PDF saya</button>
+      <p class="kecil">PDF disimpan dalam peranti ini sahaja dan boleh dibaca tanpa Internet. Ia hilang jika data pelayar dipadam, jadi simpan fail asal.</p>
+      <ul id="senarai-pdf" class="grid"></ul>
+    </section>
+  </main>
+</div>
+<div id="pembaca" hidden>
+  <div class="bar">
+    <button id="tutup" aria-label="Tutup pembaca">✕</button>
+    <span id="tajuk"></span>
+  </div>
+  <div id="kanvas-kotak" tabindex="0"><canvas id="kanvas"></canvas><p id="status-pdf" role="status"></p></div>
+  <div class="bar bawah">
+    <button id="sebelum" aria-label="Muka surat sebelum">‹</button>
+    <label><input id="ms" type="number" inputmode="numeric" min="1" aria-label="Muka surat"> / <span id="jumlah">–</span></label>
+    <button id="selepas" aria-label="Muka surat selepas">›</button>
+    <span class="ruang"></span>
+    <button id="zum-kurang" aria-label="Zum keluar">−</button>
+    <button id="zum-asal" aria-label="Muat lebar skrin">100%</button>
+    <button id="zum-tambah" aria-label="Zum masuk">+</button>
+  </div>
+</div>
+<input type="file" id="fail" accept="application/pdf,.pdf" multiple hidden>
+<div id="mesej" role="alert" hidden></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+# Perpustakaan Fiqah Syafie
+
+PWA senarai kitab fiqah mazhab Syafie dengan pembaca PDF luar talian. HTML/CSS/JS biasa, tanpa langkah binaan.
+
+- Cuba setempat: `python3 -m http.server`, kemudian buka `http://localhost:8000`.
+- Data: `books.json`. `hak`: `L` cetakan lama, `?` semak edisi, `C` hak cipta (tiada pautan archive.org). `archive`: ID archive.org atau `null`. `semakId`: pautan perlu disahkan.
+- Repo ini tidak mengandungi PDF. PDF pengguna kekal dalam IndexedDB peranti.
+- pdf.js 4.10.38 (Apache-2.0) disimpan dalam `vendor/pdfjs`. Naikkan `VERSI` dalam `sw.js` jika ia dikemas kini.
+
+## Deploy
+
+Settings → Pages → Source: **GitHub Actions**. Setiap push ke cawangan utama akan diterbitkan.

@@ -1,0 +1,45 @@
+/* Kertas kitab kuning, dakwat hitam, tajuk dakwat merah */
+:root{color-scheme:light dark;--latar:#f2df9f;--kertas:#fbf1cd;--dakwat:#2b2215;--pudar:#665533;--merah:#9c2116;--garis:#cfb670;--atas-merah:#fff6dc}
+@media (prefers-color-scheme:dark){:root{--latar:#1d1a12;--kertas:#29241a;--dakwat:#f0e4c3;--pudar:#b9a981;--merah:#f0907f;--garis:#4d442f;--atas-merah:#2a0d08}}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--latar);color:var(--dakwat);font:1rem/1.5 system-ui,sans-serif}
+#utama{max-width:68rem;margin:auto;padding:0 max(1rem,env(safe-area-inset-right)) calc(2rem + env(safe-area-inset-bottom)) max(1rem,env(safe-area-inset-left))}
+header{padding-top:calc(1.25rem + env(safe-area-inset-top))}
+h1{font:700 1.6rem/1.2 Georgia,"Noto Serif",serif;margin:0 0 .75rem;text-wrap:balance}
+nav{display:flex;border-bottom:2px solid var(--merah);margin-bottom:1rem}
+nav a{padding:.65rem 1rem;color:inherit;text-decoration:none;font-weight:600}
+nav a[aria-current]{background:var(--merah);color:var(--atas-merah)}
+button,.butang{font-family:inherit;font-size:.95rem;font-weight:600;line-height:1.2;min-height:44px;padding:.55rem .9rem;border:1px solid var(--garis);border-radius:4px;background:transparent;color:inherit;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+.utama,button[aria-pressed=true]{background:var(--merah);border-color:var(--merah);color:var(--atas-merah)}
+button:disabled{opacity:.4;cursor:default}
+:focus-visible{outline:3px solid var(--merah);outline-offset:2px}
+input{font:inherit;color:inherit;background:var(--kertas);border:1px solid var(--garis);border-radius:4px;min-height:44px}
+#cari{width:100%;padding:.5rem .8rem}
+#tapis{display:flex;flex-wrap:wrap;gap:.4rem;margin:.75rem 0}
+#kiraan,.kecil{color:var(--pudar);font-size:.9rem;margin:.5rem 0 .75rem;max-width:65ch}
+.grid{list-style:none;margin:0;padding:0;display:grid;gap:.75rem;grid-template-columns:repeat(auto-fill,minmax(min(100%,19rem),1fr))}
+.kad{background:var(--kertas);border:1px solid var(--garis);border-radius:4px;padding:1rem;display:flex;flex-direction:column;overflow-wrap:anywhere}
+.arab{font:1.6rem/1.7 "Noto Naskh Arabic","Geeza Pro","Traditional Arabic","Amiri",serif;color:var(--merah);margin:0}
+.kad h2{font:700 1.12rem/1.3 Georgia,"Noto Serif",serif;margin:.25rem 0 .1rem}
+.kad p{margin:0}
+.pengarang{color:var(--pudar);font-size:.92rem}
+.label{display:flex;flex-wrap:wrap;gap:.35rem;margin:.6rem 0 .8rem!important;font-size:.8rem}
+.label span{border:1px solid var(--garis);border-radius:3px;padding:.1rem .45rem}
+.label .hak{border-color:currentColor;font-weight:600}
+.tindakan{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:auto}
+#pembaca{position:fixed;inset:0;display:flex;flex-direction:column;background:var(--latar)}
+.bar{display:flex;align-items:center;gap:.4rem;padding:.35rem .5rem;background:var(--kertas);border-bottom:1px solid var(--garis);padding-top:calc(.35rem + env(safe-area-inset-top))}
+.bar.bawah{border:0;border-top:1px solid var(--garis);padding:.35rem .5rem calc(.35rem + env(safe-area-inset-bottom))}
+.bar button{min-width:44px;padding:.3rem;font-size:1.1rem}
+#zum-asal{font-size:.85rem;min-width:52px}
+.bar label{white-space:nowrap;font-variant-numeric:tabular-nums}
+#ms{width:3.6rem;text-align:center;appearance:textfield;-moz-appearance:textfield}
+#ms::-webkit-inner-spin-button{display:none}
+.ruang{flex:1}
+#tajuk{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:600}
+#kanvas-kotak{flex:1;min-height:0;overflow:auto;outline-offset:-3px}
+#kanvas{display:block;margin:auto;background:#fff}
+#status-pdf{text-align:center;padding:0 1rem}
+#status-pdf:empty{display:none}
+#mesej{position:fixed;left:1rem;right:1rem;bottom:calc(4.5rem + env(safe-area-inset-bottom));max-width:30rem;margin:auto;background:var(--dakwat);color:var(--latar);padding:.8rem 1rem;border-radius:4px}

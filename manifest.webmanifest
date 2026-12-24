@@ -1,0 +1,17 @@
+{
+  "name": "Perpustakaan Fiqah Syafie",
+  "short_name": "Fiqah Syafie",
+  "description": "Senarai kitab fiqah mazhab Syafie dan pembaca PDF luar talian.",
+  "lang": "ms",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f2df9f",
+  "theme_color": "#f2df9f",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

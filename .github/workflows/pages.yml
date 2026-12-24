@@ -1,0 +1,34 @@
+name: Deploy ke GitHub Pages
+on:
+  push:
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages-${{ github.ref }}
+jobs:
+  deploy:
+    # Hanya cawangan utama (default) repo diterbitkan
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - name: Pastikan tiada PDF dan books.json sah
+        run: |
+          test -z "$(git ls-files | grep -i '\.pdf$')"
+          jq -e 'all(.[]; .hak != "C" or .archive == null)' books.json
+      - name: Sediakan fail laman
+        run: |
+          mkdir _site
+          cp -r index.html style.css app.js db.js reader.js sw.js books.json manifest.webmanifest icons vendor _site/
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+      - id: deploy
+        uses: actions/deploy-pages@v5
