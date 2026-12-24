@@ -1,0 +1,1142 @@
+{
+ "id": "matan-abi-syuja",
+ "nama": "Matan Abi Syuja'",
+ "arab": "متن أبي شجاع (الغاية والتقريب)",
+ "pengarang": "Abu Syuja' Ahmad bin al-Husain al-Asfahani",
+ "disemak": false,
+ "sumber": "Teks Arab disusun semula dan dibandingkan dengan teks imbasan matan di tepi halaman Fath al-Qarib (Ibn Qasim), cetakan al-Halabi, serta Tausyih 'ala Ibn Qasim (Nawawi al-Jawi). Nota khilaf dirujuk kepada dua syarah itu pada fasal yang sama. Terjemahan dan huraian ialah tulisan asal aplikasi ini.",
+ "bab": [
+  {
+   "nama": "Mukadimah",
+   "arab": "مقدمة",
+   "fasal": [
+    {
+     "n": 1,
+     "tajuk": "Tujuan kitab",
+     "arab": "الحمد لله رب العالمين وصلى الله على سيدنا محمد النبي وآله الطاهرين وصحابته أجمعين. قال القاضي أبو شجاع أحمد بن الحسين بن أحمد الأصفهاني رضي الله تعالى عنه: سألني بعض الأصدقاء حفظهم الله تعالى أن أعمل مختصرا في الفقه على مذهب الإمام الشافعي رحمة الله تعالى عليه ورضوانه في غاية الاختصار ونهاية الإيجاز يقرب على المتعلم درسه ويسهل على المبتدئ حفظه وأن أكثر فيه من التقسيمات وحصر الخصال، فأجبته إلى ذلك طالبا للثواب راغبا إلى الله سبحانه وتعالى في التوفيق للصواب إنه على ما يشاء قدير وبعباده لطيف خبير.",
+     "terjemahan": "Segala puji bagi Allah, Tuhan sekalian alam. Semoga Allah berselawat ke atas penghulu kami Nabi Muhammad, keluarganya yang suci dan sekalian sahabatnya. Al-Qadi Abu Syuja' Ahmad bin al-Husain bin Ahmad al-Asfahani berkata: Sebahagian sahabat meminta saya menyusun sebuah ringkasan fiqh menurut mazhab Imam al-Syafi'i, sangat ringkas dan padat, supaya mudah dipelajari oleh penuntut dan mudah dihafal oleh orang yang baru bermula, serta memperbanyak pembahagian dan penghitungan perkara di dalamnya. Saya memenuhi permintaan itu kerana mengharapkan pahala dan memohon taufik Allah kepada yang benar. Sesungguhnya Dia Maha Berkuasa atas apa yang dikehendaki-Nya, Maha Lembut lagi Maha Mengetahui akan hamba-hamba-Nya.",
+     "huraian": "Kitab ini disusun untuk dihafal. Sebab itu hampir setiap fasal dimulakan dengan bilangan, seperti \"enam perkara\" atau \"tiga syarat\". Kadang-kadang matan menggabungkan dua butiran dalam satu kiraan, jadi jumlahnya boleh nampak berbeza jika dihitung satu-satu."
+    }
+   ]
+  },
+  {
+   "nama": "Kitab Bersuci",
+   "arab": "كتاب الطهارة",
+   "fasal": [
+    {
+     "n": 2,
+     "tajuk": "Jenis-jenis air",
+     "arab": "المياه التي يجوز التطهير بها سبع مياه: ماء السماء وماء البحر وماء النهر وماء البئر وماء العين وماء الثلج وماء البرد. ثم المياه على أربعة أقسام: طاهر مطهر غير مكروه استعماله وهو الماء المطلق، وطاهر مطهر مكروه استعماله وهو الماء المشمس، وطاهر غير مطهر لغيره وهو الماء المستعمل والمتغير بما خالطه من الطاهرات، وماء نجس وهو الذي حلت فيه نجاسة وهو دون القلتين أو كان قلتين فتغير. والقلتان خمسمائة رطل بالبغدادي تقريبا في الأصح.",
+     "terjemahan": "Air yang harus digunakan untuk bersuci ada tujuh: air hujan, air laut, air sungai, air perigi, air mata air, air salji dan air embun beku (hujan batu). Air pula terbahagi kepada empat: (1) suci lagi menyucikan dan tidak makruh digunakan, iaitu air mutlak; (2) suci lagi menyucikan tetapi makruh digunakan, iaitu air musyammas (yang dipanaskan matahari); (3) suci tetapi tidak menyucikan yang lain, iaitu air musta'mal dan air yang berubah kerana bercampur dengan benda suci; (4) air najis, iaitu air yang dimasuki najis sedangkan ia kurang daripada dua kolah, atau cukup dua kolah lalu berubah. Dua kolah ialah kira-kira lima ratus ratl Baghdad menurut pendapat yang asah.",
+     "huraian": "Air mutlak ialah air yang disebut \"air\" tanpa sebarang ikatan tetap. Air musta'mal ialah air sedikit yang telah digunakan untuk mengangkat hadas atau menghilangkan najis. Dua kolah menjadi sempadan antara air sedikit dengan air banyak."
+    },
+    {
+     "n": 3,
+     "tajuk": "Kulit dan tulang bangkai",
+     "arab": "وجلود الميتة تطهر بالدباغ إلا جلد الكلب والخنزير وما تولد منهما أو من أحدهما، وعظم الميتة وشعرها نجس إلا الآدمي.",
+     "terjemahan": "Kulit bangkai menjadi suci dengan disamak, kecuali kulit anjing, babi dan yang lahir daripada kedua-duanya atau salah satunya. Tulang dan bulu bangkai adalah najis, kecuali manusia.",
+     "huraian": "Samak menghilangkan sisa pada kulit yang boleh membusukkannya. Bangkai di sini ialah haiwan yang mati tanpa sembelihan syarak."
+    },
+    {
+     "n": 4,
+     "tajuk": "Bekas emas dan perak",
+     "arab": "ولا يجوز استعمال أواني الذهب والفضة، ويجوز استعمال غيرهما من الأواني.",
+     "terjemahan": "Tidak harus menggunakan bekas emas dan perak. Harus menggunakan bekas selain kedua-duanya.",
+     "huraian": "Larangan ini meliputi lelaki dan perempuan, dan berbeza daripada hukum perhiasan yang disebut dalam fasal pakaian."
+    },
+    {
+     "n": 5,
+     "tajuk": "Bersiwak",
+     "arab": "والسواك مستحب في كل حال إلا بعد الزوال للصائم، وهو في ثلاثة مواضع أشد استحبابا: عند تغير الفم من أزم وغيره وعند القيام من النوم وعند القيام إلى الصلاة.",
+     "terjemahan": "Bersiwak disunatkan pada setiap keadaan kecuali selepas gelincir matahari bagi orang yang berpuasa. Ia lebih dituntut pada tiga tempat: ketika bau mulut berubah kerana lama diam atau sebab lain, ketika bangun tidur, dan ketika hendak mendirikan solat.",
+     "huraian": "Siwak ialah menggosok gigi dan sekitarnya dengan benda kesat yang suci. Kayu arak ialah contoh yang masyhur."
+    },
+    {
+     "n": 6,
+     "tajuk": "Fardu dan sunat wuduk",
+     "arab": "وفروض الوضوء ستة أشياء: النية عند غسل الوجه وغسل الوجه وغسل اليدين إلى المرفقين ومسح بعض الرأس وغسل الرجلين إلى الكعبين والترتيب على ما ذكرناه. وسننه عشرة أشياء: التسمية وغسل الكفين قبل إدخالهما الإناء والمضمضة والاستنشاق ومسح جميع الرأس ومسح الأذنين ظاهرهما وباطنهما بماء جديد وتخليل اللحية الكثة وتخليل أصابع اليدين والرجلين وتقديم اليمنى على اليسرى والطهارة ثلاثا ثلاثا والموالاة.",
+     "terjemahan": "Fardu wuduk ada enam: niat ketika membasuh muka, membasuh muka, membasuh dua tangan hingga ke siku, menyapu sebahagian kepala, membasuh dua kaki hingga ke buku lali, dan tertib seperti yang disebutkan. Sunatnya ada sepuluh: membaca basmalah, membasuh dua tapak tangan sebelum memasukkannya ke dalam bekas, berkumur, memasukkan air ke hidung, menyapu seluruh kepala, menyapu dua telinga luar dan dalam dengan air yang baru, menyelati janggut yang tebal, menyelati jari tangan dan kaki, mendahulukan yang kanan daripada yang kiri, bersuci tiga kali tiga kali, dan berturut-turut (muwalat).",
+     "huraian": "Fardu ialah bahagian yang wuduk tidak sah tanpanya. Tertib bermaksud mengikut susunan; muwalat bermaksud anggota berikutnya dibasuh sebelum anggota terdahulu kering."
+    },
+    {
+     "n": 7,
+     "tajuk": "Istinjak dan adab buang air",
+     "arab": "والاستنجاء واجب من البول والغائط، والأفضل أن يستنجي بالأحجار ثم يتبعها بالماء، ويجوز أن يقتصر على الماء أو على ثلاثة أحجار ينقي بهن المحل، فإذا أراد الاقتصار على أحدهما فالماء أفضل. ويجتنب استقبال القبلة واستدبارها في الصحراء، ويجتنب البول والغائط في الماء الراكد وتحت الشجرة المثمرة وفي الطريق والظل والثقب، ولا يتكلم على البول والغائط، ولا يستقبل الشمس والقمر ولا يستدبرهما.",
+     "terjemahan": "Istinjak wajib selepas kencing dan berak. Yang afdal ialah beristinjak dengan batu kemudian diikuti dengan air. Harus memadai dengan air sahaja, atau dengan tiga biji batu yang membersihkan tempat itu. Jika hendak memadai dengan salah satu, air lebih afdal. Hendaklah dielakkan menghadap dan membelakangi kiblat di tanah lapang, dan dielakkan membuang air di dalam air yang tenang, di bawah pokok berbuah, di jalan, di tempat berteduh dan di dalam lubang. Jangan bercakap ketika membuang air, dan jangan menghadap atau membelakangi matahari dan bulan.",
+     "huraian": "Istinjak ialah membersihkan kesan najis yang keluar dari kemaluan atau dubur. \"Batu\" merangkumi benda lain yang kering, suci, dapat menanggalkan najis dan tidak dimuliakan."
+    },
+    {
+     "n": 8,
+     "tajuk": "Perkara yang membatalkan wuduk",
+     "arab": "والذي ينقض الوضوء ستة أشياء: ما خرج من السبيلين والنوم على غير هيئة المتمكن وزوال العقل بسكر أو مرض ولمس الرجل المرأة الأجنبية من غير حائل ومس فرج الآدمي بباطن الكف ومس حلقة دبره على الجديد.",
+     "terjemahan": "Yang membatalkan wuduk ada enam: sesuatu yang keluar dari dua jalan (kemaluan dan dubur), tidur dalam keadaan punggung tidak tetap, hilang akal kerana mabuk atau sakit, lelaki menyentuh perempuan ajnabi tanpa lapik, menyentuh kemaluan manusia dengan perut tapak tangan, dan menyentuh lingkaran duburnya menurut qaul jadid.",
+     "huraian": "Ajnabi di sini ialah orang yang bukan mahram. Qaul jadid ialah pendapat Imam al-Syafi'i yang baharu, selepas berpindah ke Mesir."
+    },
+    {
+     "n": 9,
+     "tajuk": "Perkara yang mewajibkan mandi",
+     "arab": "والذي يوجب الغسل ستة أشياء: ثلاثة تشترك فيها الرجال والنساء وهي التقاء الختانين وإنزال المني والموت، وثلاثة تختص بها النساء وهي الحيض والنفاس والولادة.",
+     "terjemahan": "Yang mewajibkan mandi ada enam. Tiga dikongsi oleh lelaki dan perempuan: bertemu dua khitan (persetubuhan), keluar mani dan mati. Tiga khusus bagi perempuan: haid, nifas dan wiladah (bersalin).",
+     "huraian": "Bertemu dua khitan mewajibkan mandi walaupun mani tidak keluar."
+    },
+    {
+     "n": 10,
+     "tajuk": "Fardu dan sunat mandi",
+     "arab": "وفرائض الغسل ثلاثة أشياء: النية وإزالة النجاسة إن كانت على بدنه وإيصال الماء إلى جميع الشعر والبشرة. وسننه خمسة أشياء: التسمية والوضوء قبله وإمرار اليد على الجسد والموالاة وتقديم اليمنى على اليسرى.",
+     "terjemahan": "Fardu mandi ada tiga: niat, menghilangkan najis jika ada pada badan, dan menyampaikan air ke seluruh rambut dan kulit. Sunatnya ada lima: membaca basmalah, berwuduk sebelumnya, menggosok badan dengan tangan, muwalat, dan mendahulukan yang kanan daripada yang kiri.",
+     "huraian": "Pastikan air sampai ke celah rambut dan lipatan kulit."
+    },
+    {
+     "n": 11,
+     "tajuk": "Mandi-mandi sunat",
+     "arab": "والاغتسالات المسنونة سبعة عشر غسلا: غسل الجمعة والعيدين والاستسقاء والخسوف والكسوف والغسل من غسل الميت والكافر إذا أسلم والمجنون والمغمى عليه إذا أفاقا والغسل عند الإحرام ولدخول مكة وللوقوف بعرفة وللمبيت بمزدلفة ولرمي الجمار الثلاث وللطواف وللسعي ولدخول مدينة رسول الله صلى الله عليه وسلم.",
+     "terjemahan": "Mandi sunat ada tujuh belas: mandi Jumaat, dua hari raya, istisqa' (minta hujan), gerhana bulan, gerhana matahari, mandi selepas memandikan mayat, orang kafir apabila memeluk Islam, orang gila dan orang pengsan apabila sedar, mandi ketika hendak berihram, memasuki Makkah, wukuf di Arafah, bermalam di Muzdalifah, melontar tiga jamrah, tawaf, sai, dan memasuki Madinah, kota Rasulullah SAW.",
+     "huraian": "Orang yang memeluk Islam wajib mandi, bukan sekadar sunat, jika sebelumnya ada sebab yang mewajibkan mandi seperti janabah."
+    },
+    {
+     "n": 12,
+     "tajuk": "Menyapu khuf",
+     "arab": "والمسح على الخفين جائز بثلاثة شرائط: أن يبتدئ لبسهما بعد كمال الطهارة وأن يكونا ساترين لمحل غسل الفرض من القدمين وأن يكونا مما يمكن تتابع المشي عليهما. ويمسح المقيم يوما وليلة والمسافر ثلاثة أيام بلياليهن، وابتداء المدة من حين يحدث بعد لبس الخفين، فإن مسح في الحضر ثم سافر أو مسح في السفر ثم أقام أتم مسح مقيم. ويبطل المسح بثلاثة أشياء: بخلعهما وانقضاء المدة وما يوجب الغسل.",
+     "terjemahan": "Menyapu dua khuf diharuskan dengan tiga syarat: dipakai selepas sempurna bersuci, menutup bahagian kaki yang wajib dibasuh, dan boleh dipakai berjalan berterusan. Orang yang bermukim menyapu selama sehari semalam, dan musafir tiga hari tiga malam. Tempoh bermula daripada waktu berhadas selepas memakai khuf. Jika menyapu ketika bermukim kemudian bermusafir, atau menyapu ketika musafir kemudian bermukim, dia menyempurnakan tempoh orang bermukim. Sapuan terbatal dengan tiga perkara: menanggalkan khuf, tamat tempoh, dan perkara yang mewajibkan mandi.",
+     "huraian": "Khuf ialah kasut yang menutup kaki hingga ke buku lali. Menyapunya menggantikan basuhan kaki dalam wuduk sahaja, bukan dalam mandi wajib."
+    },
+    {
+     "n": 13,
+     "tajuk": "Tayamum",
+     "arab": "وشرائط التيمم خمسة أشياء: وجود العذر بسفر أو مرض ودخول وقت الصلاة وطلب الماء وتعذر استعماله وإعوازه بعد الطلب والتراب الطاهر الذي له غبار فإن خالطه جص أو رمل لم يجز. وفرائضه أربعة أشياء: النية ومسح الوجه ومسح اليدين مع المرفقين والترتيب. وسننه ثلاثة أشياء: التسمية وتقديم اليمنى على اليسرى والموالاة. والذي يبطل التيمم ثلاثة أشياء: ما أبطل الوضوء ورؤية الماء في غير وقت الصلاة والردة. وصاحب الجبائر يمسح عليها ويتيمم ويصلي ولا إعادة عليه إن كان وضعها على طهر. ويتيمم لكل فريضة ويصلي بتيمم واحد ما شاء من النوافل.",
+     "terjemahan": "Syarat tayamum ada lima: ada uzur sama ada musafir atau sakit, masuk waktu solat, mencari air, tidak dapat menggunakannya dan ketiadaannya selepas dicari, serta tanah suci yang berdebu; jika bercampur kapur atau pasir, tidak memadai. Fardunya ada empat: niat, menyapu muka, menyapu dua tangan hingga siku, dan tertib. Sunatnya ada tiga: basmalah, mendahulukan kanan daripada kiri, dan muwalat. Yang membatalkannya ada tiga: perkara yang membatalkan wuduk, melihat air di luar waktu solat, dan murtad. Orang yang memakai balutan (jabirah) menyapu di atasnya, bertayamum dan bersolat, dan tidak wajib mengulang jika balutan dipasang ketika suci. Hendaklah bertayamum bagi setiap solat fardu, dan boleh bersolat sunat seberapa banyak dengan satu tayamum.",
+     "huraian": "\"Di luar waktu solat\" bermaksud ketika tidak sedang bersolat. Hukum balutan mempunyai perincian mengikut anggota dan keadaan; rujuk guru bagi kes sebenar."
+    },
+    {
+     "n": 14,
+     "tajuk": "Najis dan cara menyucikannya",
+     "arab": "وكل مائع خرج من السبيلين نجس إلا المني، وغسل جميع الأبوال والأرواث واجب إلا بول الصبي الذي لم يأكل الطعام فإنه يطهر برش الماء عليه، ولا يعفى عن شيء من النجاسات إلا اليسير من الدم والقيح وما لا نفس له سائلة إذا وقع في الإناء ومات فيه فإنه لا ينجسه. والحيوان كله طاهر إلا الكلب والخنزير وما تولد منهما أو من أحدهما، والميتة كلها نجسة إلا السمك والجراد والآدمي. ويغسل الإناء من ولوغ الكلب والخنزير سبع مرات إحداهن بالتراب، ويغسل من سائر النجاسات مرة تأتي عليه والثلاثة أفضل. وإذا تخللت الخمرة بنفسها طهرت وإن خللت بطرح شيء فيها لم تطهر.",
+     "terjemahan": "Setiap cecair yang keluar dari dua jalan adalah najis kecuali mani. Membasuh semua jenis kencing dan tahi adalah wajib, kecuali kencing kanak-kanak lelaki yang belum makan makanan; ia suci dengan direnjis air. Tiada najis yang dimaafkan melainkan sedikit darah dan nanah, serta haiwan yang tiada darah mengalir apabila jatuh dan mati di dalam bekas; ia tidak menajiskannya. Semua haiwan adalah suci kecuali anjing, babi dan yang lahir daripada kedua-duanya atau salah satunya. Semua bangkai adalah najis kecuali ikan, belalang dan manusia. Bekas yang dijilat anjing atau babi dibasuh tujuh kali, salah satunya dengan tanah. Najis lain dibasuh sekali yang meratainya, dan tiga kali lebih afdal. Apabila arak menjadi cuka dengan sendirinya, ia suci; jika dicukakan dengan memasukkan sesuatu, ia tidak suci.",
+     "huraian": "Tujuh basuhan dengan satu campuran tanah ialah cara menyucikan najis mughallazah (berat). Kencing bayi lelaki yang belum makan selain susu ialah najis mukhaffafah (ringan)."
+    },
+    {
+     "n": 15,
+     "tajuk": "Haid, nifas dan istihadah",
+     "arab": "ويخرج من الفرج ثلاثة دماء: دم الحيض والنفاس والاستحاضة. فالحيض هو الدم الخارج من فرج المرأة على سبيل الصحة من غير سبب الولادة ولونه أسود محتدم لذاع. والنفاس هو الدم الخارج عقب الولادة. والاستحاضة هو الدم الخارج في غير أيام الحيض والنفاس. وأقل الحيض يوم وليلة وأكثره خمسة عشر يوما وغالبه ست أو سبع. وأقل النفاس لحظة وأكثره ستون يوما وغالبه أربعون يوما. وأقل الطهر بين الحيضتين خمسة عشر يوما ولا حد لأكثره. وأقل زمن تحيض فيه المرأة تسع سنين. وأقل الحمل ستة أشهر وأكثره أربع سنين وغالبه تسعة أشهر.",
+     "terjemahan": "Darah yang keluar dari faraj ada tiga: haid, nifas dan istihadah. Haid ialah darah yang keluar dari faraj perempuan dalam keadaan sihat, bukan kerana bersalin; warnanya hitam, panas dan pedih. Nifas ialah darah yang keluar selepas bersalin. Istihadah ialah darah yang keluar di luar hari haid dan nifas. Haid sekurang-kurangnya sehari semalam, selama-lamanya lima belas hari, dan kebiasaannya enam atau tujuh hari. Nifas sekurang-kurangnya sekejap, selama-lamanya enam puluh hari, dan kebiasaannya empat puluh hari. Suci antara dua haid sekurang-kurangnya lima belas hari, dan tiada had paling lama. Umur paling awal perempuan didatangi haid ialah sembilan tahun. Kandungan sekurang-kurangnya enam bulan, selama-lamanya empat tahun, dan kebiasaannya sembilan bulan.",
+     "huraian": "Umur sembilan tahun dikira menurut tahun qamariah. Angka tempoh kandungan ialah ketetapan fiqh klasik berdasarkan pemerhatian ulama; untuk urusan perubatan, rujuk doktor."
+    },
+    {
+     "n": 16,
+     "tajuk": "Larangan ketika haid, junub dan berhadas",
+     "arab": "ويحرم بالحيض والنفاس ثمانية أشياء: الصلاة والصوم وقراءة القرآن ومس المصحف وحمله ودخول المسجد والطواف والوطء والاستمتاع بما بين السرة والركبة. ويحرم على الجنب خمسة أشياء: الصلاة وقراءة القرآن ومس المصحف وحمله والطواف واللبث في المسجد. ويحرم على المحدث ثلاثة أشياء: الصلاة والطواف ومس المصحف وحمله.",
+     "terjemahan": "Haram dengan sebab haid dan nifas lapan perkara: solat, puasa, membaca al-Quran, menyentuh dan menanggung mushaf, masuk masjid, tawaf, bersetubuh, dan berseronok pada bahagian antara pusat dengan lutut. Haram ke atas orang junub lima perkara: solat, membaca al-Quran, menyentuh dan menanggung mushaf, tawaf, dan berhenti di dalam masjid. Haram ke atas orang yang berhadas kecil tiga perkara: solat, tawaf, dan menyentuh serta menanggung mushaf.",
+     "huraian": "Puasa yang ditinggalkan kerana haid dan nifas wajib diqada, tetapi solat tidak diqada."
+    }
+   ]
+  },
+  {
+   "nama": "Kitab Solat",
+   "arab": "كتاب الصلاة",
+   "fasal": [
+    {
+     "n": 17,
+     "tajuk": "Waktu solat fardu",
+     "arab": "الصلاة المفروضة خمس: الظهر وأول وقتها زوال الشمس وآخره إذا صار ظل كل شيء مثله بعد ظل الزوال. والعصر وأول وقتها الزيادة على ظل المثل وآخره في الاختيار إلى ظل المثلين وفي الجواز إلى غروب الشمس. والمغرب ووقتها واحد وهو غروب الشمس وبمقدار ما يؤذن ويتوضأ ويستر العورة ويقيم الصلاة ويصلي خمس ركعات. والعشاء وأول وقتها إذا غاب الشفق الأحمر وآخره في الاختيار إلى ثلث الليل وفي الجواز إلى طلوع الفجر الثاني. والصبح وأول وقتها طلوع الفجر الثاني وآخره في الاختيار إلى الإسفار وفي الجواز إلى طلوع الشمس.",
+     "terjemahan": "Solat yang difardukan ada lima. Zohor: awal waktunya gelincir matahari dan akhirnya apabila bayang setiap benda sama panjang dengannya selain bayang ketika gelincir. Asar: awal waktunya apabila bayang melebihi kadar itu; akhirnya pada waktu ikhtiar hingga bayang dua kali ganda, dan pada waktu harus hingga terbenam matahari. Maghrib: waktunya satu, iaitu terbenam matahari, sekadar masa untuk azan, berwuduk, menutup aurat, iqamah dan bersolat lima rakaat. Isyak: awal waktunya apabila hilang syafak merah; akhirnya pada waktu ikhtiar hingga sepertiga malam, dan pada waktu harus hingga terbit fajar kedua. Subuh: awal waktunya terbit fajar kedua; akhirnya pada waktu ikhtiar hingga cerah, dan pada waktu harus hingga terbit matahari.",
+     "huraian": "Waktu ikhtiar ialah waktu pilihan yang lebih baik; waktu harus ialah lanjutan yang masih dikira dalam waktu.",
+     "nota": "Waktu Maghrib yang sempit dalam matan ini ialah qaul jadid. Yang dikuatkan oleh Imam al-Nawawi dan diamalkan ialah waktunya berterusan hingga hilang syafak merah."
+    },
+    {
+     "n": 18,
+     "tajuk": "Syarat wajib solat dan solat sunat",
+     "arab": "وشرائط وجوب الصلاة ثلاثة أشياء: الإسلام والبلوغ والعقل وهو حد التكليف. والصلوات المسنونة خمس: العيدان والكسوفان والاستسقاء. والسنن التابعة للفرائض سبعة عشر ركعة: ركعتا الفجر وأربع قبل الظهر وركعتان بعده وأربع قبل العصر وركعتان بعد المغرب وثلاث بعد العشاء يوتر بواحدة منهن. وثلاث نوافل مؤكدات: صلاة الليل وصلاة الضحى وصلاة التراويح.",
+     "terjemahan": "Syarat wajib solat ada tiga: Islam, baligh dan berakal; itulah had taklif. Solat yang disunatkan (berjemaah) ada lima: dua hari raya, dua gerhana dan istisqa'. Sunat yang mengiringi fardu ada tujuh belas rakaat: dua rakaat fajar, empat sebelum Zohor, dua selepasnya, empat sebelum Asar, dua selepas Maghrib, dan tiga selepas Isyak dengan satu daripadanya sebagai witir. Tiga solat sunat yang muakkad: solat malam, solat Duha dan solat Tarawih.",
+     "huraian": "Had taklif ialah tahap seseorang mula dipertanggungjawabkan dengan hukum syarak."
+    },
+    {
+     "n": 19,
+     "tajuk": "Syarat sah solat",
+     "arab": "وشرائط الصلاة قبل الدخول فيها خمسة أشياء: طهارة الأعضاء من الحدث والنجس وستر العورة بلباس طاهر والوقوف على مكان طاهر والعلم بدخول الوقت واستقبال القبلة. ويجوز ترك القبلة في حالتين: في شدة الخوف وفي النافلة في السفر على الراحلة.",
+     "terjemahan": "Syarat solat sebelum memasukinya ada lima: suci anggota daripada hadas dan najis, menutup aurat dengan pakaian suci, berdiri di tempat suci, mengetahui masuk waktu, dan menghadap kiblat. Harus tidak menghadap kiblat dalam dua keadaan: ketika sangat takut, dan solat sunat ketika musafir di atas kenderaan.",
+     "huraian": "Syarat mesti ada sebelum solat dan berterusan sepanjang solat, manakala rukun ialah sebahagian daripada solat itu sendiri."
+    },
+    {
+     "n": 20,
+     "tajuk": "Rukun solat",
+     "arab": "وأركان الصلاة ثمانية عشر ركنا: النية والقيام مع القدرة وتكبيرة الإحرام وقراءة الفاتحة وبسم الله الرحمن الرحيم آية منها والركوع والطمأنينة فيه والرفع والاعتدال والطمأنينة فيه والسجود والطمأنينة فيه والجلوس بين السجدتين والطمأنينة فيه والجلوس الأخير والتشهد فيه والصلاة على النبي صلى الله عليه وسلم فيه والتسليمة الأولى ونية الخروج من الصلاة وترتيب الأركان على ما ذكرناه.",
+     "terjemahan": "Rukun solat ada lapan belas: niat; berdiri jika mampu; takbiratul ihram; membaca al-Fatihah, dan Bismillahirrahmanirrahim ialah satu ayat daripadanya; rukuk; tamakninah padanya; bangkit dan iktidal; tamakninah padanya; sujud; tamakninah padanya; duduk antara dua sujud; tamakninah padanya; duduk akhir; tasyahud padanya; selawat ke atas Nabi SAW padanya; salam pertama; niat keluar daripada solat; dan tertib rukun seperti yang disebutkan.",
+     "huraian": "Tamakninah ialah berhenti seketika sehingga anggota tetap pada tempatnya. Kitab lain mengira tiga belas rukun kerana memasukkan tamakninah ke dalam rukunnya; perbezaannya pada kiraan.",
+     "nota": "Niat keluar daripada solat tidak wajib menurut pendapat yang asah; ia disunatkan."
+    },
+    {
+     "n": 21,
+     "tajuk": "Sunat dan hai'ah solat",
+     "arab": "وسننها قبل الدخول فيها شيئان: الأذان والإقامة. وبعد الدخول فيها شيئان: التشهد الأول والقنوت في الصبح وفي الوتر في النصف الثاني من شهر رمضان. وهيئاتها خمسة عشر خصلة: رفع اليدين عند تكبيرة الإحرام وعند الركوع والرفع منه ووضع اليمين على الشمال والتوجه والاستعاذة والجهر في موضعه والإسرار في موضعه والتأمين وقراءة السورة بعد الفاتحة والتكبيرات عند الخفض والرفع وقول سمع الله لمن حمده ربنا لك الحمد والتسبيح في الركوع والسجود ووضع اليدين على الفخذين في الجلوس يبسط اليسرى ويقبض اليمنى إلا المسبحة فإنه يشير بها متشهدا والافتراش في جميع الجلسات والتورك في الجلسة الأخيرة والتسليمة الثانية.",
+     "terjemahan": "Sunat sebelum memasuki solat ada dua: azan dan iqamah. Selepas memasukinya ada dua: tasyahud awal dan qunut pada solat Subuh serta pada witir separuh kedua bulan Ramadan. Hai'ah (sunat pelengkap) ada lima belas: mengangkat dua tangan ketika takbiratul ihram, ketika rukuk dan bangkit daripadanya; meletakkan tangan kanan di atas kiri; doa iftitah; isti'azah; menyaringkan bacaan pada tempatnya; memperlahankan pada tempatnya; mengucap amin; membaca surah selepas al-Fatihah; takbir ketika turun dan bangkit; ucapan \"sami'allahu liman hamidah, rabbana lakal hamd\"; tasbih ketika rukuk dan sujud; meletakkan dua tangan di atas paha ketika duduk, dihamparkan yang kiri dan digenggam yang kanan kecuali jari telunjuk yang diisyaratkan ketika bertasyahud; duduk iftirasy pada semua duduk; duduk tawarruk pada duduk akhir; dan salam kedua.",
+     "huraian": "Iftirasy ialah duduk di atas kaki kiri dengan kaki kanan ditegakkan. Tawarruk ialah mengeluarkan kaki kiri ke sebelah kanan dan meletakkan punggung ke lantai."
+    },
+    {
+     "n": 22,
+     "tajuk": "Perbezaan lelaki dan perempuan dalam solat",
+     "arab": "والمرأة تخالف الرجل في خمسة أشياء: فالرجل يجافي مرفقيه عن جنبيه ويقل بطنه عن فخذيه في السجود والركوع ويجهر في موضع الجهر وإذا نابه شيء في الصلاة سبح وعورة الرجل ما بين سرته وركبته. والمرأة تضم بعضها إلى بعض وتخفض صوتها بحضرة الرجال الأجانب وإذا نابها شيء في الصلاة صفقت وجميع بدن الحرة عورة إلا وجهها وكفيها والأمة كالرجل.",
+     "terjemahan": "Perempuan berbeza daripada lelaki dalam lima perkara. Lelaki merenggangkan siku daripada rusuk, mengangkat perut daripada paha ketika sujud dan rukuk, menyaringkan bacaan di tempatnya, bertasbih apabila berlaku sesuatu dalam solat, dan auratnya antara pusat dengan lutut. Perempuan merapatkan anggotanya, memperlahankan suara di hadapan lelaki ajnabi, menepuk tangan apabila berlaku sesuatu dalam solat, dan seluruh badan perempuan merdeka adalah aurat kecuali muka dan dua tapak tangan. Hamba perempuan seperti lelaki.",
+     "huraian": "Aurat di sini ialah aurat dalam solat. Tasbih dan tepukan bertujuan memberi isyarat, contohnya untuk menegur imam."
+    },
+    {
+     "n": 23,
+     "tajuk": "Perkara yang membatalkan solat",
+     "arab": "والذي يبطل الصلاة أحد عشر شيئا: الكلام العمد والعمل الكثير والحدث وحدوث النجاسة وانكشاف العورة وتغيير النية واستدبار القبلة والأكل والشرب والقهقهة والردة.",
+     "terjemahan": "Yang membatalkan solat ada sebelas: bercakap dengan sengaja, bergerak banyak, berhadas, terkena najis, terbuka aurat, mengubah niat, membelakangi kiblat, makan, minum, ketawa berdekah, dan murtad.",
+     "huraian": "Pergerakan banyak biasanya diukur dengan tiga pergerakan berturut-turut menurut adat kebiasaan."
+    },
+    {
+     "n": 24,
+     "tajuk": "Kiraan rakaat dan solat orang uzur",
+     "arab": "وركعات الفرائض سبعة عشر ركعة فيها أربع وثلاثون سجدة وأربع وتسعون تكبيرة وتسع تشهدات وعشر تسليمات ومائة وثلاث وخمسون تسبيحة. وجملة الأركان في الصلاة مائة وستة وعشرون ركنا: في الصبح ثلاثون ركنا وفي المغرب اثنان وأربعون ركنا وفي الرباعية أربعة وخمسون ركنا. ومن عجز عن القيام في الفريضة صلى جالسا ومن عجز عن الجلوس صلى مضطجعا.",
+     "terjemahan": "Rakaat solat fardu berjumlah tujuh belas; di dalamnya ada tiga puluh empat sujud, sembilan puluh empat takbir, sembilan tasyahud, sepuluh salam dan seratus lima puluh tiga tasbih. Jumlah rukun ialah seratus dua puluh enam: tiga puluh pada Subuh, empat puluh dua pada Maghrib, dan lima puluh empat pada solat empat rakaat. Sesiapa yang tidak mampu berdiri dalam solat fardu, dia bersolat duduk; dan sesiapa yang tidak mampu duduk, dia bersolat berbaring.",
+     "huraian": "Selagi berakal, kewajipan solat tidak gugur; caranya menyesuaikan kemampuan."
+    },
+    {
+     "n": 25,
+     "tajuk": "Sujud sahwi",
+     "arab": "والمتروك من الصلاة ثلاثة أشياء: فرض وسنة وهيئة. فالفرض لا ينوب عنه سجود السهو بل إن ذكره والزمان قريب أتى به وبنى عليه وسجد للسهو. والسنة لا يعود إليها بعد التلبس بالفرض لكنه يسجد للسهو عنها. والهيئة لا يعود إليها بعد تركها ولا يسجد للسهو عنها. وإذا شك في عدد ما أتى به من الركعات بنى على اليقين وهو الأقل وسجد للسهو. وسجود السهو سنة ومحله قبل السلام.",
+     "terjemahan": "Perkara yang tertinggal dalam solat ada tiga jenis: fardu, sunat dan hai'ah. Fardu tidak dapat diganti dengan sujud sahwi; jika teringat dalam masa terdekat, dia melakukannya, menyambung solat dan bersujud sahwi. Sunat tidak diulang setelah masuk ke dalam fardu, tetapi dia bersujud sahwi kerananya. Hai'ah tidak diulang setelah ditinggalkan dan tidak bersujud sahwi kerananya. Jika ragu bilangan rakaat, dia berpegang pada yang yakin, iaitu yang paling sedikit, lalu bersujud sahwi. Sujud sahwi adalah sunat dan tempatnya sebelum salam.",
+     "huraian": "Contoh sunat ialah tasyahud awal dan qunut Subuh. Contoh hai'ah ialah membaca surah dan tasbih rukuk."
+    },
+    {
+     "n": 26,
+     "tajuk": "Waktu yang dilarang solat",
+     "arab": "وخمسة أوقات لا يصلى فيها إلا صلاة لها سبب: بعد صلاة الصبح حتى تطلع الشمس وعند طلوعها حتى تتكامل وترتفع قدر رمح وإذا استوت حتى تزول وبعد صلاة العصر حتى تغرب الشمس وعند الغروب حتى يتكامل غروبها.",
+     "terjemahan": "Lima waktu yang tidak dilakukan solat padanya kecuali solat yang mempunyai sebab: selepas solat Subuh hingga terbit matahari; ketika terbit hingga sempurna dan naik kadar segalah; ketika matahari tegak hingga gelincir; selepas solat Asar hingga terbenam matahari; dan ketika terbenam hingga sempurna terbenamnya.",
+     "huraian": "Solat bersebab termasuk solat yang diqada, solat jenazah dan tahiyyatul masjid."
+    },
+    {
+     "n": 27,
+     "tajuk": "Solat berjemaah",
+     "arab": "وصلاة الجماعة سنة مؤكدة. وعلى المأموم أن ينوي الائتمام دون الإمام. ويجوز أن يأتم الحر بالعبد والبالغ بالمراهق، ولا تصح قدوة رجل بامرأة ولا قارئ بأمي. وأي موضع صلى في المسجد بصلاة الإمام فيه وهو عالم بصلاته أجزأه ما لم يتقدم عليه، وإن صلى في المسجد والمأموم خارج المسجد قريبا منه وهو عالم بصلاته ولا حائل هناك جاز.",
+     "terjemahan": "Solat berjemaah adalah sunat muakkad. Makmum wajib berniat mengikut imam, tetapi imam tidak. Orang merdeka harus berimamkan hamba, dan orang baligh berimamkan kanak-kanak yang hampir baligh. Tidak sah lelaki berimamkan perempuan, dan tidak sah orang yang pandai membaca berimamkan ummi. Di mana-mana tempat dalam masjid seseorang bersolat mengikut imam sedang dia mengetahui solat imam, memadai selagi tidak mendahuluinya. Jika imam bersolat di masjid dan makmum di luar tetapi hampir dengannya, mengetahui solat imam dan tiada penghalang di situ, harus.",
+     "huraian": "Ummi di sini ialah orang yang merosakkan bacaan al-Fatihah.",
+     "nota": "Pendapat yang dikuatkan Imam al-Nawawi ialah berjemaah fardu kifayah bagi lelaki merdeka yang bermukim, bukan sunat muakkad."
+    },
+    {
+     "n": 28,
+     "tajuk": "Solat musafir: qasar dan jamak",
+     "arab": "ويجوز للمسافر قصر الصلاة الرباعية بخمس شرائط: أن يكون سفره في غير معصية وأن تكون مسافته ستة عشر فرسخا وأن يكون مؤديا للصلاة الرباعية وأن ينوي القصر مع الإحرام وأن لا يأتم بمقيم. ويجوز للمسافر أن يجمع بين الظهر والعصر في وقت أيهما شاء وبين المغرب والعشاء في وقت أيهما شاء. ويجوز للحاضر في المطر أن يجمع بينهما في وقت الأولى منهما.",
+     "terjemahan": "Musafir harus mengqasarkan solat empat rakaat dengan lima syarat: perjalanannya bukan maksiat, jaraknya enam belas farsakh, solat empat rakaat itu ditunaikan (bukan qada solat ketika bermukim), berniat qasar ketika takbiratul ihram, dan tidak berimamkan orang bermukim. Musafir harus menjamakkan Zohor dengan Asar pada mana-mana waktunya, dan Maghrib dengan Isyak pada mana-mana waktunya. Orang yang bermukim harus menjamakkannya ketika hujan pada waktu yang pertama.",
+     "huraian": "Jamak hujan bersyarat, antaranya untuk jemaah yang datang dari jauh dan terkena kesukaran. Untuk jarak dalam ukuran kilometer, ikut ketetapan pihak berkuasa agama setempat."
+    },
+    {
+     "n": 29,
+     "tajuk": "Solat Jumaat",
+     "arab": "وشرائط وجوب الجمعة سبعة أشياء: الإسلام والبلوغ والعقل والحرية والذكورية والصحة والاستيطان. وشرائط فعلها ثلاثة: أن تكون البلد مصرا أو قرية وأن يكون العدد أربعين من أهل الجمعة وأن يكون الوقت باقيا فإن خرج الوقت أو عدمت الشروط صليت ظهرا. وفرائضها ثلاثة: خطبتان يقوم فيهما ويجلس بينهما وأن تصلى ركعتين في جماعة. وهيآتها أربع خصال: الغسل وتنظيف الجسد ولبس الثياب البيض وأخذ الظفر والطيب. ويستحب الإنصات في وقت الخطبة. ومن دخل والإمام يخطب صلى ركعتين خفيفتين ثم يجلس.",
+     "terjemahan": "Syarat wajib Jumaat ada tujuh: Islam, baligh, berakal, merdeka, lelaki, sihat dan bermastautin. Syarat mendirikannya ada tiga: di bandar atau kampung, bilangannya empat puluh orang daripada ahli Jumaat, dan waktu masih ada. Jika waktu tamat atau syarat tidak cukup, didirikan solat Zohor. Fardunya ada tiga: dua khutbah dengan khatib berdiri pada kedua-duanya dan duduk di antaranya, serta solat dua rakaat berjemaah. Hai'ahnya ada empat: mandi dan membersihkan badan, memakai pakaian putih, memotong kuku, dan memakai wangian. Disunatkan diam ketika khutbah. Sesiapa yang masuk ketika imam berkhutbah, dia bersolat dua rakaat yang ringan kemudian duduk.",
+     "huraian": "Dua rakaat ringan itu ialah tahiyyatul masjid."
+    },
+    {
+     "n": 30,
+     "tajuk": "Solat dua hari raya",
+     "arab": "وصلاة العيدين سنة مؤكدة وهي ركعتان يكبر في الأولى سبعا سوى تكبيرة الإحرام وفي الثانية خمسا سوى تكبيرة القيام. ويخطب بعدهما خطبتين يكبر في الأولى تسعا وفي الثانية سبعا. ويكبر من غروب الشمس من ليلة العيد إلى أن يدخل الإمام في الصلاة، وفي الأضحى خلف الصلوات المفروضات من صبح يوم عرفة إلى العصر من آخر أيام التشريق.",
+     "terjemahan": "Solat dua hari raya adalah sunat muakkad, iaitu dua rakaat. Bertakbir tujuh kali pada rakaat pertama selain takbiratul ihram, dan lima kali pada rakaat kedua selain takbir bangun. Selepas itu imam berkhutbah dua khutbah, bertakbir sembilan kali pada yang pertama dan tujuh kali pada yang kedua. Bertakbir bermula terbenam matahari malam raya hingga imam masuk ke dalam solat. Pada Aidiladha, bertakbir selepas solat-solat fardu dari Subuh hari Arafah hingga Asar hari terakhir tasyrik.",
+     "huraian": "Takbir pada malam raya disebut takbir mursal (tidak terikat dengan solat); takbir selepas solat disebut takbir muqayyad."
+    },
+    {
+     "n": 31,
+     "tajuk": "Solat gerhana",
+     "arab": "وصلاة الكسوف سنة مؤكدة فإن فاتت لم تقض. ويصلي لكسوف الشمس وخسوف القمر ركعتين في كل ركعة قيامان يطيل القراءة فيهما وركوعان يطيل التسبيح فيهما دون السجود. ويخطب بعدهما خطبتين. ويسر في كسوف الشمس ويجهر في خسوف القمر.",
+     "terjemahan": "Solat gerhana adalah sunat muakkad; jika terlepas, tidak diqada. Bagi gerhana matahari dan bulan, bersolat dua rakaat; pada setiap rakaat ada dua kali berdiri dengan bacaan yang panjang dan dua kali rukuk dengan tasbih yang panjang, tetapi tidak pada sujud. Selepasnya berkhutbah dua khutbah. Bacaan diperlahankan pada gerhana matahari dan dinyaringkan pada gerhana bulan.",
+     "huraian": "Solat ini tamat waktunya apabila gerhana hilang.",
+     "nota": "Matan menyebut sujud tidak dipanjangkan. Imam al-Nawawi menguatkan bahawa sujud turut dipanjangkan."
+    },
+    {
+     "n": 32,
+     "tajuk": "Solat minta hujan",
+     "arab": "وصلاة الاستسقاء مسنونة فيأمرهم الإمام بالتوبة والصدقة والخروج من المظالم ومصالحة الأعداء وصيام ثلاثة أيام، ثم يخرج بهم في اليوم الرابع في ثياب بذلة واستكانة وتضرع، ويصلي بهم ركعتين كصلاة العيدين، ثم يخطب بعدهما ويحول رداءه ويكثر من الدعاء والاستغفار، ويدعو بدعاء رسول الله صلى الله عليه وسلم وهو: اللهم اجعلها سقيا رحمة ولا تجعلها سقيا عذاب ولا محق ولا بلاء ولا هدم ولا غرق، اللهم على الظراب والآكام ومنابت الشجر وبطون الأودية، اللهم حوالينا ولا علينا، اللهم اسقنا غيثا مغيثا هنيئا مريئا مريعا سحا عاما غدقا طبقا مجللا دائما إلى يوم الدين، اللهم اسقنا الغيث ولا تجعلنا من القانطين، اللهم إن بالعباد والبلاد من الجهد والجوع والضنك ما لا نشكو إلا إليك، اللهم أنبت لنا الزرع وأدر لنا الضرع وأنزل علينا من بركات السماء وأنبت لنا من بركات الأرض واكشف عنا من البلاء ما لا يكشفه غيرك، اللهم إنا نستغفرك إنك كنت غفارا فأرسل السماء علينا مدرارا. ويغتسل في الوادي إذا سال ويسبح للرعد والبرق.",
+     "terjemahan": "Solat istisqa' disunatkan. Imam menyuruh orang ramai bertaubat, bersedekah, meninggalkan kezaliman, berdamai dengan musuh dan berpuasa tiga hari. Kemudian dia keluar bersama mereka pada hari keempat dengan pakaian biasa, dalam keadaan tunduk dan merendah diri, lalu bersolat dua rakaat seperti solat hari raya. Selepas itu dia berkhutbah, membalikkan selendangnya, memperbanyak doa dan istighfar, dan berdoa dengan doa Rasulullah SAW: \"Ya Allah, jadikanlah ia siraman rahmat, dan jangan jadikannya siraman azab, kemusnahan, bala, keruntuhan atau tenggelam. Ya Allah, turunkanlah di atas bukit-bukau kecil, tanah tinggi, tempat tumbuh pokok dan perut lembah. Ya Allah, di sekeliling kami dan bukan ke atas kami. Ya Allah, siramilah kami dengan hujan yang menyelamatkan, enak, baik kesudahannya, menyuburkan, lebat, menyeluruh, banyak, merata dan berterusan hingga hari kiamat. Ya Allah, siramilah kami dengan hujan dan jangan jadikan kami daripada orang yang berputus asa. Ya Allah, sesungguhnya hamba-hamba dan negeri-negeri ditimpa kesukaran, kelaparan dan kesempitan yang tidak kami adukan melainkan kepada-Mu. Ya Allah, tumbuhkanlah tanaman kami, limpahkanlah susu ternakan kami, turunkanlah kepada kami keberkatan langit, tumbuhkanlah bagi kami keberkatan bumi, dan hilangkanlah daripada kami bala yang tidak dapat dihilangkan oleh selain-Mu. Ya Allah, kami memohon ampun kepada-Mu, sesungguhnya Engkau Maha Pengampun, maka turunkanlah hujan yang lebat kepada kami.\" Disunatkan mandi di lembah apabila airnya mengalir, dan bertasbih ketika guruh dan kilat.",
+     "huraian": "Lafaz doa disalin daripada matan. Sanad dan tahap riwayat setiap potongannya tidak disemak dalam versi ini."
+    },
+    {
+     "n": 33,
+     "tajuk": "Solat ketika takut",
+     "arab": "وصلاة الخوف على ثلاثة أضرب: أحدها أن يكون العدو في غير جهة القبلة فيفرقهم الإمام فرقتين فرقة تقف في وجه العدو وفرقة خلفه فيصلي بالفرقة التي خلفه ركعة ثم تتم لنفسها وتمضي إلى وجه العدو وتأتي الطائفة الأخرى فيصلي بها ركعة وتتم لنفسها ثم يسلم بها. والثاني أن يكون في جهة القبلة فيصفهم الإمام صفين ويحرم بهم فإذا سجد سجد معه أحد الصفين ووقف الصف الآخر يحرسهم فإذا رفع سجدوا ولحقوه. والثالث أن يكون في شدة الخوف والتحام الحرب فيصلي كيف أمكنه راجلا أو راكبا مستقبل القبلة وغير مستقبل لها.",
+     "terjemahan": "Solat ketika takut ada tiga cara. Pertama, musuh bukan di arah kiblat: imam membahagikan mereka kepada dua kumpulan, satu berdiri menghadapi musuh dan satu di belakangnya. Imam bersolat satu rakaat dengan kumpulan di belakangnya, lalu mereka menyempurnakan sendiri dan pergi menghadapi musuh. Kumpulan lain pula datang, imam bersolat satu rakaat dengan mereka, mereka menyempurnakan sendiri, kemudian imam memberi salam bersama mereka. Kedua, musuh di arah kiblat: imam menyusun mereka dua saf dan bertakbir bersama. Apabila imam sujud, satu saf sujud bersamanya dan saf yang lain berdiri mengawal; apabila imam bangkit, mereka sujud dan mengejarnya. Ketiga, ketika sangat takut dan perang bercampur: seseorang bersolat sebagaimana yang mampu, berjalan atau berkenderaan, menghadap kiblat atau tidak.",
+     "huraian": "Fasal ini menunjukkan solat dan jemaah tetap dijaga walaupun dalam keadaan genting."
+    },
+    {
+     "n": 34,
+     "tajuk": "Pakaian sutera dan emas",
+     "arab": "ويحرم على الرجال لبس الحرير والتختم بالذهب ويحل للنساء، وقليل الذهب وكثيره في التحريم سواء. وإذا كان بعض الثوب إبريسما وبعضه قطنا أو كتانا جاز لبسه ما لم يكن الإبريسم غالبا.",
+     "terjemahan": "Haram bagi lelaki memakai sutera dan bercincin emas, dan halal bagi perempuan. Sedikit atau banyak emas sama sahaja haramnya. Jika sebahagian kain daripada sutera dan sebahagiannya kapas atau linen, harus dipakai selagi sutera tidak lebih banyak.",
+     "huraian": "Ibraisim ialah sejenis sutera."
+    },
+    {
+     "n": 35,
+     "tajuk": "Pengurusan jenazah",
+     "arab": "ويلزم في الميت أربعة أشياء: غسله وتكفينه والصلاة عليه ودفنه. واثنان لا يغسلان ولا يصلى عليهما: الشهيد في معركة المشركين والسقط الذي لم يستهل صارخا. ويغسل الميت وترا ويكون في أول غسله سدر وفي آخره شيء من كافور. ويكفن في ثلاثة أثواب بيض ليس فيها قميص ولا عمامة.",
+     "terjemahan": "Wajib bagi mayat empat perkara: memandikan, mengkafankan, menyembahyangkan dan mengebumikannya. Dua golongan tidak dimandikan dan tidak disembahyangkan: orang yang syahid dalam peperangan dengan orang musyrik, dan janin gugur yang tidak menangis. Mayat dimandikan dengan bilangan ganjil, dengan daun bidara pada awal mandian dan sedikit kapur barus pada akhirnya. Dia dikafankan dengan tiga helai kain putih tanpa baju dan serban.",
+     "huraian": "Empat perkara ini fardu kifayah. Hukum janin gugur mempunyai perincian mengikut umur kandungan dan tanda hidup."
+    },
+    {
+     "n": 36,
+     "tajuk": "Solat jenazah dan pengebumian",
+     "arab": "ويكبر عليه أربع تكبيرات: يقرأ الفاتحة بعد الأولى ويصلي على النبي صلى الله عليه وسلم بعد الثانية ويدعو للميت بعد الثالثة فيقول: اللهم هذا عبدك وابن عبديك خرج من روح الدنيا وسعتها ومحبوبه وأحباؤه فيها إلى ظلمة القبر وما هو لاقيه، كان يشهد أن لا إله إلا أنت وحدك لا شريك لك وأن محمدا عبدك ورسولك وأنت أعلم به منا، اللهم إنه نزل بك وأنت خير منزول به وأصبح فقيرا إلى رحمتك وأنت غني عن عذابه وقد جئناك راغبين إليك شفعاء له، اللهم إن كان محسنا فزد في إحسانه وإن كان مسيئا فتجاوز عنه ولقه برحمتك رضاك وقه فتنة القبر وعذابه وافسح له في قبره وجاف الأرض عن جنبيه ولقه برحمتك الأمن من عذابك حتى تبعثه آمنا إلى جنتك برحمتك يا أرحم الراحمين. ويقول في الرابعة: اللهم لا تحرمنا أجره ولا تفتنا بعده واغفر لنا وله. ويسلم بعد الرابعة. ويدفن في لحد مستقبل القبلة ويسل من قبل رأسه برفق ويقول الذي يلحده: بسم الله وعلى ملة رسول الله صلى الله عليه وسلم. ويضجع في القبر بعد أن يعمق قامة وبسطة ويسطح القبر ولا يبنى عليه ولا يجصص. ولا بأس بالبكاء على الميت من غير نوح ولا شق جيب. ويعزى أهله إلى ثلاثة أيام من دفنه. ولا يدفن اثنان في قبر واحد إلا لحاجة.",
+     "terjemahan": "Bertakbir ke atasnya empat kali: membaca al-Fatihah selepas takbir pertama, berselawat ke atas Nabi SAW selepas yang kedua, dan mendoakan mayat selepas yang ketiga dengan berkata: \"Ya Allah, ini hamba-Mu dan anak dua hamba-Mu. Dia telah keluar dari kerehatan dan keluasan dunia, sedang yang disayanginya dan orang yang menyayanginya berada di dalamnya, menuju kegelapan kubur dan apa yang akan ditemuinya. Dia bersaksi bahawa tiada Tuhan melainkan Engkau, Yang Esa, tiada sekutu bagi-Mu, dan bahawa Muhammad hamba-Mu dan Rasul-Mu, dan Engkau lebih mengetahui tentangnya daripada kami. Ya Allah, dia telah singgah kepada-Mu dan Engkaulah sebaik-baik tempat singgah. Dia memerlukan rahmat-Mu sedang Engkau tidak berhajat mengazabnya. Kami datang kepada-Mu dengan penuh harapan, memohon syafaat untuknya. Ya Allah, jika dia berbuat baik, tambahlah kebaikannya; jika dia berbuat salah, ampunkanlah dia. Temukanlah dia dengan reda-Mu melalui rahmat-Mu, lindungilah dia daripada fitnah dan azab kubur, luaskanlah kuburnya, renggangkanlah bumi daripada rusuknya, dan kurniakanlah dia dengan rahmat-Mu keamanan daripada azab-Mu sehingga Engkau membangkitkannya dalam aman ke syurga-Mu, dengan rahmat-Mu wahai Yang Maha Penyayang.\" Pada takbir keempat berkata: \"Ya Allah, jangan Engkau halang kami daripada pahalanya, jangan Engkau uji kami selepasnya, dan ampunkanlah kami dan dia.\" Lalu memberi salam selepas yang keempat. Mayat ditanam dalam liang lahad menghadap kiblat, dimasukkan dari arah kepalanya dengan lembut, dan orang yang meletakkannya berkata: \"Dengan nama Allah dan atas agama Rasulullah SAW.\" Dia dibaringkan setelah kubur digali sedalam setinggi orang berdiri dan mengangkat tangan. Kubur diratakan, tidak dibina binaan di atasnya dan tidak diturap kapur. Tidak mengapa menangisi mayat tanpa meratap dan mengoyak baju. Keluarganya diucapkan takziah hingga tiga hari selepas pengebumian. Dua mayat tidak ditanam dalam satu kubur kecuali kerana keperluan.",
+     "huraian": "Lahad ialah ruang yang dikorek di sisi kubur sebelah kiblat. Lafaz doa disalin daripada matan; tahap riwayatnya tidak disemak dalam versi ini."
+    }
+   ]
+  },
+  {
+   "nama": "Kitab Zakat",
+   "arab": "كتاب الزكاة",
+   "fasal": [
+    {
+     "n": 37,
+     "tajuk": "Harta yang wajib zakat",
+     "arab": "تجب الزكاة في خمسة أشياء وهي: المواشي والأثمان والزروع والثمار وعروض التجارة. فأما المواشي فتجب الزكاة في ثلاثة أجناس منها وهي الإبل والبقر والغنم، وشرائط وجوبها ستة أشياء: الإسلام والحرية والملك التام والنصاب والحول والسوم. وأما الأثمان فشيئان: الذهب والفضة، وشرائط وجوب الزكاة فيها خمسة أشياء: الإسلام والحرية والملك التام والنصاب والحول. وأما الزروع فتجب الزكاة فيها بثلاثة شرائط: أن يكون مما يزرعه الآدميون وأن يكون قوتا مدخرا وأن يكون نصابا وهو خمسة أوسق لا قشر عليها. وأما الثمار فتجب الزكاة في شيئين منها: ثمرة النخل وثمرة الكرم، وشرائط وجوب الزكاة فيها أربعة أشياء: الإسلام والحرية والملك التام والنصاب. وأما عروض التجارة فتجب الزكاة فيها بالشرائط المذكورة في الأثمان.",
+     "terjemahan": "Zakat wajib pada lima perkara: ternakan, emas dan perak, tanaman, buah-buahan, dan barang perniagaan. Ternakan: wajib zakat pada tiga jenis, iaitu unta, lembu dan kambing, dengan enam syarat: Islam, merdeka, milik sempurna, cukup nisab, cukup haul dan digembala (saum). Emas dan perak: syaratnya lima, iaitu Islam, merdeka, milik sempurna, nisab dan haul. Tanaman: wajib zakat dengan tiga syarat, iaitu ditanam oleh manusia, makanan asasi yang boleh disimpan, dan cukup nisab iaitu lima wasaq tanpa kulit. Buah-buahan: wajib zakat pada dua jenis, iaitu buah kurma dan anggur, dengan empat syarat: Islam, merdeka, milik sempurna dan nisab. Barang perniagaan: wajib zakat dengan syarat yang disebut pada emas dan perak.",
+     "huraian": "Nisab ialah kadar minimum harta yang mewajibkan zakat. Haul ialah genap setahun qamariah. Untuk nisab semasa dalam ringgit, rujuk pusat zakat negeri."
+    },
+    {
+     "n": 38,
+     "tajuk": "Nisab unta",
+     "arab": "وأول نصاب الإبل خمس وفيها شاة، وفي عشر شاتان وفي خمسة عشر ثلاث شياه وفي عشرين أربع شياه وفي خمس وعشرين بنت مخاض من الإبل وفي ست وثلاثين بنت لبون وفي ست وأربعين حقة وفي إحدى وستين جذعة وفي ست وسبعين بنتا لبون وفي إحدى وتسعين حقتان وفي مائة وإحدى وعشرين ثلاث بنات لبون، ثم في كل أربعين بنت لبون وفي كل خمسين حقة.",
+     "terjemahan": "Nisab pertama unta ialah lima ekor, zakatnya seekor kambing. Sepuluh ekor: dua kambing. Lima belas: tiga kambing. Dua puluh: empat kambing. Dua puluh lima: seekor bintu makhad. Tiga puluh enam: bintu labun. Empat puluh enam: hiqqah. Enam puluh satu: jaza'ah. Tujuh puluh enam: dua bintu labun. Sembilan puluh satu: dua hiqqah. Seratus dua puluh satu: tiga bintu labun. Kemudian bagi setiap empat puluh ekor, seekor bintu labun, dan bagi setiap lima puluh ekor, seekor hiqqah.",
+     "huraian": "Bintu makhad: unta betina genap setahun masuk dua. Bintu labun: genap dua masuk tiga. Hiqqah: genap tiga masuk empat. Jaza'ah: genap empat masuk lima."
+    },
+    {
+     "n": 39,
+     "tajuk": "Nisab lembu",
+     "arab": "وأول نصاب البقر ثلاثون وفيها تبيع، وفي أربعين مسنة، وعلى هذا أبدا فقس.",
+     "terjemahan": "Nisab pertama lembu ialah tiga puluh ekor, zakatnya seekor tabi'. Pada empat puluh ekor, seekor musinnah. Kiaskanlah seterusnya mengikut kadar ini.",
+     "huraian": "Tabi' ialah anak lembu genap setahun masuk dua. Musinnah ialah lembu betina genap dua tahun masuk tiga. Contoh: enam puluh ekor, zakatnya dua tabi'."
+    },
+    {
+     "n": 40,
+     "tajuk": "Nisab kambing",
+     "arab": "وأول نصاب الغنم أربعون وفيها شاة جذعة من الضأن أو ثنية من المعز، وفي مائة وإحدى وعشرين شاتان وفي مائتين وواحدة ثلاث شياه وفي أربعمائة أربع شياه ثم في كل مائة شاة.",
+     "terjemahan": "Nisab pertama kambing ialah empat puluh ekor, zakatnya seekor: jaza'ah daripada biri-biri atau thaniyyah daripada kambing. Pada seratus dua puluh satu, dua ekor. Pada dua ratus satu, tiga ekor. Pada empat ratus, empat ekor. Kemudian bagi setiap seratus, seekor.",
+     "huraian": "Jaza'ah biri-biri berumur setahun masuk dua; thaniyyah kambing berumur dua tahun masuk tiga."
+    },
+    {
+     "n": 41,
+     "tajuk": "Zakat harta campuran",
+     "arab": "والخليطان يزكيان زكاة الواحد بسبع شرائط: إذا كان المراح واحدا والمسرح واحدا والمرعى واحدا والفحل واحدا والمشرب واحدا والحالب واحدا وموضع الحلب واحدا.",
+     "terjemahan": "Dua orang yang mencampurkan ternakan mengeluarkan zakat seperti seorang dengan tujuh syarat: satu kandang, satu tempat berkumpul sebelum digembala, satu padang ragut, satu pejantan, satu tempat minum, satu pemerah, dan satu tempat memerah.",
+     "huraian": "Percampuran (khultah) menjadikan dua harta dikira sebagai satu, sama ada meringankan atau memberatkan kadar.",
+     "nota": "Menurut pendapat yang asah, tidak disyaratkan pemerah yang sama."
+    },
+    {
+     "n": 42,
+     "tajuk": "Nisab emas dan perak",
+     "arab": "ونصاب الذهب عشرون مثقالا وفيه ربع العشر وهو نصف مثقال وفيما زاد بحسابه. ونصاب الورق مائتا درهم وفيه ربع العشر وهو خمسة دراهم وفيما زاد بحسابه. ولا تجب في الحلي المباح زكاة.",
+     "terjemahan": "Nisab emas ialah dua puluh mithqal, zakatnya satu perempat daripada satu persepuluh (2.5%), iaitu setengah mithqal; yang lebih dikira mengikut kadarnya. Nisab perak ialah dua ratus dirham, zakatnya 2.5%, iaitu lima dirham; yang lebih dikira mengikut kadarnya. Tidak wajib zakat pada perhiasan yang harus dipakai.",
+     "huraian": "Pihak berkuasa zakat menetapkan uruf untuk perhiasan emas yang dipakai; rujuk pusat zakat negeri."
+    },
+    {
+     "n": 43,
+     "tajuk": "Nisab tanaman dan buah",
+     "arab": "ونصاب الزروع والثمار خمسة أوسق وهي ألف وستمائة رطل بالعراقي وفيما زاد بحسابه، وفيها إن سقيت بماء السماء أو السيح العشر وإن سقيت بدولاب أو نضح نصف العشر.",
+     "terjemahan": "Nisab tanaman dan buah-buahan ialah lima wasaq, iaitu seribu enam ratus ratl Iraq; yang lebih dikira mengikut kadarnya. Jika disiram air hujan atau air yang mengalir, zakatnya satu persepuluh (10%). Jika disiram dengan kincir atau diangkut, zakatnya separuh daripada satu persepuluh (5%).",
+     "huraian": "Kadar berkurang apabila pengairan memerlukan belanja."
+    },
+    {
+     "n": 44,
+     "tajuk": "Zakat perniagaan, galian dan rikaz",
+     "arab": "وتقوم عروض التجارة عند آخر الحول بما اشتريت به ويخرج من ذلك ربع العشر. وما استخرج من معادن الذهب والفضة يخرج منه ربع العشر في الحال. وما يوجد من الركاز ففيه الخمس.",
+     "terjemahan": "Barang perniagaan dinilai pada akhir haul dengan mata wang yang digunakan membelinya, dan dikeluarkan 2.5% daripadanya. Emas dan perak yang dikeluarkan dari galian dizakatkan 2.5% serta-merta. Harta rikaz yang dijumpai, zakatnya satu perlima (20%).",
+     "huraian": "Rikaz ialah harta tanaman zaman jahiliah yang ditemui."
+    },
+    {
+     "n": 45,
+     "tajuk": "Zakat fitrah",
+     "arab": "وتجب زكاة الفطر بثلاثة أشياء: الإسلام وبغروب الشمس من آخر يوم من شهر رمضان ووجود الفضل عن قوته وقوت عياله في ذلك اليوم. ويزكي عن نفسه وعمن تلزمه نفقته من المسلمين صاعا من قوت بلده وقدره خمسة أرطال وثلث بالعراقي.",
+     "terjemahan": "Zakat fitrah wajib dengan tiga perkara: Islam, terbenam matahari hari terakhir Ramadan, dan ada lebihan daripada makanannya dan makanan tanggungannya pada hari itu. Dia mengeluarkan zakat bagi dirinya dan bagi orang Islam yang wajib dinafkahinya sebanyak satu gantang (sa') makanan asasi negerinya, iaitu lima ratl dan satu pertiga ratl Iraq.",
+     "huraian": "Kadar semasa diumumkan setiap tahun oleh pihak berkuasa agama negeri."
+    },
+    {
+     "n": 46,
+     "tajuk": "Asnaf zakat",
+     "arab": "وتدفع الزكاة إلى الأصناف الثمانية الذين ذكرهم الله تعالى في كتابه العزيز في قوله تعالى: إنما الصدقات للفقراء والمساكين والعاملين عليها والمؤلفة قلوبهم وفي الرقاب والغارمين وفي سبيل الله وابن السبيل، وإلى من يوجد منهم. ولا يقتصر على أقل من ثلاثة من كل صنف إلا العامل. وخمسة لا يجوز دفعها إليهم: الغني بمال أو كسب والعبد وبنو هاشم وبنو المطلب والكافر، ومن تلزم المزكي نفقته لا يدفعها إليهم باسم الفقراء والمساكين.",
+     "terjemahan": "Zakat diserahkan kepada lapan golongan yang disebut Allah dalam kitab-Nya: \"Sesungguhnya sedekah-sedekah (zakat) itu hanyalah untuk orang fakir, orang miskin, amil yang mengurusnya, muallaf yang dijinakkan hatinya, untuk hamba yang hendak memerdekakan diri, orang yang berhutang, untuk jalan Allah dan orang musafir\", dan kepada golongan yang ada antara mereka. Tidak memadai kurang daripada tiga orang bagi setiap golongan kecuali amil. Lima golongan tidak harus diberi zakat: orang kaya dengan harta atau pekerjaan, hamba, Bani Hasyim, Bani al-Muttalib, dan orang kafir. Orang yang wajib dinafkahi oleh pembayar zakat tidak boleh diberi zakat olehnya atas nama fakir dan miskin.",
+     "huraian": "Ayat yang dipetik ialah Surah al-Taubah, 9:60. Di Malaysia, zakat diuruskan melalui pihak berkuasa agama negeri."
+    }
+   ]
+  },
+  {
+   "nama": "Kitab Puasa",
+   "arab": "كتاب الصيام",
+   "fasal": [
+    {
+     "n": 47,
+     "tajuk": "Syarat dan fardu puasa",
+     "arab": "وشرائط وجوب الصيام أربعة أشياء: الإسلام والبلوغ والعقل والقدرة على الصوم. وفرائض الصوم أربعة أشياء: النية والإمساك عن الأكل والشرب والجماع وتعمد القيء.",
+     "terjemahan": "Syarat wajib puasa ada empat: Islam, baligh, berakal dan mampu berpuasa. Fardu puasa ada empat: niat, menahan diri daripada makan dan minum, daripada bersetubuh, dan daripada sengaja muntah.",
+     "huraian": "Niat puasa Ramadan dibuat pada malam hari bagi setiap hari."
+    },
+    {
+     "n": 48,
+     "tajuk": "Perkara yang membatalkan puasa",
+     "arab": "والذي يفطر به الصائم عشرة أشياء: ما وصل عمدا إلى الجوف أو الرأس والحقنة في أحد السبيلين والقيء عمدا والوطء عمدا في الفرج والإنزال عن مباشرة والحيض والنفاس والجنون والردة.",
+     "terjemahan": "Yang membatalkan puasa ada sepuluh: sesuatu yang sampai dengan sengaja ke rongga badan atau kepala, ubat yang dimasukkan melalui salah satu dua jalan, muntah dengan sengaja, bersetubuh dengan sengaja pada faraj, keluar mani kerana bersentuhan kulit, haid, nifas, gila dan murtad.",
+     "huraian": "Rongga badan dan kepala dikira dua perkara, sebab itu jumlahnya sepuluh. Untuk rawatan moden seperti suntikan dan titisan, rujuk panduan JAKIM atau mufti negeri."
+    },
+    {
+     "n": 49,
+     "tajuk": "Sunat puasa dan hari yang dilarang",
+     "arab": "ويستحب في الصوم ثلاثة أشياء: تعجيل الفطر وتأخير السحور وترك الهجر من الكلام. ويحرم صيام خمسة أيام: العيدان وأيام التشريق الثلاثة. ويكره صوم يوم الشك إلا أن يوافق عادة له.",
+     "terjemahan": "Disunatkan dalam puasa tiga perkara: menyegerakan berbuka, melewatkan sahur, dan meninggalkan kata-kata keji. Haram berpuasa lima hari: dua hari raya dan tiga hari tasyrik. Makruh berpuasa pada hari syak kecuali jika bertepatan dengan kebiasaannya.",
+     "huraian": "Hari tasyrik ialah 11, 12 dan 13 Zulhijah. Hari syak ialah 30 Syaaban apabila orang memperkatakan anak bulan kelihatan tetapi tidak sabit.",
+     "nota": "Pendapat yang asah ialah haram, bukan makruh, berpuasa pada hari syak tanpa sebab."
+    },
+    {
+     "n": 50,
+     "tajuk": "Kafarah, qada dan fidyah",
+     "arab": "ومن وطئ في نهار رمضان عامدا في الفرج فعليه القضاء والكفارة وهي عتق رقبة مؤمنة فإن لم يجد فصيام شهرين متتابعين فإن لم يستطع فإطعام ستين مسكينا لكل مسكين مد. ومن مات وعليه صيام من رمضان أطعم عنه لكل يوم مد. والشيخ الهرم إذا عجز عن الصوم يفطر ويطعم عن كل يوم مدا. والحامل والمرضع إن خافتا على أنفسهما أفطرتا وعليهما القضاء وإن خافتا على أولادهما أفطرتا وعليهما القضاء والكفارة عن كل يوم مد وهو رطل وثلث بالعراقي. والمريض والمسافر سفرا طويلا يفطران ويقضيان.",
+     "terjemahan": "Sesiapa bersetubuh dengan sengaja pada siang Ramadan, wajib ke atasnya qada dan kafarah: memerdekakan seorang hamba mukmin; jika tiada, berpuasa dua bulan berturut-turut; jika tidak mampu, memberi makan enam puluh orang miskin, seorang satu cupak (mud). Sesiapa mati dan masih menanggung puasa Ramadan, diberi makan bagi pihaknya satu cupak bagi setiap hari. Orang tua yang lemah dan tidak mampu berpuasa boleh berbuka dan memberi makan satu cupak bagi setiap hari. Perempuan hamil dan menyusukan jika bimbang akan dirinya, berbuka dan wajib qada; jika bimbang akan anaknya, berbuka dan wajib qada serta kafarah satu cupak bagi setiap hari, iaitu satu ratl dan satu pertiga ratl Iraq. Orang sakit dan musafir jauh boleh berbuka dan mengqada.",
+     "huraian": "\"Kafarah satu cupak\" bagi ibu hamil dan menyusukan lazim disebut fidyah.",
+     "nota": "Bagi orang mati yang menanggung puasa, Imam al-Nawawi menguatkan qaul qadim bahawa wali harus berpuasa bagi pihaknya."
+    },
+    {
+     "n": 51,
+     "tajuk": "Iktikaf",
+     "arab": "والاعتكاف سنة مستحبة وله شرطان: النية واللبث في المسجد. ولا يخرج من الاعتكاف المنذور إلا لحاجة الإنسان أو عذر من حيض أو مرض لا يمكن المقام معه. ويبطل بالوطء.",
+     "terjemahan": "Iktikaf adalah sunat yang digalakkan. Syaratnya dua: niat dan berhenti (tinggal) di dalam masjid. Tidak boleh keluar daripada iktikaf nazar melainkan kerana keperluan manusia, atau uzur seperti haid atau sakit yang tidak memungkinkan dia tinggal. Iktikaf batal dengan persetubuhan.",
+     "huraian": "Keperluan manusia ialah seperti membuang air. Iktikaf sunat boleh dilakukan pada bila-bila masa."
+    }
+   ]
+  },
+  {
+   "nama": "Kitab Haji",
+   "arab": "كتاب الحج",
+   "fasal": [
+    {
+     "n": 52,
+     "tajuk": "Syarat wajib, rukun dan wajib haji",
+     "arab": "وشرائط وجوب الحج سبعة أشياء: الإسلام والبلوغ والعقل والحرية ووجود الزاد والراحلة وتخلية الطريق وإمكان المسير. وأركان الحج أربعة: الإحرام مع النية والوقوف بعرفة والطواف بالبيت والسعي بين الصفا والمروة. وأركان العمرة ثلاثة: الإحرام والطواف والسعي والحلق أو التقصير في أحد القولين. وواجبات الحج غير الأركان ثلاثة أشياء: الإحرام من الميقات ورمي الجمار الثلاث والحلق. وسنن الحج سبع: الإفراد وهو تقديم الحج على العمرة والتلبية وطواف القدوم والمبيت بمزدلفة وركعتا الطواف والمبيت بمنى وطواف الوداع. ويتجرد الرجل عند الإحرام عن المخيط ويلبس إزارا ورداء أبيضين.",
+     "terjemahan": "Syarat wajib haji ada tujuh: Islam, baligh, berakal, merdeka, ada bekalan dan kenderaan, jalan yang aman, dan sempat berjalan. Rukun haji ada empat: ihram dengan niat, wukuf di Arafah, tawaf di Baitullah, dan sai antara Safa dan Marwah. Rukun umrah ada tiga: ihram, tawaf dan sai, serta bercukur atau bergunting menurut salah satu daripada dua qaul. Wajib haji selain rukun ada tiga: berihram dari miqat, melontar tiga jamrah, dan bercukur. Sunat haji ada tujuh: ifrad iaitu mendahulukan haji daripada umrah, talbiah, tawaf qudum, bermalam di Muzdalifah, dua rakaat tawaf, bermalam di Mina, dan tawaf wada'. Lelaki menanggalkan pakaian berjahit ketika berihram dan memakai kain serta selendang putih.",
+     "huraian": "Rukun tidak boleh diganti dengan dam, manakala wajib haji yang ditinggalkan diganti dengan dam.",
+     "nota": "Yang muktamad: bercukur atau bergunting ialah rukun haji dan umrah; bermalam di Muzdalifah, bermalam di Mina dan tawaf wada' adalah wajib, bukan sunat. Ikut panduan Tabung Haji ketika mengerjakan haji."
+    },
+    {
+     "n": 53,
+     "tajuk": "Larangan ihram",
+     "arab": "ويحرم على المحرم عشرة أشياء: لبس المخيط وتغطية الرأس من الرجل والوجه والكفين من المرأة وترجيل الشعر وحلقه وتقليم الأظفار والطيب وقتل الصيد وعقد النكاح والوطء والمباشرة بشهوة. وفي جميع ذلك الفدية إلا عقد النكاح فإنه لا ينعقد. ولا يفسده إلا الوطء في الفرج ولا يخرج منه بالفساد. ومن فاته الوقوف بعرفة تحلل بعمل عمرة وعليه القضاء والهدي. ومن ترك ركنا لم يحل من إحرامه حتى يأتي به. ومن ترك واجبا لزمه الدم. ومن ترك سنة لم يلزمه بتركها شيء.",
+     "terjemahan": "Haram ke atas orang yang berihram sepuluh perkara: memakai pakaian berjahit; menutup kepala bagi lelaki, serta muka dan dua tapak tangan bagi perempuan; menyikat rambut; mencukurnya; memotong kuku; memakai wangian; membunuh buruan; akad nikah; bersetubuh; dan bersentuhan dengan syahwat. Semuanya dikenakan fidyah kecuali akad nikah, kerana ia tidak sah. Ihram tidak rosak melainkan dengan persetubuhan pada faraj, dan seseorang tidak keluar daripada ihram dengan sebab rosaknya. Sesiapa yang terlepas wukuf di Arafah, dia bertahallul dengan amalan umrah, serta wajib qada dan hadyu. Sesiapa meninggalkan rukun, dia tidak halal daripada ihramnya sehingga melakukannya. Sesiapa meninggalkan wajib, dia dikenakan dam. Sesiapa meninggalkan sunat, tiada apa-apa ke atasnya.",
+     "huraian": "Pakaian berjahit bermaksud pakaian yang dibentuk mengikut badan seperti baju dan seluar.",
+     "nota": "Matan mengira menyikat rambut sebagai haram, tetapi dalam Syarh al-Muhazzab ia makruh."
+    },
+    {
+     "n": 54,
+     "tajuk": "Dam haji",
+     "arab": "والدماء الواجبة في الإحرام خمسة أشياء: أحدها الدم الواجب بترك نسك وهو على الترتيب شاة فإن لم يجد فصيام عشرة أيام ثلاثة في الحج وسبعة إذا رجع إلى أهله. والثاني الدم الواجب بالحلق والترفه وهو على التخيير شاة أو صوم ثلاثة أيام أو التصدق بثلاثة آصع على ستة مساكين. والثالث الدم الواجب بالإحصار فيتحلل ويهدي شاة. والرابع الدم الواجب بقتل الصيد وهو على التخيير إن كان الصيد مما له مثل أخرج المثل من النعم أو قومه واشترى بقيمته طعاما وتصدق به أو صام عن كل مد يوما، وإن كان الصيد مما لا مثل له أخرج بقيمته طعاما أو صام عن كل مد يوما. والخامس الدم الواجب بالوطء وهو على الترتيب بدنة فإن لم يجدها فبقرة فإن لم يجدها فسبع من الغنم فإن لم يجدها قوم البدنة واشترى بقيمتها طعاما وتصدق به فإن لم يجد صام عن كل مد يوما. ولا يجزئه الهدي ولا الإطعام إلا بالحرم ويجزئه أن يصوم حيث شاء. ولا يجوز قتل صيد الحرم ولا قطع شجره والمحل والمحرم في ذلك سواء.",
+     "terjemahan": "Dam yang wajib dalam ihram ada lima. (1) Dam kerana meninggalkan amalan haji, mengikut tertib: seekor kambing; jika tiada, berpuasa sepuluh hari, tiga hari ketika haji dan tujuh hari apabila pulang kepada keluarga. (2) Dam kerana bercukur dan bersenang-senang, boleh dipilih: seekor kambing, atau berpuasa tiga hari, atau bersedekah tiga sa' kepada enam orang miskin. (3) Dam kerana terhalang (ihsar): bertahallul dan menyembelih seekor kambing. (4) Dam kerana membunuh buruan, boleh dipilih: jika buruan itu ada yang sebanding, dikeluarkan yang sebanding daripada ternakan; atau dinilai harganya, dibeli makanan dengan nilai itu dan disedekahkan; atau berpuasa sehari bagi setiap cupak. Jika tiada yang sebanding, dikeluarkan makanan dengan nilainya atau berpuasa sehari bagi setiap cupak. (5) Dam kerana bersetubuh, mengikut tertib: seekor unta; jika tiada, seekor lembu; jika tiada, tujuh ekor kambing; jika tiada, unta itu dinilai, dibeli makanan dengan nilainya dan disedekahkan; jika tiada, berpuasa sehari bagi setiap cupak. Hadyu dan pemberian makanan hanya memadai di Tanah Haram, tetapi puasa boleh dilakukan di mana-mana. Tidak harus membunuh buruan Tanah Haram atau memotong pokoknya; orang yang berihram dan yang tidak berihram sama sahaja dalam hal ini.",
+     "huraian": "\"Mengikut tertib\" bermaksud tidak berpindah ke pilihan berikutnya kecuali jika tidak mampu; \"boleh dipilih\" bermaksud bebas memilih mana-mana satu."
+    }
+   ]
+  },
+  {
+   "nama": "Kitab Jual Beli dan Muamalat",
+   "arab": "كتاب البيوع",
+   "fasal": [
+    {
+     "n": 55,
+     "tajuk": "Jenis jual beli",
+     "arab": "البيوع ثلاثة أشياء: بيع عين مشاهدة فجائز، وبيع شيء موصوف في الذمة فجائز إذا وجدت الصفة على ما وصف به، وبيع عين غائبة لم تشاهد فلا يجوز. ويصح بيع كل طاهر منتفع به مملوك، ولا يصح بيع عين نجسة ولا ما لا منفعة فيه.",
+     "terjemahan": "Jual beli ada tiga: jual beli barang yang dilihat, maka harus; jual beli sesuatu yang disifatkan dalam tanggungan, maka harus jika sifatnya didapati seperti yang disifatkan; dan jual beli barang yang tiada di hadapan serta tidak dilihat, maka tidak harus. Sah menjual setiap benda yang suci, bermanfaat dan dimiliki. Tidak sah menjual benda najis dan benda yang tiada manfaat.",
+     "huraian": "\"Dalam tanggungan\" (fi al-zimmah) bermaksud barang itu ditentukan dengan sifat, bukan barang tertentu yang ada di depan mata."
+    },
+    {
+     "n": 56,
+     "tajuk": "Riba",
+     "arab": "والربا في الذهب والفضة والمطعومات. ولا يجوز بيع الذهب بالذهب ولا الفضة كذلك إلا متماثلا نقدا. ولا بيع ما ابتاعه حتى يقبضه. ولا بيع اللحم بالحيوان. ويجوز بيع الذهب بالفضة متفاضلا نقدا. وكذلك المطعومات لا يجوز بيع الجنس منها بمثله إلا متماثلا نقدا ويجوز بيع الجنس منها بغيره متفاضلا نقدا. ولا يجوز بيع الغرر.",
+     "terjemahan": "Riba berlaku pada emas, perak dan makanan. Tidak harus menjual emas dengan emas, demikian juga perak dengan perak, melainkan sama banyak dan tunai. Tidak harus menjual barang yang dibeli sehingga diterima. Tidak harus menjual daging dengan haiwan. Harus menjual emas dengan perak secara berlebih kurang jika tunai. Begitu juga makanan: tidak harus menjual sejenis dengan sejenisnya melainkan sama banyak dan tunai, dan harus menjual satu jenis dengan jenis lain secara berlebih kurang jika tunai. Tidak harus jual beli yang mengandungi gharar.",
+     "huraian": "Gharar ialah ketidakpastian pada akad, seperti menjual burung di udara. \"Tunai\" di sini turut menuntut serah terima dalam majlis akad."
+    },
+    {
+     "n": 57,
+     "tajuk": "Khiyar",
+     "arab": "والمتبايعان بالخيار ما لم يتفرقا، ولهما أن يشترطا الخيار إلى ثلاثة أيام. وإذا وجد بالمبيع عيب فللمشتري رده. ولا يجوز بيع الثمرة مطلقا إلا بعد بدو صلاحها. ولا بيع ما فيه الربا بجنسه رطبا إلا اللبن.",
+     "terjemahan": "Penjual dan pembeli mempunyai khiyar selagi belum berpisah, dan kedua-duanya boleh mensyaratkan khiyar hingga tiga hari. Jika terdapat aib pada barang, pembeli boleh memulangkannya. Tidak harus menjual buah secara mutlak melainkan selepas nyata baiknya (mula masak). Tidak harus menjual barang ribawi dengan sejenisnya ketika basah, kecuali susu.",
+     "huraian": "Khiyar ialah hak memilih sama ada meneruskan atau membatalkan jual beli. Di sini ada tiga: khiyar majlis, khiyar syarat dan khiyar aib."
+    },
+    {
+     "n": 58,
+     "tajuk": "Salam",
+     "arab": "ويصح السلم حالا ومؤجلا فيما تكامل فيه خمس شرائط: أن يكون مضبوطا بالصفة وأن يكون جنسا لم يختلط به غيره ولم تدخله النار لإحالته وأن لا يكون معينا ولا من معين. ثم لصحة المسلم فيه ثمانية شرائط وهو أن يصفه بعد ذكر جنسه ونوعه بالصفات التي يختلف بها الثمن وأن يذكر قدره بما ينفي الجهالة عنه وإن كان مؤجلا ذكر وقت محله وأن يكون موجودا عند الاستحقاق في الغالب وأن يذكر موضع قبضه وأن يكون الثمن معلوما وأن يتقابضا قبل التفرق وأن يكون عقد السلم ناجزا لا يدخله خيار الشرط.",
+     "terjemahan": "Akad salam sah secara segera dan bertangguh pada barang yang cukup lima syarat: dapat ditentukan dengan sifat; satu jenis yang tidak bercampur dengan yang lain; tidak dimasukkan ke dalam api untuk mengubahnya; bukan barang yang ditentukan; dan bukan sebahagian daripada barang yang ditentukan. Untuk sahnya barang yang ditempah ada lapan syarat: disifatkan selepas disebut jenis dan bahagiannya dengan sifat yang membezakan harga; disebut kadarnya sehingga hilang kejahilan; jika bertangguh, disebut waktu serahannya; biasanya ada ketika waktu serahan; disebut tempat penerimaannya; harganya diketahui; harga diserah terima sebelum berpisah; dan akad salam itu putus tanpa khiyar syarat.",
+     "huraian": "Salam ialah menjual barang yang disifatkan dalam tanggungan dengan bayaran penuh di awal."
+    },
+    {
+     "n": 59,
+     "tajuk": "Gadaian",
+     "arab": "وكل ما جاز بيعه جاز رهنه في الديون إذا استقر ثبوتها في الذمة. وللراهن الرجوع فيه ما لم يقبضه، ولا يضمنه المرتهن إلا بالتعدي، وإذا قبض بعض الحق لم يخرج شيء من الرهن حتى يقضي جميعه.",
+     "terjemahan": "Setiap benda yang harus dijual harus digadaikan bagi hutang yang telah tetap dalam tanggungan. Penggadai boleh menarik balik selagi pemegang gadaian belum menerimanya. Pemegang gadaian tidak menanggung kerosakan melainkan jika dia melampau. Jika sebahagian hutang diterima, tiada bahagian gadaian yang dilepaskan sehingga semuanya dibayar.",
+     "huraian": "Gadaian ialah jaminan hutang, bukan pindah milik."
+    },
+    {
+     "n": 60,
+     "tajuk": "Orang yang disekat hartanya",
+     "arab": "والحجر على ستة: الصبي والمجنون والسفيه المبذر لماله والمفلس الذي ارتكبته الديون والمريض فيما زاد على الثلث والعبد الذي لم يؤذن له في التجارة. وتصرف الصبي والمجنون والسفيه غير صحيح، وتصرف المفلس يصح في ذمته دون أعيان ماله، وتصرف المريض فيما زاد على الثلث موقوف على إجازة الورثة من بعده، وتصرف العبد يكون في ذمته يتبع به بعد عتقه.",
+     "terjemahan": "Sekatan urusan harta (hajr) dikenakan ke atas enam orang: kanak-kanak, orang gila, orang safih yang membazirkan hartanya, orang muflis yang ditimpa hutang, orang sakit (yang membawa mati) pada harta melebihi satu pertiga, dan hamba yang tidak diizinkan berniaga. Urusan kanak-kanak, orang gila dan orang safih tidak sah. Urusan orang muflis sah pada tanggungannya, bukan pada harta yang ada. Urusan orang sakit pada harta melebihi satu pertiga bergantung pada keizinan waris selepas kematiannya. Urusan hamba menjadi tanggungannya dan dituntut selepas dia merdeka.",
+     "huraian": "Hajr bertujuan menjaga harta orang itu sendiri, atau menjaga hak orang lain seperti pemiutang dan waris."
+    },
+    {
+     "n": 61,
+     "tajuk": "Perdamaian",
+     "arab": "ويصح الصلح مع الإقرار في الأموال وما أفضى إليها، وهو نوعان: إبراء ومعاوضة. فالإبراء اقتصاره من حقه على بعضه ولا يجوز تعليقه على شرط. والمعاوضة عدوله عن حقه إلى غيره ويجري عليه حكم البيع. ويجوز للإنسان أن يشرع روشنا في طريق نافذ بحيث لا يتضرر المار به ولا يجوز في الدرب المشترك إلا بإذن الشركاء. ويجوز تقديم الباب في الدرب المشترك ولا يجوز تأخيره إلا بإذن الشركاء.",
+     "terjemahan": "Perdamaian (sulh) sah dengan adanya pengakuan, pada harta dan perkara yang membawa kepada harta. Ia dua jenis: pelepasan dan pertukaran. Pelepasan ialah memadai dengan sebahagian haknya, dan tidak boleh digantungkan pada syarat. Pertukaran ialah berpindah daripada haknya kepada yang lain, dan hukum jual beli berlaku padanya. Seseorang harus membina anjung yang terkeluar ke jalan awam dengan syarat tidak memudaratkan orang lalu-lalang, tetapi tidak harus pada lorong milik bersama melainkan dengan izin rakan kongsi. Harus memajukan pintu (ke arah muka lorong) pada lorong bersama, dan tidak harus mengundurkannya melainkan dengan izin rakan kongsi.",
+     "huraian": "Fasal ini turut menjadi asas adab berjiran dan penggunaan ruang bersama."
+    },
+    {
+     "n": 62,
+     "tajuk": "Pemindahan hutang",
+     "arab": "وشرائط الحوالة أربعة أشياء: رضا المحيل وقبول المحتال وكون الحق مستقرا في الذمة واتفاق ما في ذمة المحيل والمحال عليه في الجنس والنوع والحلول والتأجيل، وتبرأ بها ذمة المحيل.",
+     "terjemahan": "Syarat hiwalah ada empat: reda orang yang memindahkan, penerimaan orang yang dipindahkan haknya, hak itu tetap dalam tanggungan, dan persamaan hutang pada tanggungan pemindah dengan hutang pihak yang dipindahkan kepadanya dari segi jenis, bahagian, segera dan tangguhnya. Dengan hiwalah, bebaslah tanggungan pemindah.",
+     "huraian": "Contoh: Ali berhutang dengan Bakar, dan Umar berhutang dengan Ali. Ali memindahkan tuntutan Bakar kepada Umar."
+    },
+    {
+     "n": 63,
+     "tajuk": "Jaminan hutang",
+     "arab": "ويصح ضمان الديون المستقرة في الذمة إذا علم قدرها. ولصاحب الحق مطالبة من شاء من الضامن والمضمون عنه إذا كان الضمان على ما بينا. وإذا غرم الضامن رجع على المضمون عنه إذا كان الضمان والقضاء بإذنه. ولا يصح ضمان المجهول ولا ما لم يجب إلا درك المبيع.",
+     "terjemahan": "Sah menjamin hutang yang tetap dalam tanggungan jika diketahui kadarnya. Pemilik hak boleh menuntut sesiapa yang dikehendakinya, sama ada penjamin atau orang yang dijamin, jika jaminan itu seperti yang diterangkan. Apabila penjamin membayar, dia boleh menuntut balik daripada orang yang dijamin jika jaminan dan bayaran itu dengan izinnya. Tidak sah menjamin sesuatu yang tidak diketahui atau yang belum wajib, kecuali darak barang jualan.",
+     "huraian": "Darak ialah jaminan memulangkan harga jika barang yang dijual didapati milik orang lain atau cacat."
+    },
+    {
+     "n": 64,
+     "tajuk": "Jaminan menghadirkan orang",
+     "arab": "والكفالة بالبدن جائزة إذا كان على المكفول به حق لآدمي.",
+     "terjemahan": "Jaminan menghadirkan badan (kafalah) adalah harus jika orang yang dijamin itu menanggung hak manusia.",
+     "huraian": "Penjamin menanggung kewajipan menghadirkan orang itu, bukan membayar hutangnya."
+    },
+    {
+     "n": 65,
+     "tajuk": "Perkongsian",
+     "arab": "وللشركة خمس شرائط: أن يكون على ناض من الدراهم والدنانير وأن يتفقا في الجنس والنوع وأن يخلطا المالين وأن يأذن كل واحد منهما لصاحبه في التصرف وأن يكون الربح والخسران على قدر المالين. ولكل واحد منهما فسخها متى شاء، ومتى مات أحدهما بطلت.",
+     "terjemahan": "Perkongsian (syarikah) mempunyai lima syarat: modalnya wang tunai dirham dan dinar, sama jenis dan bahagiannya, kedua-dua harta dicampurkan, setiap seorang mengizinkan rakannya berurusan, dan untung rugi mengikut kadar harta. Setiap seorang boleh membatalkannya pada bila-bila masa, dan apabila salah seorang mati, ia terbatal.",
+     "huraian": "Ini ialah syarikat 'inan. Untung rugi mengikut kadar modal, bukan kadar kerja.",
+     "nota": "Modal tidak semestinya dirham dan dinar; perkongsian sah juga pada harta mithli (yang ada tandingannya) seperti gandum."
+    },
+    {
+     "n": 66,
+     "tajuk": "Wakalah",
+     "arab": "وكل ما جاز للإنسان التصرف فيه بنفسه جاز له أن يوكل أو يتوكل فيه. والوكالة عقد جائز ولكل منهما فسخها متى شاء وتنفسخ بموت أحدهما. والوكيل أمين فيما يقبضه وفيما يصرفه ولا يضمن إلا بالتفريط. ولا يجوز أن يبيع ويشتري إلا بثلاثة شرائط: أن يبيع بثمن المثل وأن يكون نقدا بنقد البلد ولا يجوز أن يبيع من نفسه ولا يقر على موكله إلا بإذنه.",
+     "terjemahan": "Setiap urusan yang seseorang boleh lakukan sendiri, harus dia mewakilkannya atau menjadi wakil padanya. Wakalah ialah akad yang harus (tidak mengikat); kedua-dua pihak boleh membatalkannya pada bila-bila masa, dan ia terbatal dengan kematian salah seorang. Wakil ialah pemegang amanah pada apa yang diterima dan dibelanjakannya, dan tidak menanggung ganti rugi melainkan kerana cuai. Dia tidak harus menjual dan membeli melainkan dengan syarat: menjual dengan harga pasaran, secara tunai, dan dengan mata wang negeri itu. Dia tidak harus menjual kepada dirinya sendiri dan tidak membuat pengakuan bagi pihak pewakil melainkan dengan izinnya.",
+     "huraian": "Syarat harga, tunai dan mata wang ini berlaku apabila pewakil tidak menentukan yang lain."
+    },
+    {
+     "n": 67,
+     "tajuk": "Ikrar",
+     "arab": "والمقر به ضربان: حق الله تعالى وحق الآدمي. فحق الله تعالى يصح الرجوع فيه عن الإقرار به وحق الآدمي لا يصح الرجوع فيه عن الإقرار به. وتفتقر صحة الإقرار إلى ثلاثة شرائط: البلوغ والعقل والاختيار وإن كان بمال اعتبر فيه شرط رابع وهو الرشد. وإذا أقر بمجهول رجع إليه في بيانه. ويصح الاستثناء في الإقرار إذا وصله به. وهو في حال الصحة والمرض سواء.",
+     "terjemahan": "Perkara yang diakui ada dua: hak Allah dan hak manusia. Pengakuan pada hak Allah boleh ditarik balik, manakala pada hak manusia tidak boleh. Sah pengakuan memerlukan tiga syarat: baligh, berakal dan dengan pilihan sendiri. Jika berkaitan harta, ditambah syarat keempat iaitu rusyd (matang mengurus harta). Jika seseorang mengakui sesuatu yang tidak jelas, dirujuk kepadanya untuk penjelasan. Pengecualian dalam pengakuan adalah sah jika disambung dengannya. Pengakuan ketika sihat dan sakit adalah sama.",
+     "huraian": "Contoh pengecualian: \"Saya berhutang dengannya sepuluh kecuali tiga\", maka yang wajib ialah tujuh."
+    },
+    {
+     "n": 68,
+     "tajuk": "Pinjam pakai",
+     "arab": "وكل ما يمكن الانتفاع به مع بقاء عينه جازت إعارته إذا كانت منافعه آثارا. وتجوز العارية مطلقا ومقيدا بمدة. وهي مضمونة على المستعير بقيمتها يوم تلفها.",
+     "terjemahan": "Setiap benda yang boleh dimanfaatkan sedang bendanya kekal, harus dipinjamkan jika manfaatnya berupa kesan (bukan benda). Pinjaman harus secara mutlak atau dengan tempoh. Ia dalam jaminan peminjam dengan nilainya pada hari ia rosak.",
+     "huraian": "Manfaat berupa kesan ialah seperti memakai baju atau menunggang; bukan mengambil benda seperti susu atau buah."
+    },
+    {
+     "n": 69,
+     "tajuk": "Rampasan harta",
+     "arab": "ومن غصب مالا لأحد لزمه رده وأرش نقصه وأجرة مثله. فإن تلف ضمنه بمثله إن كان له مثل أو بقيمته إن لم يكن له مثل أكثر ما كانت من يوم الغصب إلى يوم التلف.",
+     "terjemahan": "Sesiapa merampas harta seseorang, wajib memulangkannya, membayar kadar kekurangannya dan sewa yang sepadan. Jika harta itu musnah, dia menggantinya dengan yang serupa jika ada; jika tiada, dengan nilainya yang tertinggi dari hari rampasan hingga hari musnah.",
+     "huraian": "Fasal ini menunjukkan tanggungan perampas meliputi harta, kekurangan nilai dan manfaat yang terlepas."
+    },
+    {
+     "n": 70,
+     "tajuk": "Syuf'ah",
+     "arab": "والشفعة واجبة بالخلطة دون الجوار فيما ينقسم دون ما لا ينقسم وفي كل ما لا ينقل من الأرض كالعقار وغيره بالثمن الذي وقع عليه البيع. وهي على الفور فإن أخرها مع القدرة عليها بطلت. وإذا تزوج امرأة على شقص أخذه الشفيع بمهر المثل. وإن كان الشفعاء جماعة استحقوها على قدر الأملاك.",
+     "terjemahan": "Hak syuf'ah sabit kerana perkongsian, bukan kerana kejiranan; pada harta yang boleh dibahagi, bukan yang tidak boleh dibahagi; dan pada setiap yang tidak dipindahkan daripada tanah seperti hartanah dan lainnya, dengan harga yang dijual. Ia mesti dituntut segera; jika dilewatkan sedang mampu, ia terbatal. Jika seseorang mengahwini perempuan dengan mahar bahagian harta kongsi, pemilik syuf'ah mengambilnya dengan bayaran mahar misil. Jika pemilik syuf'ah ramai, mereka berhak mengikut kadar pemilikan.",
+     "huraian": "Syuf'ah ialah hak rakan kongsi lama untuk mengambil bahagian yang dijual kepada orang luar dengan harga jualannya."
+    },
+    {
+     "n": 71,
+     "tajuk": "Mudarabah",
+     "arab": "وللقراض أربعة شرائط: أن يكون على ناض من الدراهم والدنانير وأن يأذن رب المال للعامل في التصرف مطلقا أو فيما لا ينقطع وجوده غالبا وأن يشترط له جزءا معلوما من الربح وأن لا يقدر بمدة. ولا ضمان على العامل إلا بعدوان. وإذا حصل ربح وخسران جبر الخسران بالربح.",
+     "terjemahan": "Qirad (mudarabah) mempunyai empat syarat: modalnya wang tunai dirham dan dinar; pemilik modal mengizinkan pengusaha berurusan secara mutlak atau pada barang yang biasanya tidak putus; ditetapkan baginya bahagian untung yang diketahui; dan tidak dihadkan tempoh. Pengusaha tidak menanggung ganti rugi melainkan kerana melampaui batas. Jika ada untung dan rugi, kerugian ditampung dengan keuntungan.",
+     "huraian": "Pemilik modal menyediakan wang, pengusaha menyediakan kerja, dan untung dikongsi mengikut nisbah."
+    },
+    {
+     "n": 72,
+     "tajuk": "Musaqah",
+     "arab": "والمساقاة جائزة على النخل والكرم ولها شرطان: أحدهما أن يقدرها بمدة معلومة والثاني أن يعين للعامل جزءا معلوما من الثمرة. ثم العمل فيها على ضربين: عمل يعود نفعه إلى الثمرة فهو على العامل وعمل يعود نفعه إلى الأرض فهو على رب المال.",
+     "terjemahan": "Musaqah harus pada pokok kurma dan anggur. Syaratnya dua: ditetapkan tempoh yang diketahui, dan ditentukan bagi pekerja bahagian yang diketahui daripada buahnya. Kerja padanya dua jenis: kerja yang manfaatnya kembali kepada buah ditanggung pekerja, dan kerja yang manfaatnya kembali kepada tanah ditanggung pemilik.",
+     "huraian": "Musaqah ialah menyerahkan kebun kepada orang lain untuk dijaga dengan upah sebahagian buahnya."
+    },
+    {
+     "n": 73,
+     "tajuk": "Sewa dan upah",
+     "arab": "وكل ما أمكن الانتفاع به مع بقاء عينه صحت إجارته إذا قدرت منفعته بأحد أمرين: بمدة أو عمل. وإطلاقها يقتضي تعجيل الأجرة إلا أن يشترط التأجيل. ولا تبطل الإجارة بموت أحد المتعاقدين وتبطل بتلف العين المستأجرة. ولا ضمان على الأجير إلا بعدوان.",
+     "terjemahan": "Setiap benda yang boleh dimanfaatkan sedang bendanya kekal, sah disewakan jika manfaatnya ditentukan dengan salah satu dua perkara: tempoh atau kerja. Akad yang mutlak menuntut upah dibayar segera melainkan disyaratkan bertangguh. Sewaan tidak terbatal dengan kematian salah satu pihak, tetapi terbatal dengan musnahnya barang sewaan. Pekerja upahan tidak menanggung ganti rugi melainkan kerana melampaui batas.",
+     "huraian": "Ijarah meliputi sewa barang dan upah kerja manusia."
+    },
+    {
+     "n": 74,
+     "tajuk": "Ju'alah",
+     "arab": "والجعالة جائزة وهو أن يشترط في رد ضالته عوضا معلوما فإذا ردها استحق ذلك العوض المشروط.",
+     "terjemahan": "Ju'alah adalah harus, iaitu mensyaratkan ganjaran yang diketahui bagi memulangkan barangnya yang hilang. Apabila seseorang memulangkannya, dia berhak mendapat ganjaran yang disyaratkan itu.",
+     "huraian": "Berbeza daripada upah biasa, ganjaran ju'alah hanya layak diterima setelah kerja selesai."
+    },
+    {
+     "n": 75,
+     "tajuk": "Muzara'ah",
+     "arab": "وإذا دفع إلى رجل أرضا ليزرعها وشرط له جزءا معلوما من ريعها لم يجز. وإن أكراه إياها بذهب أو فضة أو شرط له طعاما معلوما في ذمته جاز.",
+     "terjemahan": "Jika seseorang menyerahkan tanah kepada orang lain untuk ditanam dan mensyaratkan baginya bahagian tertentu daripada hasilnya, tidak harus. Jika dia menyewakannya dengan emas atau perak, atau mensyaratkan makanan yang diketahui dalam tanggungannya, harus.",
+     "huraian": "Larangan ini kerana hasil tanaman belum diketahui, jadi sewanya tidak pasti.",
+     "nota": "Sebahagian ulama mazhab, termasuk Imam al-Nawawi mengikut Ibn al-Munzir, memilih pendapat yang mengharuskannya."
+    },
+    {
+     "n": 76,
+     "tajuk": "Membuka tanah terbiar",
+     "arab": "وإحياء الموات جائز بشرطين: أن يكون المحيي مسلما وأن تكون الأرض حرة لم يجر عليها ملك لمسلم. وصفة الإحياء ما كان في العادة عمارة للمحيا. ويجب بذل الماء بثلاثة شرائط: أن يفضل عن حاجته وأن يحتاج إليه غيره لنفسه أو لبهيمته وأن يكون مما يستخلف في بئر أو عين.",
+     "terjemahan": "Membuka tanah mati (ihya' al-mawat) adalah harus dengan dua syarat: yang membukanya orang Islam, dan tanah itu bebas serta tidak pernah dimiliki oleh orang Islam. Cara membukanya ialah apa yang dianggap pada adat sebagai pemakmuran tanah itu. Wajib memberikan air dengan tiga syarat: ia berlebihan daripada keperluannya, orang lain memerlukannya untuk diri atau binatangnya, dan air itu daripada jenis yang berganti di perigi atau mata air.",
+     "huraian": "Di Malaysia, pemilikan tanah tertakluk kepada undang-undang tanah negeri."
+    },
+    {
+     "n": 77,
+     "tajuk": "Wakaf",
+     "arab": "والوقف جائز بثلاثة شرائط: أن يكون مما ينتفع به مع بقاء عينه وأن يكون على أصل موجود وفرع لا ينقطع وأن لا يكون في محظور. وهو على ما شرط الواقف من تقديم أو تأخير أو تسوية أو تفضيل.",
+     "terjemahan": "Wakaf adalah harus dengan tiga syarat: benda yang boleh dimanfaatkan sedang bendanya kekal; kepada penerima asal yang wujud dan penerima cabang yang tidak terputus; dan bukan pada perkara yang dilarang. Ia mengikut syarat pewakaf sama ada mendahulukan, mengemudiankan, menyamakan atau melebihkan.",
+     "huraian": "Di Malaysia, Majlis Agama Islam Negeri lazimnya menjadi pemegang amanah wakaf."
+    },
+    {
+     "n": 78,
+     "tajuk": "Hibah",
+     "arab": "وكل ما جاز بيعه جازت هبته. ولا تلزم الهبة إلا بالقبض وإذا قبضها الموهوب له لم يكن للواهب أن يرجع فيها إلا أن يكون والدا. وإذا أعمر شيئا أو أرقبه كان للمعمر أو للمرقب ولورثته من بعده.",
+     "terjemahan": "Setiap benda yang harus dijual, harus dihibahkan. Hibah tidak mengikat melainkan dengan penerimaan. Apabila penerima telah menerimanya, pemberi tidak boleh menarik balik kecuali jika dia ibu bapa. Jika seseorang memberi sesuatu secara 'umra atau ruqba, ia menjadi milik penerima dan waris selepasnya.",
+     "huraian": "'Umra ialah pemberian \"seumur hidupmu\"; ruqba ialah pemberian dengan syarat kembali kepada yang hidup lebih lama. Bagi hibah harta sebenar, dapatkan nasihat peguam syarie."
+    },
+    {
+     "n": 79,
+     "tajuk": "Barang tercicir",
+     "arab": "وإذا وجد لقطة في موات أو طريق فله أخذها وتركها، وأخذها أولى من تركها إن كان على ثقة من القيام بها. وإذا أخذها وجب عليه أن يعرف ستة أشياء: وعاءها وعفاصها ووكاءها وجنسها وعددها ووزنها ويحفظها في حرز مثلها. ثم إذا أراد تملكها عرفها سنة على أبواب المساجد وفي الموضع الذي وجدها فيه، فإن لم يجد صاحبها كان له أن يتملكها بشرط الضمان.",
+     "terjemahan": "Jika seseorang menjumpai barang tercicir di tanah terbiar atau jalan, dia boleh mengambil atau meninggalkannya; mengambilnya lebih utama jika dia yakin dapat menguruskannya. Apabila mengambilnya, wajib dia mengenal pasti enam perkara: bekasnya, penutupnya, pengikatnya, jenisnya, bilangannya dan timbangannya, serta menyimpannya di tempat simpanan yang sesuai. Kemudian jika hendak memilikinya, dia mengumumkannya selama setahun di pintu-pintu masjid dan di tempat ia dijumpai. Jika tidak ditemui pemiliknya, dia boleh memilikinya dengan syarat menanggung ganti.",
+     "huraian": "\"Syarat menanggung ganti\" bermaksud wajib memulangkan barang itu atau gantinya jika pemilik datang kemudian."
+    },
+    {
+     "n": 80,
+     "tajuk": "Jenis barang tercicir",
+     "arab": "واللقطة على أربعة أضرب: أحدها ما يبقى على الدوام فهذا حكمه. والثاني ما لا يبقى كالطعام الرطب فهو مخير بين أكله وغرمه أو بيعه وحفظ ثمنه. والثالث ما يبقى بعلاج كالرطب فيفعل ما فيه المصلحة من بيعه وحفظ ثمنه أو تجفيفه وحفظه. والرابع ما يحتاج إلى نفقة كالحيوان وهو ضربان: حيوان لا يمتنع بنفسه فهو مخير بين أكله وغرم ثمنه أو تركه والتطوع بالإنفاق عليه أو بيعه وحفظ ثمنه، وحيوان يمتنع بنفسه فإن وجده في الصحراء تركه وإن وجده في الحضر فهو مخير بين الأشياء الثلاثة فيه.",
+     "terjemahan": "Barang tercicir ada empat jenis. Pertama, yang kekal selamanya; hukumnya seperti yang disebutkan. Kedua, yang tidak kekal seperti makanan basah; dia memilih antara memakannya dan mengganti, atau menjualnya dan menyimpan harganya. Ketiga, yang kekal dengan diusahakan seperti kurma basah; dia melakukan yang bermaslahat, sama ada menjual dan menyimpan harganya atau mengeringkan dan menyimpannya. Keempat, yang memerlukan belanja seperti haiwan, dan ia dua jenis: haiwan yang tidak dapat mempertahankan diri, dia memilih antara memakannya dan mengganti harganya, membiarkannya dan membelanjainya secara sukarela, atau menjualnya dan menyimpan harganya; dan haiwan yang dapat mempertahankan diri, jika dijumpai di padang pasir ditinggalkan, dan jika dijumpai di kawasan kediaman dia memilih antara tiga perkara itu.",
+     "huraian": "Haiwan yang dapat mempertahankan diri ialah seperti unta; yang tidak dapat ialah seperti kambing."
+    },
+    {
+     "n": 81,
+     "tajuk": "Anak terbuang",
+     "arab": "وإذا وجد لقيط بقارعة الطريق فأخذه وتربيته وكفالته واجبة على الكفاية. ولا يقر إلا في يد أمين. فإن وجد معه مال أنفق عليه الحاكم منه وإن لم يوجد معه مال فنفقته في بيت المال.",
+     "terjemahan": "Jika dijumpai anak terbuang (laqit) di tepi jalan, mengambil, mendidik dan memeliharanya adalah fardu kifayah. Dia tidak dibiarkan melainkan di tangan orang yang amanah. Jika ada harta bersamanya, hakim membelanjainya daripada harta itu; jika tiada, nafkahnya daripada Baitulmal.",
+     "huraian": "Jika menjumpai bayi terbuang, segera hubungi polis, hospital atau Jabatan Kebajikan Masyarakat."
+    },
+    {
+     "n": 82,
+     "tajuk": "Simpanan amanah",
+     "arab": "والوديعة أمانة يستحب قبولها لمن قام بالأمانة فيها. ولا يضمن إلا بالتعدي. وقول المودع مقبول في ردها على المودع. وعليه أن يحفظها في حرز مثلها. وإذا طولب بها فلم يخرجها مع القدرة عليها حتى تلفت ضمن.",
+     "terjemahan": "Barang simpanan (wadi'ah) ialah amanah; disunatkan menerimanya bagi orang yang mampu menunaikan amanah itu. Dia tidak menanggung ganti melainkan kerana melampaui batas. Kata-kata penyimpan diterima dalam hal memulangkannya kepada penyerah. Wajib dia menyimpannya di tempat yang sesuai. Jika diminta tetapi dia tidak menyerahkannya sedang dia mampu sehingga rosak, dia menanggungnya.",
+     "huraian": "Orang yang tidak mampu menjaga amanah tidak patut menerimanya."
+    }
+   ]
+  },
+  {
+   "nama": "Kitab Faraid dan Wasiat",
+   "arab": "كتاب الفرائض والوصايا",
+   "fasal": [
+    {
+     "n": 83,
+     "tajuk": "Siapa yang mewarisi",
+     "arab": "والوارثون من الرجال عشرة: الابن وابن الابن وإن سفل والأب والجد وإن علا والأخ وابن الأخ وإن تراخى والعم وابن العم وإن تباعدا والزوج والمولى المعتق. والوارثات من النساء سبع: البنت وبنت الابن والأم والجدة والأخت والزوجة والمولاة المعتقة. ومن لا يسقط بحال خمسة: الزوجان والأبوان وولد الصلب. ومن لا يرث بحال سبعة: العبد والمدبر وأم الولد والمكاتب والقاتل والمرتد وأهل ملتين. وأقرب العصبات الابن ثم ابنه ثم الأب ثم أبوه ثم الأخ للأب والأم ثم الأخ للأب ثم ابن الأخ للأب والأم ثم ابن الأخ للأب ثم العم على هذا الترتيب ثم ابنه فإن عدمت العصبات فالمولى المعتق.",
+     "terjemahan": "Waris lelaki ada sepuluh: anak lelaki, cucu lelaki daripada anak lelaki hingga ke bawah, bapa, datuk hingga ke atas, saudara lelaki, anak saudara lelaki walaupun jauh, bapa saudara, anak bapa saudara walaupun jauh, suami, dan bekas tuan yang memerdekakan. Waris perempuan ada tujuh: anak perempuan, cucu perempuan daripada anak lelaki, ibu, nenek, saudara perempuan, isteri, dan perempuan yang memerdekakan. Yang tidak gugur sama sekali ada lima: suami, isteri, ibu, bapa dan anak kandung. Yang tidak mewarisi sama sekali ada tujuh: hamba, hamba mudabbar, ummu walad, hamba mukatab, pembunuh, orang murtad, dan orang berlainan agama. Asabah yang paling hampir: anak lelaki, kemudian anaknya, kemudian bapa, kemudian datuk, kemudian saudara seibu sebapa, kemudian saudara sebapa, kemudian anak saudara seibu sebapa, kemudian anak saudara sebapa, kemudian bapa saudara mengikut tertib ini, kemudian anaknya. Jika tiada asabah, maka bekas tuan yang memerdekakan.",
+     "huraian": "Asabah ialah waris yang mengambil baki selepas bahagian tetap, atau semua harta jika tiada waris lain. Bagi pembahagian sebenar, rujuk Mahkamah Syariah."
+    },
+    {
+     "n": 84,
+     "tajuk": "Bahagian yang ditetapkan",
+     "arab": "والفروض المذكورة في كتاب الله تعالى ستة: النصف والربع والثمن والثلثان والثلث والسدس. فالنصف فرض خمسة: البنت وبنت الابن والأخت من الأب والأم والأخت من الأب والزوج إذا لم يكن معه ولد. والربع فرض اثنين: الزوج مع الولد أو ولد الابن وهو فرض الزوجة والزوجات مع عدم الولد أو ولد الابن. والثمن فرض الزوجة والزوجات مع الولد أو ولد الابن. والثلثان فرض أربعة: البنتين وبنتي الابن والأختين من الأب والأم والأختين من الأب. والثلث فرض اثنين: الأم إذا لم تحجب وهو للاثنين فصاعدا من الإخوة والأخوات من ولد الأم.",
+     "terjemahan": "Bahagian yang disebut dalam kitab Allah ada enam: separuh, satu perempat, satu perlapan, dua pertiga, satu pertiga dan satu perenam. Separuh ialah bahagian lima orang: anak perempuan, cucu perempuan daripada anak lelaki, saudara perempuan seibu sebapa, saudara perempuan sebapa, dan suami jika tiada anak. Satu perempat ialah bahagian dua: suami apabila ada anak atau cucu daripada anak lelaki, dan isteri (seorang atau lebih) apabila tiada anak atau cucu daripada anak lelaki. Satu perlapan ialah bahagian isteri (seorang atau lebih) apabila ada anak atau cucu daripada anak lelaki. Dua pertiga ialah bahagian empat: dua anak perempuan, dua cucu perempuan daripada anak lelaki, dua saudara perempuan seibu sebapa, dan dua saudara perempuan sebapa. Satu pertiga ialah bahagian dua: ibu jika tidak terhijab, dan dua orang atau lebih saudara seibu lelaki atau perempuan.",
+     "huraian": "Bahagian ini berasaskan Surah al-Nisa', ayat 11, 12 dan 176. Setiap bahagian mempunyai syarat yang diperincikan dalam ilmu faraid."
+    },
+    {
+     "n": 85,
+     "tajuk": "Satu perenam, hijab dan asabah dengan saudara",
+     "arab": "والسدس فرض سبعة: الأم مع الولد أو ولد الابن أو اثنين فصاعدا من الإخوة والأخوات وهو للجدة عند عدم الأم ولبنت الابن مع بنت الصلب وهو للأخت من الأب مع الأخت من الأب والأم وهو فرض الأب مع الولد أو ولد الابن وفرض الجد عند عدم الأب وهو فرض الواحد من ولد الأم. وتسقط الجدات بالأم والأجداد بالأب. ويسقط ولد الأم مع أربعة: الولد وولد الابن والأب والجد. ويسقط الأخ للأب والأم مع ثلاثة: الابن وابن الابن والأب. ويسقط ولد الأب بهؤلاء الثلاثة وبالأخ للأب والأم. وأربعة يعصبون أخواتهم: الابن وابن الابن والأخ من الأب والأم والأخ من الأب. وأربعة يرثون دون أخواتهم وهم الأعمام وبنو الأعمام وبنو الأخ وعصبات المولى المعتق.",
+     "terjemahan": "Satu perenam ialah bahagian tujuh orang: ibu apabila ada anak, cucu daripada anak lelaki, atau dua orang atau lebih saudara; nenek ketika tiada ibu; cucu perempuan daripada anak lelaki bersama anak perempuan kandung; saudara perempuan sebapa bersama saudara perempuan seibu sebapa; bapa apabila ada anak atau cucu daripada anak lelaki; datuk ketika tiada bapa; dan seorang saudara seibu. Nenek gugur dengan ibu, dan datuk gugur dengan bapa. Saudara seibu gugur dengan empat: anak, cucu daripada anak lelaki, bapa dan datuk. Saudara lelaki seibu sebapa gugur dengan tiga: anak lelaki, cucu lelaki daripada anak lelaki, dan bapa. Saudara sebapa gugur dengan tiga orang ini dan dengan saudara lelaki seibu sebapa. Empat orang menjadikan saudara perempuan mereka asabah: anak lelaki, cucu lelaki daripada anak lelaki, saudara lelaki seibu sebapa, dan saudara lelaki sebapa. Empat orang mewarisi tanpa saudara perempuan mereka: bapa saudara, anak bapa saudara, anak saudara lelaki, dan asabah bekas tuan yang memerdekakan.",
+     "huraian": "Hijab ialah terhalang daripada mewarisi kerana ada waris yang lebih hampir."
+    },
+    {
+     "n": 86,
+     "tajuk": "Wasiat",
+     "arab": "وتجوز الوصية بالمعلوم والمجهول والموجود والمعدوم. وهي من الثلث فإن زاد وقف على إجازة الورثة. ولا تجوز الوصية لوارث إلا أن يجيزها باقي الورثة. وتصح الوصية من كل بالغ عاقل لكل متملك وفي سبيل الله تعالى. وتصح الوصية إلى من اجتمعت فيه خمس خصال: الإسلام والبلوغ والعقل والحرية والأمانة.",
+     "terjemahan": "Harus berwasiat dengan benda yang diketahui dan yang tidak diketahui, yang ada dan yang belum ada. Wasiat adalah daripada satu pertiga harta; jika lebih, ia bergantung pada keizinan waris. Tidak harus berwasiat kepada waris melainkan diizinkan oleh waris yang lain. Sah wasiat daripada setiap orang yang baligh dan berakal kepada setiap orang yang boleh memiliki, dan pada jalan Allah. Sah melantik wasi yang ada padanya lima sifat: Islam, baligh, berakal, merdeka dan amanah.",
+     "huraian": "Wasi ialah orang yang diamanahkan melaksanakan wasiat atau menjaga anak yatim si mati."
+    }
+   ]
+  },
+  {
+   "nama": "Kitab Nikah",
+   "arab": "كتاب النكاح",
+   "fasal": [
+    {
+     "n": 87,
+     "tajuk": "Hukum nikah dan had memandang",
+     "arab": "النكاح مستحب لمن يحتاج إليه. ويجوز للحر أن يجمع بين أربع حرائر وللعبد بين اثنتين. ولا ينكح الحر أمة إلا بشرطين: عدم صداق الحرة وخوف العنت. ونظر الرجل إلى المرأة على سبعة أضرب: أحدها نظره إلى أجنبية لغير حاجة فغير جائز. والثاني نظره إلى زوجته أو أمته فيجوز أن ينظر إلى ما عدا الفرج منهما. والثالث نظره إلى ذوات محارمه أو أمته المزوجة فيجوز فيما عدا ما بين السرة والركبة. والرابع النظر لأجل النكاح فيجوز إلى الوجه والكفين. والخامس النظر للمداواة فيجوز إلى المواضع التي يحتاج إليها. والسادس النظر للشهادة أو للمعاملة فيجوز النظر إلى الوجه خاصة. والسابع النظر إلى الأمة عند ابتياعها فيجوز إلى المواضع التي يحتاج إلى تقليبها.",
+     "terjemahan": "Nikah disunatkan bagi orang yang memerlukannya. Lelaki merdeka harus menghimpunkan empat isteri merdeka, dan hamba dua orang. Lelaki merdeka tidak menikahi hamba perempuan melainkan dengan dua syarat: tidak mampu mahar perempuan merdeka dan takut jatuh ke dalam zina. Pandangan lelaki kepada perempuan ada tujuh: (1) kepada ajnabi tanpa keperluan, tidak harus; (2) kepada isteri atau hambanya, harus selain faraj; (3) kepada mahramnya atau hambanya yang berkahwin, harus selain antara pusat dengan lutut; (4) kerana hendak bernikah, harus kepada muka dan dua tapak tangan; (5) kerana rawatan, harus kepada tempat yang diperlukan; (6) kerana persaksian atau muamalat, harus kepada muka sahaja; (7) kepada hamba ketika hendak membelinya, harus kepada tempat yang perlu diperiksa.",
+     "huraian": "Hukum berkaitan hamba dalam matan ini berlatarkan zaman perhambaan masih wujud. Ia kekal sebagai teks sejarah fiqh; perhambaan kini dilarang. Di Malaysia, poligami memerlukan kebenaran mahkamah.",
+     "nota": "Melihat faraj isteri menurut pendapat yang asah adalah harus tetapi makruh."
+    },
+    {
+     "n": 88,
+     "tajuk": "Wali dan saksi",
+     "arab": "ولا يصح عقد النكاح إلا بولي وشاهدي عدل. ويفتقر الولي والشاهدان إلى ستة شرائط: الإسلام والبلوغ والعقل والحرية والذكورة والعدالة، إلا أنه لا يفتقر نكاح الذمية إلى إسلام الولي ولا نكاح الأمة إلى عدالة السيد. وأولى الولاة الأب ثم الجد أبو الأب ثم الأخ للأب والأم ثم الأخ للأب ثم ابن الأخ للأب والأم ثم ابن الأخ للأب ثم العم ثم ابنه على هذا الترتيب فإذا عدمت العصبات فالمولى المعتق ثم عصباته ثم الحاكم.",
+     "terjemahan": "Akad nikah tidak sah melainkan dengan wali dan dua orang saksi yang adil. Wali dan dua saksi memerlukan enam syarat: Islam, baligh, berakal, merdeka, lelaki dan adil; kecuali nikah perempuan zimmi tidak memerlukan keislaman wali, dan nikah hamba perempuan tidak memerlukan keadilan tuannya. Wali yang paling utama ialah bapa, kemudian datuk sebelah bapa, kemudian saudara lelaki seibu sebapa, kemudian saudara lelaki sebapa, kemudian anak saudara lelaki seibu sebapa, kemudian anak saudara lelaki sebapa, kemudian bapa saudara, kemudian anaknya, mengikut tertib ini. Jika tiada asabah, maka bekas tuan yang memerdekakan, kemudian asabahnya, kemudian hakim.",
+     "huraian": "Adil di sini bermaksud tidak melakukan dosa besar dan tidak berterusan melakukan dosa kecil. Akad di Malaysia perlu mengikut undang-undang keluarga Islam negeri."
+    },
+    {
+     "n": 89,
+     "tajuk": "Meminang dan wali mujbir",
+     "arab": "ولا يجوز أن يصرح بخطبة معتدة ويجوز أن يعرض لها وينكحها بعد انقضاء عدتها. والنساء على ضربين: ثيبات وأبكار. فالبكر يجوز للأب والجد إجبارها على النكاح والثيب لا يجوز تزويجها إلا بعد بلوغها وإذنها.",
+     "terjemahan": "Tidak harus meminang perempuan dalam idah secara terang-terangan; harus meminangnya secara sindiran dan menikahinya setelah tamat idah. Perempuan ada dua: janda dan dara. Dara harus dinikahkan oleh bapa atau datuk tanpa izinnya, dan janda tidak harus dinikahkan melainkan setelah baligh dan dengan izinnya.",
+     "huraian": "Sindiran tidak harus kepada perempuan dalam idah raj'i. Kuasa ijbar mempunyai syarat yang ketat dalam mazhab, antaranya calon yang sekufu dan tiada permusuhan. Undang-undang keluarga Islam di Malaysia mensyaratkan persetujuan pengantin perempuan dan had umur minimum."
+    },
+    {
+     "n": 90,
+     "tajuk": "Perempuan yang haram dinikahi",
+     "arab": "والمحرمات بالنص أربع عشرة: سبع بالنسب وهن الأم وإن علت والبنت وإن سفلت والأخت والخالة والعمة وبنت الأخ وبنت الأخت. واثنتان بالرضاع: الأم المرضعة والأخت من الرضاع. وأربع بالمصاهرة: أم الزوجة والربيبة إذا دخل بالأم وزوجة الأب وزوجة الابن. وواحدة من جهة الجمع وهي أخت الزوجة. ولا يجمع بين المرأة وعمتها ولا بين المرأة وخالتها. ويحرم من الرضاع ما يحرم من النسب.",
+     "terjemahan": "Perempuan yang haram dinikahi dengan nas ada empat belas. Tujuh kerana keturunan: ibu hingga ke atas, anak perempuan hingga ke bawah, saudara perempuan, ibu saudara sebelah ibu, ibu saudara sebelah bapa, anak perempuan saudara lelaki, dan anak perempuan saudara perempuan. Dua kerana susuan: ibu susuan dan saudara perempuan susuan. Empat kerana perkahwinan: ibu mertua, anak tiri jika telah bersetubuh dengan ibunya, isteri bapa, dan isteri anak. Satu kerana penghimpunan: saudara perempuan isteri. Tidak boleh dihimpunkan antara seorang perempuan dengan ibu saudaranya sebelah bapa atau sebelah ibu. Haram kerana susuan apa yang haram kerana keturunan.",
+     "huraian": "Nas yang dimaksudkan ialah Surah al-Nisa', ayat 22 dan 23. Saudara perempuan isteri haram selagi isteri masih dalam nikah."
+    },
+    {
+     "n": 91,
+     "tajuk": "Aib yang membolehkan fasakh",
+     "arab": "وترد المرأة بخمسة عيوب: بالجنون والجذام والبرص والرتق والقرن. ويرد الرجل بخمسة عيوب: بالجنون والجذام والبرص والجب والعنة.",
+     "terjemahan": "Nikah dengan perempuan boleh difasakhkan kerana lima aib: gila, kusta, sopak, rataq (tertutup faraj dengan daging) dan qaran (tersumbat faraj dengan tulang). Nikah dengan lelaki boleh difasakhkan kerana lima aib: gila, kusta, sopak, terpotong zakar dan mati pucuk.",
+     "huraian": "Fasakh diputuskan melalui hakim. Rujuk Mahkamah Syariah bagi kes sebenar."
+    },
+    {
+     "n": 92,
+     "tajuk": "Mahar",
+     "arab": "ويستحب تسمية المهر في النكاح فإن لم يسم صح العقد. ووجب المهر بثلاثة أشياء: أن يفرضه الزوج على نفسه أو يفرضه الحاكم أو يدخل بها فيجب مهر المثل. وليس لأقل الصداق ولا لأكثره حد. ويجوز أن يتزوجها على منفعة معلومة. ويسقط بالطلاق قبل الدخول بها نصف المهر.",
+     "terjemahan": "Disunatkan menyebut mahar dalam akad nikah; jika tidak disebut, akad tetap sah. Mahar menjadi wajib dengan tiga perkara: suami menetapkannya ke atas dirinya, hakim menetapkannya, atau suami bersetubuh dengannya maka wajib mahar misil. Tiada had paling sedikit atau paling banyak bagi mahar. Harus menikahinya dengan mahar berupa manfaat yang diketahui. Separuh mahar gugur dengan talak sebelum bersetubuh.",
+     "huraian": "Mahar misil ialah mahar yang biasa diterima oleh perempuan yang setara dengannya dalam kalangan keluarganya."
+    },
+    {
+     "n": 93,
+     "tajuk": "Kenduri kahwin",
+     "arab": "والوليمة على العرس مستحبة والإجابة إليها واجبة إلا من عذر.",
+     "terjemahan": "Kenduri kahwin (walimah) disunatkan, dan memenuhi jemputannya adalah wajib kecuali kerana uzur.",
+     "huraian": "Antara uzur ialah adanya kemungkaran di majlis itu yang tidak dapat dihilangkan."
+    },
+    {
+     "n": 94,
+     "tajuk": "Giliran isteri dan nusyuz",
+     "arab": "والتسوية في القسم بين الزوجات واجبة ولا يدخل على غير المقسوم لها بغير حاجة. وإذا أراد السفر أقرع بينهن وخرج بالتي تخرج لها القرعة. وإذا تزوج جديدة خصها بسبع ليال إن كانت بكرا وبثلاث إن كانت ثيبا. وإذا خاف نشوز المرأة وعظها فإن أبت إلا النشوز هجرها فإن أقامت عليه هجرها وضربها. ويسقط بالنشوز قسمها ونفقتها.",
+     "terjemahan": "Menyamakan giliran antara isteri adalah wajib, dan suami tidak masuk kepada isteri yang bukan gilirannya tanpa keperluan. Apabila hendak bermusafir, dia mengundi antara mereka dan keluar bersama yang terkena undi. Apabila menikahi isteri baharu, dia mengkhususkannya tujuh malam jika dara dan tiga malam jika janda. Jika bimbang isteri nusyuz, dia menasihatinya; jika enggan melainkan tetap nusyuz, dia memisahkan tempat tidur; jika berterusan, dia memisahkannya dan memukulnya. Dengan nusyuz, gugurlah giliran dan nafkahnya.",
+     "huraian": "Ulama mensyaratkan pukulan yang tidak mencederakan dan hanya jika diyakini memberi kesan, dan menegaskan bahawa meninggalkannya lebih utama. Bahagian ini tidak boleh dijadikan alasan keganasan rumah tangga, yang merupakan jenayah di Malaysia. Dalam pertikaian, rujuk kaunselor atau Mahkamah Syariah; jika terancam, hubungi 999 atau Talian Kasih 15999."
+    },
+    {
+     "n": 95,
+     "tajuk": "Khuluk",
+     "arab": "والخلع جائز على عوض معلوم. وتملك به المرأة نفسها ولا رجعة له عليها إلا بنكاح جديد. ويجوز الخلع في الطهر وفي الحيض ولا يلحق المختلعة الطلاق.",
+     "terjemahan": "Khuluk adalah harus dengan bayaran yang diketahui. Dengannya perempuan memiliki dirinya, dan suami tidak boleh rujuk melainkan dengan akad nikah baharu. Khuluk harus ketika suci dan ketika haid. Perempuan yang telah khuluk tidak jatuh talak ke atasnya lagi.",
+     "huraian": "Khuluk ialah perceraian dengan tebusan daripada pihak isteri; di Malaysia dikenali juga sebagai tebus talak."
+    },
+    {
+     "n": 96,
+     "tajuk": "Lafaz dan jenis talak",
+     "arab": "والطلاق ضربان: صريح وكناية. فالصريح ثلاثة ألفاظ: الطلاق والفراق والسراح ولا يفتقر صريح الطلاق إلى النية. والكناية كل لفظ احتمل الطلاق وغيره ويفتقر إلى النية. والنساء فيه ضربان: ضرب في طلاقهن سنة وبدعة وهن ذوات الحيض. فالسنة أن يوقع الطلاق في طهر غير مجامع فيه والبدعة أن يوقع الطلاق في الحيض أو في طهر جامعها فيه. وضرب ليس في طلاقهن سنة ولا بدعة وهن أربع: الصغيرة والآيسة والحامل والمختلعة التي لم يدخل بها.",
+     "terjemahan": "Talak ada dua: sarih (jelas) dan kinayah (kiasan). Sarih ada tiga lafaz: talak, firaq (perpisahan) dan sarah (pelepasan); talak sarih tidak memerlukan niat. Kinayah ialah setiap lafaz yang boleh membawa maksud talak dan lainnya, dan ia memerlukan niat. Perempuan dalam hal ini dua golongan. Golongan yang talaknya ada sunnah dan bid'ah ialah yang masih haid: talak sunnah ialah menjatuhkannya ketika suci yang tidak disetubuhi padanya, dan talak bid'ah ialah menjatuhkannya ketika haid atau ketika suci yang telah disetubuhi padanya. Golongan yang talaknya tiada sunnah dan tiada bid'ah ada empat: yang masih kecil, yang putus haid, yang hamil, dan yang khuluk serta belum disetubuhi.",
+     "huraian": "Talak bid'ah tetap jatuh walaupun haram. Bagi sebarang lafaz yang telah diucapkan, segera rujuk Mahkamah Syariah; jangan buat keputusan sendiri berdasarkan aplikasi ini."
+    },
+    {
+     "n": 97,
+     "tajuk": "Bilangan dan syarat talak",
+     "arab": "ويملك الحر ثلاث تطليقات والعبد تطليقتين. ويصح الاستثناء في الطلاق إذا وصله به ويصح تعليقه بالصفة والشرط. ولا يقع الطلاق قبل النكاح. وأربع لا يقع طلاقهم: الصبي والمجنون والنائم والمكره.",
+     "terjemahan": "Lelaki merdeka memiliki tiga talak dan hamba dua talak. Sah pengecualian dalam talak jika disambung dengannya, dan sah menggantungkannya pada sifat dan syarat. Talak tidak jatuh sebelum nikah. Empat orang yang tidak jatuh talaknya: kanak-kanak, orang gila, orang tidur dan orang yang dipaksa.",
+     "huraian": "Taklik yang dibaca selepas akad nikah di Malaysia ialah contoh talak yang digantungkan pada syarat."
+    },
+    {
+     "n": 98,
+     "tajuk": "Rujuk dan talak tiga",
+     "arab": "وإذا طلق امرأته واحدة أو اثنتين فله مراجعتها ما لم تنقض عدتها فإن انقضت عدتها حل له نكاحها بعقد جديد وتكون معه على ما بقي من الطلاق. فإن طلقها ثلاثا لم تحل له إلا بعد وجود خمس شرائط: انقضاء عدتها منه وتزويجها بغيره ودخوله بها وإصابتها وبينونتها منه وانقضاء عدتها منه.",
+     "terjemahan": "Jika seseorang mentalak isterinya sekali atau dua kali, dia boleh merujuknya selagi idahnya belum tamat. Jika idahnya telah tamat, halal baginya menikahinya dengan akad baharu, dan dia kembali dengan baki talak yang ada. Jika ditalak tiga, tidak halal baginya melainkan dengan lima syarat: tamat idahnya daripada suami itu, bernikah dengan lelaki lain, lelaki itu bersetubuh dengannya, dia bercerai daripadanya, dan tamat idahnya daripada lelaki itu.",
+     "huraian": "\"Masuk dan menyetubuhinya\" dikira satu syarat. Pernikahan yang dirancang semata-mata untuk menghalalkan (cina buta) dilarang."
+    },
+    {
+     "n": 99,
+     "tajuk": "Ila'",
+     "arab": "وإذا حلف أن لا يطأ زوجته مطلقا أو مدة تزيد على أربعة أشهر فهو مول ويؤجل لها إن سألت ذلك أربعة أشهر ثم يخير بين الفيئة والتكفير أو الطلاق فإن امتنع طلق عليه الحاكم.",
+     "terjemahan": "Jika seseorang bersumpah tidak akan menyetubuhi isterinya secara mutlak atau untuk tempoh melebihi empat bulan, dia melakukan ila'. Jika isteri menuntut, dia diberi tempoh empat bulan, kemudian diberi pilihan antara kembali dan membayar kafarah atau menceraikannya. Jika dia enggan, hakim menjatuhkan talak bagi pihaknya.",
+     "huraian": "Hukum ini melindungi isteri daripada digantung tanpa nafkah batin. Asasnya Surah al-Baqarah, 2:226-227."
+    },
+    {
+     "n": 100,
+     "tajuk": "Zihar",
+     "arab": "والظهار أن يقول الرجل لزوجته أنت علي كظهر أمي. فإذا قال لها ذلك ولم يتبعه بالطلاق صار عائدا ولزمته الكفارة. والكفارة عتق رقبة مؤمنة سليمة من العيوب المضرة بالعمل فإن لم يجد فصيام شهرين متتابعين فإن لم يستطع فإطعام ستين مسكينا لكل مسكين مد. ولا يحل للمظاهر وطؤها حتى يكفر.",
+     "terjemahan": "Zihar ialah suami berkata kepada isterinya, \"Engkau bagiku seperti belakang ibuku.\" Jika dia berkata demikian dan tidak mengikutinya dengan talak, dia menjadi orang yang menarik balik dan wajib kafarah. Kafarahnya: memerdekakan hamba mukmin yang bebas daripada kecacatan yang menjejaskan kerja; jika tiada, berpuasa dua bulan berturut-turut; jika tidak mampu, memberi makan enam puluh orang miskin, seorang satu cupak. Tidak halal baginya menyetubuhi isteri sehingga membayar kafarah.",
+     "huraian": "Zihar adalah haram. Asasnya Surah al-Mujadalah, 58:2-4."
+    },
+    {
+     "n": 101,
+     "tajuk": "Li'an",
+     "arab": "وإذا رمى الرجل زوجته بالزنا فعليه حد القذف إلا أن يقيم البينة أو يلاعن فيقول عند الحاكم في الجامع على المنبر في جماعة من الناس: أشهد بالله إنني لمن الصادقين فيما رميت به زوجتي فلانة من الزنا وأن هذا الولد من الزنا وليس مني أربع مرات، ويقول في الخامسة بعد أن يعظه الحاكم: وعلي لعنة الله إن كنت من الكاذبين. ويتعلق بلعانه خمسة أحكام: سقوط الحد عنه ووجوب الحد عليها وزوال الفراش ونفي الولد والتحريم على الأبد. ويسقط الحد عنها بأن تلتعن فتقول: أشهد بالله أن فلانا هذا لمن الكاذبين فيما رماني به من الزنا أربع مرات، وتقول في الخامسة بعد أن يعظها الحاكم: وعلي غضب الله إن كان من الصادقين.",
+     "terjemahan": "Jika suami menuduh isterinya berzina, dia dikenakan had qazaf melainkan jika dia membawa bukti atau melakukan li'an. Dia berkata di hadapan hakim di masjid jamik, di atas mimbar, di hadapan sekumpulan orang: \"Aku bersaksi dengan nama Allah bahawa aku termasuk orang yang benar dalam tuduhanku terhadap isteriku si fulanah berzina, dan bahawa anak ini daripada zina dan bukan daripadaku\", empat kali. Pada kali kelima, setelah dinasihati hakim, dia berkata: \"Laknat Allah ke atasku jika aku daripada orang yang berdusta.\" Dengan li'annya sabit lima hukum: gugur had daripadanya, wajib had ke atas isteri, hilang ikatan perkahwinan, penafian anak, dan haram selama-lamanya. Had gugur daripada isteri jika dia melakukan li'an dengan berkata: \"Aku bersaksi dengan nama Allah bahawa si fulan ini termasuk orang yang berdusta dalam tuduhannya bahawa aku berzina\", empat kali, dan pada kali kelima setelah dinasihati hakim: \"Kemurkaan Allah ke atasku jika dia daripada orang yang benar.\"",
+     "huraian": "Li'an hanya berlaku di hadapan hakim. Asasnya Surah al-Nur, 24:6-9."
+    },
+    {
+     "n": 102,
+     "tajuk": "Idah",
+     "arab": "والمعتدة على ضربين: متوفى عنها وغير متوفى عنها. فالمتوفى عنها إن كانت حاملا فعدتها بوضع الحمل وإن كانت حائلا فعدتها أربعة أشهر وعشر. وغير المتوفى عنها إن كانت حاملا فعدتها بوضع الحمل وإن كانت حائلا وهي من ذوات الحيض فعدتها ثلاثة قروء وهي الأطهار وإن كانت صغيرة أو آيسة فعدتها ثلاثة أشهر. والمطلقة قبل الدخول بها لا عدة عليها. وعدة الأمة بالحمل كعدة الحرة وبالأقراء أن تعتد بقرأين وبالشهور عن الوفاة أن تعتد بشهرين وخمس ليال وعن الطلاق أن تعتد بشهر ونصف فإن اعتدت بشهرين كان أولى.",
+     "terjemahan": "Perempuan dalam idah ada dua: yang kematian suami dan yang bukan kematian suami. Yang kematian suami, jika hamil idahnya hingga bersalin; jika tidak hamil, empat bulan sepuluh hari. Yang bukan kematian suami, jika hamil idahnya hingga bersalin; jika tidak hamil dan masih haid, tiga quru' iaitu tiga kali suci; jika masih kecil atau putus haid, tiga bulan. Perempuan yang ditalak sebelum disetubuhi tiada idah. Idah hamba perempuan yang hamil seperti perempuan merdeka; dengan quru', dua quru'; dengan bulan kerana kematian, dua bulan lima malam; dan kerana talak, sebulan setengah, dan jika beridah dua bulan lebih utama.",
+     "huraian": "Quru' menurut mazhab Syafie ialah masa suci antara dua haid. Rujuk Surah al-Baqarah, 2:228 dan 2:234, serta Surah al-Talaq, 65:4."
+    },
+    {
+     "n": 103,
+     "tajuk": "Hak perempuan dalam idah dan berkabung",
+     "arab": "ويجب للمعتدة الرجعية السكنى والنفقة ويجب للبائن السكنى دون النفقة إلا أن تكون حاملا. ويجب على المتوفى عنها زوجها الإحداد وهو الامتناع من الزينة والطيب. وعلى المتوفى عنها زوجها والمبتوتة ملازمة البيت إلا لحاجة.",
+     "terjemahan": "Wajib bagi perempuan dalam idah raj'i tempat tinggal dan nafkah, dan bagi yang ditalak bain tempat tinggal tanpa nafkah kecuali jika dia hamil. Wajib ke atas perempuan yang kematian suami berihdad, iaitu meninggalkan perhiasan dan wangian. Perempuan yang kematian suami dan yang ditalak bain wajib tetap di rumah kecuali kerana keperluan.",
+     "huraian": "Keperluan merangkumi keluar bekerja mencari nafkah, membeli barang asas dan mendapatkan rawatan."
+    },
+    {
+     "n": 104,
+     "tajuk": "Istibra'",
+     "arab": "ومن استحدث ملك أمة حرم عليه الاستمتاع بها حتى يستبرئها إن كانت من ذوات الحيض بحيضة وإن كانت من ذوات الشهور بشهر فقط وإن كانت من ذوات الحمل بالوضع. وإذا مات سيد أم الولد استبرأت نفسها كالأمة.",
+     "terjemahan": "Sesiapa baru memiliki hamba perempuan, haram berseronok dengannya sehingga dia beristibra': dengan sekali haid jika dia masih haid, dengan sebulan jika idahnya mengikut bulan, dan dengan bersalin jika dia hamil. Apabila tuan kepada ummu walad mati, dia beristibra' seperti hamba perempuan.",
+     "huraian": "Istibra' ialah tempoh memastikan rahim kosong. Fasal ini berkaitan perhambaan yang tidak lagi wujud secara sah; ia disimpan sebagai teks sejarah fiqh."
+    },
+    {
+     "n": 105,
+     "tajuk": "Penyusuan",
+     "arab": "وإذا أرضعت المرأة بلبنها ولدا صار الرضيع ولدها بشرطين: أحدهما أن يكون له دون الحولين والثاني أن ترضعه خمس رضعات متفرقات. ويصير زوجها أبا له. ويحرم على المرضع التزويج إليها وإلى كل من ناسبها ويحرم عليها التزويج إلى المرضع وولده دون من كان في درجته أو أعلى طبقة منه.",
+     "terjemahan": "Jika seorang perempuan menyusukan kanak-kanak dengan susunya, kanak-kanak itu menjadi anak susuannya dengan dua syarat: umurnya kurang daripada dua tahun, dan disusukan lima kali secara berasingan. Suaminya menjadi bapa susuan. Haram bagi anak susuan bernikah dengannya dan dengan setiap orang yang senasab dengannya. Haram bagi perempuan itu bernikah dengan anak susuan dan keturunannya, tetapi tidak dengan orang yang sedarjat atau lebih tinggi daripadanya.",
+     "huraian": "Contoh: saudara kandung anak susuan tidak menjadi mahram kepada ibu susuan. Catat setiap penyusuan untuk mengelakkan kekeliruan nasab susuan."
+    },
+    {
+     "n": 106,
+     "tajuk": "Nafkah keluarga",
+     "arab": "ونفقة العمودين من الأهل واجبة للوالدين والمولودين. فأما الوالدون فتجب نفقتهم بشرطين: الفقر والزمانة أو الفقر والجنون. وأما المولودون فتجب نفقتهم بثلاثة شرائط: الفقر والصغر أو الفقر والزمانة أو الفقر والجنون. ونفقة الرقيق والبهائم واجبة ولا يكلفون من العمل ما لا يطيقون. ونفقة الزوجة الممكنة من نفسها واجبة وهي مقدرة: فإن كان الزوج موسرا فمدان من غالب قوتها ومن الأدم والكسوة ما جرت به العادة، وإن كان معسرا فمد من غالب قوت البلد وما يأتدم به المعسرون ويكسونه، وإن كان متوسطا فمد ونصف ومن الأدم والكسوة الوسط. وإن كانت ممن يخدم مثلها فعليه إخدامها. وإن أعسر بنفقتها فلها فسخ النكاح وكذلك إن أعسر بالصداق قبل الدخول.",
+     "terjemahan": "Nafkah keluarga ke atas dan ke bawah adalah wajib, iaitu bagi ibu bapa dan anak-anak. Ibu bapa wajib dinafkahi dengan dua syarat: miskin dan hilang upaya, atau miskin dan gila. Anak-anak wajib dinafkahi dengan tiga syarat: miskin dan masih kecil, atau miskin dan hilang upaya, atau miskin dan gila. Nafkah hamba dan haiwan adalah wajib, dan mereka tidak dibebankan kerja yang tidak mampu dilakukan. Nafkah isteri yang menyerahkan dirinya adalah wajib dan ada kadarnya: jika suami senang, dua cupak makanan kebiasaannya serta lauk dan pakaian mengikut adat; jika suami susah, satu cupak makanan kebiasaan negeri serta lauk dan pakaian orang susah; jika sederhana, satu setengah cupak serta lauk dan pakaian sederhana. Jika perempuan setaranya biasa dilayani pembantu, suami wajib menyediakan pembantu. Jika suami tidak mampu memberi nafkah, isteri berhak menuntut fasakh; begitu juga jika tidak mampu membayar mahar sebelum bersetubuh.",
+     "huraian": "Perhatikan bahawa kebajikan haiwan turut disebut wajib. Tuntutan nafkah dan fasakh di Malaysia dibuat di Mahkamah Syariah."
+    },
+    {
+     "n": 107,
+     "tajuk": "Hak penjagaan anak",
+     "arab": "وإذا فارق الرجل زوجته وله منها ولد فهي أحق بحضانته إلى سبع سنين ثم يخير بين أبويه فأيهما اختار سلم إليه. وشرائط الحضانة سبع: العقل والحرية والدين والعفة والأمانة والإقامة والخلو من زوج فإن اختل منها شرط سقطت.",
+     "terjemahan": "Jika suami berpisah dengan isterinya dan ada anak bersamanya, isteri lebih berhak menjaganya hingga umur tujuh tahun. Kemudian anak itu diberi pilihan antara ibu dan bapanya; yang dipilihnya, diserahkan kepadanya. Syarat hadanah ada tujuh: berakal, merdeka, beragama Islam, menjaga maruah, amanah, bermukim dan tidak bersuami (lain). Jika satu syarat tiada, gugurlah haknya.",
+     "huraian": "Mahkamah Syariah mengutamakan kebajikan anak dalam memutuskan hak penjagaan."
+    }
+   ]
+  },
+  {
+   "nama": "Kitab Jenayah",
+   "arab": "كتاب الجنايات",
+   "fasal": [
+    {
+     "n": 108,
+     "tajuk": "Jenis pembunuhan",
+     "arab": "القتل على ثلاثة أضرب: عمد محض وخطأ محض وعمد خطأ. فالعمد المحض هو أن يعمد إلى ضربه بما يقتل غالبا ويقصد قتله بذلك فيجب القود عليه فإن عفا عنه وجبت دية مغلظة حالة في مال القاتل. والخطأ المحض أن يرمي إلى شيء فيصيب رجلا فيقتله فلا قود عليه بل يجب عليه دية مخففة على العاقلة مؤجلة في ثلاث سنين. وعمد الخطأ أن يقصد ضربه بما لا يقتل غالبا فيموت فلا قود عليه بل تجب دية مغلظة على العاقلة مؤجلة في ثلاث سنين.",
+     "terjemahan": "Pembunuhan ada tiga jenis: sengaja semata-mata, tersilap semata-mata, dan sengaja yang tersilap (separa sengaja). Sengaja ialah memukul dengan alat yang biasanya membunuh serta berniat membunuh; wajib qisas, dan jika dimaafkan wajib diat berat yang dibayar segera daripada harta pembunuh. Tersilap ialah membaling ke arah sesuatu lalu terkena seorang lelaki dan membunuhnya; tiada qisas, tetapi wajib diat ringan ke atas aqilah, ditangguhkan dalam tiga tahun. Separa sengaja ialah berniat memukul dengan alat yang biasanya tidak membunuh lalu dia mati; tiada qisas, tetapi wajib diat berat ke atas aqilah, ditangguhkan dalam tiga tahun.",
+     "huraian": "Aqilah ialah keluarga asabah yang menanggung diat bersama. Pelaksanaan hukuman jenayah ialah kuasa pemerintah melalui mahkamah, bukan individu."
+    },
+    {
+     "n": 109,
+     "tajuk": "Syarat qisas",
+     "arab": "وشرائط وجوب القصاص أربعة: أن يكون القاتل بالغا عاقلا وأن لا يكون والدا للمقتول وأن لا يكون المقتول أنقص من القاتل بكفر أو رق. وتقتل الجماعة بالواحد. وكل شخصين جرى القصاص بينهما في النفس يجري بينهما في الأطراف. وشرائط وجوب القصاص في الأطراف بعد الشرائط المذكورة اثنان: الاشتراك في الاسم الخاص اليمنى باليمنى واليسرى باليسرى وأن لا يكون بأحد الطرفين شلل. وكل عضو أخذ من مفصل ففيه القصاص. ولا قصاص في الجروح إلا في الموضحة.",
+     "terjemahan": "Syarat wajib qisas ada empat: pembunuh itu baligh, berakal, bukan bapa kepada yang dibunuh, dan yang dibunuh tidak lebih rendah daripada pembunuh kerana kufur atau hamba. Sekumpulan orang dibunuh kerana membunuh seorang. Setiap dua orang yang berlaku qisas antara mereka pada nyawa, berlaku juga pada anggota. Syarat qisas anggota selain syarat yang disebutkan ada dua: sama pada nama khasnya, kanan dengan kanan dan kiri dengan kiri; dan salah satu anggota itu tidak lumpuh. Setiap anggota yang dipotong dari sendi ada qisas padanya. Tiada qisas pada luka kecuali mudihah.",
+     "huraian": "Mudihah ialah luka di kepala atau muka yang sampai menampakkan tulang. Qisas gugur jika waris memaafkan."
+    },
+    {
+     "n": 110,
+     "tajuk": "Diat nyawa",
+     "arab": "والدية على ضربين: مغلظة ومخففة. فالمغلظة مائة من الإبل ثلاثون حقة وثلاثون جذعة وأربعون خلفة في بطونها أولادها. والمخففة مائة من الإبل عشرون حقة وعشرون جذعة وعشرون بنت لبون وعشرون ابن لبون وعشرون بنت مخاض. فإن عدمت الإبل انتقل إلى قيمتها، وقيل ينتقل إلى ألف دينار أو اثني عشر ألف درهم وإن غلظت زيد عليها الثلث. وتغلظ دية الخطأ في ثلاثة مواضع: إذا قتل في الحرم أو قتل في الأشهر الحرم أو قتل ذا رحم محرم. ودية المرأة على النصف من دية الرجل. ودية اليهودي والنصراني ثلث دية المسلم. وأما المجوسي ففيه ثلثا عشر دية المسلم.",
+     "terjemahan": "Diat ada dua: berat dan ringan. Diat berat ialah seratus ekor unta: tiga puluh hiqqah, tiga puluh jaza'ah dan empat puluh ekor yang bunting (khalifah). Diat ringan ialah seratus ekor unta: dua puluh hiqqah, dua puluh jaza'ah, dua puluh bintu labun, dua puluh ibnu labun dan dua puluh bintu makhad. Jika tiada unta, berpindah kepada nilainya; ada pendapat berpindah kepada seribu dinar atau dua belas ribu dirham, dan jika berat ditambah satu pertiga. Diat pembunuhan tersilap diberatkan pada tiga keadaan: membunuh di Tanah Haram, membunuh dalam bulan haram, atau membunuh kerabat yang mahram. Diat perempuan separuh diat lelaki. Diat Yahudi dan Nasrani satu pertiga diat orang Islam. Diat Majusi dua pertiga daripada satu persepuluh diat orang Islam.",
+     "huraian": "Bulan haram ialah Zulkaedah, Zulhijah, Muharam dan Rejab. Kadar ini ialah hukum fiqh klasik mazhab; ada khilaf ulama dan ketetapan undang-undang semasa yang berbeza."
+    },
+    {
+     "n": 111,
+     "tajuk": "Diat anggota",
+     "arab": "وتكمل دية النفس في قطع اليدين والرجلين والأنف والأذنين والعينين والجفون الأربعة واللسان والشفتين وذهاب الكلام وذهاب البصر وذهاب السمع وذهاب الشم وذهاب العقل والذكر والأنثيين. وفي الموضحة والسن خمس من الإبل وفي كل عضو لا منفعة فيه حكومة. ودية العبد قيمته ودية الجنين الحر غرة عبد أو أمة ودية الجنين الرقيق عشر قيمة أمه.",
+     "terjemahan": "Diat nyawa yang penuh dikenakan pada memotong dua tangan, dua kaki, hidung, dua telinga, dua mata, empat kelopak mata, lidah, dua bibir; hilang pertuturan, penglihatan, pendengaran, bau dan akal; serta zakar dan dua buah zakar. Pada mudihah dan gigi, lima ekor unta. Pada setiap anggota yang tiada manfaat, hukumah. Diat hamba ialah nilainya. Diat janin merdeka ialah seorang hamba lelaki atau perempuan, dan diat janin hamba ialah satu persepuluh nilai ibunya.",
+     "huraian": "Hukumah ialah pampasan yang ditentukan hakim apabila tiada kadar tetap."
+    },
+    {
+     "n": 112,
+     "tajuk": "Qasamah dan kafarah bunuh",
+     "arab": "وإذا اقترن بدعوى الدم لوث يقع به في النفس صدق المدعي حلف المدعي خمسين يمينا واستحق الدية. وإن لم يكن هناك لوث فاليمين على المدعى عليه. وعلى قاتل النفس المحرمة كفارة عتق رقبة مؤمنة سليمة من العيوب المضرة فإن لم يجد فصيام شهرين متتابعين.",
+     "terjemahan": "Jika tuntutan darah disertai lauth yang menimbulkan keyakinan akan kebenaran pendakwa, pendakwa bersumpah lima puluh kali dan berhak mendapat diat. Jika tiada lauth, sumpah ke atas yang didakwa. Ke atas pembunuh nyawa yang diharamkan ada kafarah: memerdekakan hamba mukmin yang bebas daripada kecacatan yang memudaratkan; jika tiada, berpuasa dua bulan berturut-turut.",
+     "huraian": "Lauth ialah petunjuk kuat yang menyokong dakwaan, seperti permusuhan yang nyata. Sumpah lima puluh kali ini dinamakan qasamah."
+    }
+   ]
+  },
+  {
+   "nama": "Kitab Hudud",
+   "arab": "كتاب الحدود",
+   "fasal": [
+    {
+     "n": 113,
+     "tajuk": "Zina",
+     "arab": "والزاني على ضربين: محصن وغير محصن. فالمحصن حده الرجم وغير المحصن حده مائة جلدة وتغريب عام إلى مسافة القصر. وشرائط الإحصان أربع: البلوغ والعقل والحرية ووجود الوطء في نكاح صحيح. والعبد والأمة حدهما نصف حد الحر. وحكم اللواط وإتيان البهائم كحكم الزنا. ومن وطئ فيما دون الفرج عزر ولا يبلغ بالتعزير أدنى الحدود.",
+     "terjemahan": "Penzina ada dua: muhsan dan bukan muhsan. Had muhsan ialah rejam. Had bukan muhsan ialah seratus sebatan dan dibuang daerah setahun ke jarak qasar. Syarat ihsan ada empat: baligh, berakal, merdeka, dan pernah bersetubuh dalam nikah yang sah. Had hamba lelaki dan perempuan ialah separuh had orang merdeka. Hukum liwat dan menyetubuhi haiwan seperti hukum zina. Sesiapa melakukan selain pada faraj, dikenakan takzir, dan takzir tidak sampai kepada had yang paling rendah.",
+     "huraian": "Had hanya boleh dilaksanakan oleh pemerintah selepas pembuktian yang sangat ketat, dan gugur dengan adanya syubhah. Individu tidak berhak menghukum atau menuduh orang lain.",
+     "nota": "Bagi menyetubuhi haiwan, pendapat yang rajih dalam mazhab ialah takzir, bukan had."
+    },
+    {
+     "n": 114,
+     "tajuk": "Qazaf",
+     "arab": "وإذا قذف غيره بالزنا فعليه حد القذف بثمانية شرائط: ثلاثة منها في القاذف وهو أن يكون بالغا عاقلا وأن لا يكون والدا للمقذوف، وخمسة في المقذوف وهو أن يكون مسلما بالغا عاقلا حرا عفيفا. ويحد الحر ثمانين والعبد أربعين. ويسقط حد القذف بثلاثة أشياء: إقامة البينة أو عفو المقذوف أو اللعان في حق الزوجة.",
+     "terjemahan": "Jika seseorang menuduh orang lain berzina, dia dikenakan had qazaf dengan lapan syarat. Tiga pada penuduh: baligh, berakal, dan bukan ibu bapa kepada yang dituduh. Lima pada yang dituduh: Islam, baligh, berakal, merdeka dan terpelihara daripada zina. Orang merdeka disebat lapan puluh dan hamba empat puluh. Had qazaf gugur dengan tiga perkara: membawa bukti, dimaafkan oleh yang dituduh, atau li'an bagi pihak isteri.",
+     "huraian": "Fasal ini memelihara maruah. Menyebarkan tuduhan zina di media sosial termasuk perkara yang amat berat."
+    },
+    {
+     "n": 115,
+     "tajuk": "Minum arak",
+     "arab": "ومن شرب خمرا أو شرابا مسكرا يحد أربعين ويجوز أن يبلغ به ثمانين على وجه التعزير. ويجب عليه بأحد أمرين: بالبينة أو الإقرار. ولا يحد بالقيء والاستنكاه.",
+     "terjemahan": "Sesiapa meminum arak atau minuman yang memabukkan disebat empat puluh, dan harus disampaikan hingga lapan puluh sebagai takzir. Ia sabit dengan salah satu dua perkara: saksi atau pengakuan. Tidak dikenakan had dengan sebab muntah atau bau mulut.",
+     "huraian": "Muntah dan bau mulut ada kemungkinan lain, jadi tidak memadai sebagai bukti."
+    },
+    {
+     "n": 116,
+     "tajuk": "Mencuri",
+     "arab": "وتقطع يد السارق بثلاثة شرائط: أن يكون بالغا عاقلا وأن يسرق نصابا قيمته ربع دينار من حرز مثله لا ملك له فيه ولا شبهة في مال المسروق منه. وتقطع يده اليمنى من مفصل الكوع فإن سرق ثانيا قطعت رجله اليسرى فإن سرق ثالثا قطعت يده اليسرى فإن سرق رابعا قطعت رجله اليمنى فإن سرق بعد ذلك عزر وقيل يقتل صبرا.",
+     "terjemahan": "Tangan pencuri dipotong dengan syarat: dia baligh dan berakal, serta mencuri senisab yang nilainya satu perempat dinar dari tempat simpanan yang sesuai, sedang dia tiada milik padanya dan tiada syubhah pada harta orang yang dicuri. Dipotong tangan kanannya dari sendi pergelangan; jika mencuri kali kedua, kaki kirinya; kali ketiga, tangan kirinya; kali keempat, kaki kanannya. Jika mencuri selepas itu, dia dikenakan takzir; ada pendapat dia dibunuh.",
+     "huraian": "Pelaksanaannya kuasa pemerintah dan gugur dengan syubhah, contohnya mencuri kerana terdesak kelaparan."
+    },
+    {
+     "n": 117,
+     "tajuk": "Perompak",
+     "arab": "وقطاع الطريق على أربعة أقسام: إن قتلوا ولم يأخذوا المال قتلوا فإن قتلوا وأخذوا المال قتلوا وصلبوا وإن أخذوا المال ولم يقتلوا تقطع أيديهم وأرجلهم من خلاف فإن أخافوا السبيل ولم يأخذوا مالا ولم يقتلوا حبسوا وعزروا. ومن تاب منهم قبل القدرة عليه سقطت عنه الحدود وأخذ بالحقوق.",
+     "terjemahan": "Perompak jalanan ada empat jenis: jika membunuh tanpa mengambil harta, mereka dibunuh; jika membunuh dan mengambil harta, dibunuh dan disalib; jika mengambil harta tanpa membunuh, dipotong tangan dan kaki secara bersilang; jika menakutkan orang di jalan tanpa mengambil harta dan membunuh, dipenjara dan ditakzir. Sesiapa bertaubat sebelum ditangkap, gugurlah had daripadanya tetapi dituntut hak manusia.",
+     "huraian": "Asasnya Surah al-Ma'idah, 5:33-34."
+    },
+    {
+     "n": 118,
+     "tajuk": "Mempertahankan diri dan kerosakan haiwan",
+     "arab": "ومن قصد بأذى في نفسه أو ماله أو حريمه فقاتل عن ذلك وقتل فلا ضمان عليه. وعلى راكب الدابة ضمان ما أتلفته دابته.",
+     "terjemahan": "Sesiapa diganggu pada dirinya, hartanya atau ahli keluarganya lalu dia melawan untuk mempertahankannya dan membunuh, tiada tanggungan ke atasnya. Penunggang binatang menanggung apa yang dirosakkan oleh binatangnya.",
+     "huraian": "Mempertahankan diri mesti bermula dengan cara yang paling ringan yang memadai. Undang-undang negara turut menetapkan had pertahanan diri."
+    },
+    {
+     "n": 119,
+     "tajuk": "Pemberontak",
+     "arab": "ويقاتل أهل البغي بثلاثة شرائط: أن يكونوا في منعة وأن يخرجوا عن قبضة الإمام وأن يكون لهم تأويل سائغ. ولا يقتل أسيرهم ولا يغنم مالهم ولا يذفف على جريحهم.",
+     "terjemahan": "Golongan pemberontak (bughah) diperangi dengan tiga syarat: mereka mempunyai kekuatan, keluar daripada kekuasaan pemerintah, dan mempunyai takwilan yang boleh diterima. Tawanan mereka tidak dibunuh, harta mereka tidak dirampas, dan yang cedera tidak dihabisi.",
+     "huraian": "Tindakan ini kuasa pemerintah, dan didahului dengan rundingan."
+    },
+    {
+     "n": 120,
+     "tajuk": "Murtad",
+     "arab": "ومن ارتد عن الإسلام استتيب ثلاثا فإن تاب وإلا قتل ولم يغسل ولم يصل عليه ولم يدفن في مقابر المسلمين.",
+     "terjemahan": "Sesiapa murtad daripada Islam diminta bertaubat tiga kali; jika bertaubat (diterima), jika tidak dia dibunuh, tidak dimandikan, tidak disembahyangkan dan tidak ditanam di perkuburan orang Islam.",
+     "huraian": "Ini teks fiqh klasik tentang bidang kuasa pemerintah dan mahkamah. Individu tidak boleh menjatuhkan hukum murtad atau bertindak sendiri terhadap sesiapa pun."
+    },
+    {
+     "n": 121,
+     "tajuk": "Meninggalkan solat",
+     "arab": "وتارك الصلاة على ضربين: أحدهما أن يتركها غير معتقد لوجوبها فحكمه حكم المرتد. والثاني أن يتركها كسلا معتقدا لوجوبها فيستتاب فإن تاب وصلى وإلا قتل حدا وكان حكمه حكم المسلمين.",
+     "terjemahan": "Orang yang meninggalkan solat ada dua. Pertama, meninggalkannya kerana tidak mempercayai wajibnya; hukumnya hukum orang murtad. Kedua, meninggalkannya kerana malas sedang dia mempercayai wajibnya; dia diminta bertaubat, jika dia bertaubat dan bersolat (dilepaskan), jika tidak dia dihukum bunuh sebagai had, dan hukumnya hukum orang Islam.",
+     "huraian": "Yang kedua tetap seorang Islam: dimandikan, disembahyangkan dan ditanam di perkuburan Islam. Hukuman ialah urusan pemerintah; tugas orang ramai ialah menasihati dengan baik."
+    }
+   ]
+  },
+  {
+   "nama": "Kitab Jihad",
+   "arab": "كتاب الجهاد",
+   "fasal": [
+    {
+     "n": 122,
+     "tajuk": "Syarat wajib dan tawanan",
+     "arab": "وشرائط وجوب الجهاد سبع خصال: الإسلام والبلوغ والعقل والحرية والذكورية والصحة والطاقة على القتال. ومن أسر من الكفار فعلى ضربين: ضرب يكون رقيقا بنفس السبي وهم النساء والصبيان وضرب لا يرق بنفس السبي وهم الرجال البالغون والإمام مخير فيهم بين أربعة أشياء: القتل والاسترقاق والمن والفدية بالمال أو بالرجال يفعل من ذلك ما فيه المصلحة. ومن أسلم قبل الأسر أحرز ماله ودمه وصغار أولاده. ويحكم للصبي بالإسلام عند وجود ثلاثة أسباب: أن يسلم أحد أبويه أو يسبيه مسلم منفردا عن أبويه أو يوجد لقيطا في دار الإسلام.",
+     "terjemahan": "Syarat wajib jihad ada tujuh: Islam, baligh, berakal, merdeka, lelaki, sihat dan mampu berperang. Orang kafir yang ditawan ada dua: yang menjadi hamba dengan tawanan itu sendiri, iaitu perempuan dan kanak-kanak; dan yang tidak menjadi hamba dengannya, iaitu lelaki baligh, dan pemerintah memilih antara empat perkara: membunuh, memperhambakan, membebaskan tanpa bayaran, atau menebus dengan harta atau tukaran tawanan, mengikut maslahat. Sesiapa memeluk Islam sebelum ditawan, terpelihara harta, darah dan anak-anaknya yang kecil. Kanak-kanak dihukumkan Islam dengan tiga sebab: salah seorang ibu bapanya Islam, ditawan oleh orang Islam terpisah daripada ibu bapanya, atau dijumpai sebagai anak terbuang di negeri Islam.",
+     "huraian": "Fasal ini menggambarkan hukum perang antara negara pada zaman klasik. Pengisytiharan perang hanya hak pemerintah, dan perhambaan serta layanan tawanan kini tertakluk kepada perjanjian antarabangsa. Teks ini bukan izin untuk keganasan."
+    },
+    {
+     "n": 123,
+     "tajuk": "Rampasan perang",
+     "arab": "ومن قتل قتيلا أعطي سلبه. وتقسم الغنيمة بعد ذلك على خمسة أخماس فيعطى أربعة أخماسها لمن شهد الوقعة ويعطى للفارس ثلاثة أسهم وللراجل سهم. ولا يسهم إلا لمن استكملت فيه خمس شرائط: الإسلام والبلوغ والعقل والحرية والذكورية فإن اختل شرط من ذلك رضخ له ولم يسهم له. ويقسم الخمس على خمسة أسهم: سهم لرسول الله صلى الله عليه وسلم يصرف بعده للمصالح وسهم لذوي القربى وهم بنو هاشم وبنو المطلب وسهم لليتامى وسهم للمساكين وسهم لأبناء السبيل.",
+     "terjemahan": "Sesiapa membunuh musuh (dalam perang), diberi salabnya. Selepas itu harta rampasan dibahagi kepada lima bahagian: empat perlima diberi kepada yang menyertai peperangan, tiga saham bagi yang berkuda dan satu saham bagi yang berjalan kaki. Saham hanya diberi kepada yang cukup lima syarat: Islam, baligh, berakal, merdeka dan lelaki; jika kurang satu syarat, dia diberi sagu hati, bukan saham. Satu perlima lagi dibahagi kepada lima saham: untuk Rasulullah SAW yang selepas baginda dibelanjakan untuk maslahat umum, untuk kerabat baginda iaitu Bani Hasyim dan Bani al-Muttalib, untuk anak yatim, untuk orang miskin, dan untuk musafir.",
+     "huraian": "Salab ialah pakaian, senjata dan kelengkapan yang ada pada orang yang dibunuh. Asas pembahagian: Surah al-Anfal, 8:41."
+    },
+    {
+     "n": 124,
+     "tajuk": "Harta fai'",
+     "arab": "ويقسم مال الفيء على خمس فرق: يصرف خمسه على من يصرف عليهم خمس الغنيمة ويعطى أربعة أخماسها للمقاتلة وفي مصالح المسلمين.",
+     "terjemahan": "Harta fai' dibahagi kepada lima bahagian: satu perlima dibelanjakan kepada mereka yang menerima satu perlima ghanimah, dan empat perlima diberi kepada tentera dan untuk maslahat orang Islam.",
+     "huraian": "Fai' ialah harta yang diperoleh daripada orang kafir tanpa peperangan."
+    },
+    {
+     "n": 125,
+     "tajuk": "Jizyah",
+     "arab": "وشرائط وجوب الجزية خمس خصال: البلوغ والعقل والحرية والذكورية وأن يكون من أهل الكتاب أو ممن له شبهة كتاب. وأقل الجزية دينار في كل حول ويؤخذ من المتوسط ديناران ومن الموسر أربعة دنانير. ويجوز أن يشترط عليهم الضيافة فضلا عن مقدار الجزية. ويتضمن عقد الجزية أربعة أشياء: أن يؤدوا الجزية وأن تجري عليهم أحكام الإسلام وأن لا يذكروا دين الإسلام إلا بخير وأن لا يفعلوا ما فيه ضرر على المسلمين. ويعرفون بلبس الغيار وشد الزنار ويمنعون من ركوب الخيل.",
+     "terjemahan": "Syarat wajib jizyah ada lima: baligh, berakal, merdeka, lelaki, dan daripada ahli kitab atau yang ada syubhah kitab. Sekurang-kurangnya satu dinar setiap tahun; diambil dua dinar daripada yang sederhana dan empat dinar daripada yang kaya. Harus disyaratkan menjamu tetamu selain kadar jizyah. Akad jizyah mengandungi empat perkara: mereka membayar jizyah, tertakluk kepada hukum Islam, tidak menyebut agama Islam melainkan dengan baik, dan tidak melakukan perkara yang memudaratkan orang Islam. Mereka dikenali dengan pakaian yang berlainan dan mengikat zunnar, dan dilarang menunggang kuda.",
+     "huraian": "Ini peraturan pentadbiran negara pada zaman silam. Di Malaysia, hak warganegara bukan Islam ditentukan oleh Perlembagaan, dan berlaku adil serta berbuat baik kepada mereka dituntut (Surah al-Mumtahanah, 60:8)."
+    }
+   ]
+  },
+  {
+   "nama": "Kitab Buruan dan Sembelihan",
+   "arab": "كتاب الصيد والذبائح",
+   "fasal": [
+    {
+     "n": 126,
+     "tajuk": "Cara sembelihan dan buruan",
+     "arab": "وما قدر على ذكاته فذكاته في حلقه ولبته وما لم يقدر على ذكاته فذكاته عقره حيث قدر عليه. وكمال الذكاة أربعة أشياء: قطع الحلقوم والمريء والودجين. والمجزئ منها شيئان: قطع الحلقوم والمريء. ويجوز الاصطياد بكل جارحة معلمة من السباع ومن جوارح الطير. وشرائط تعليمها أربعة: أن تكون إذا أرسلت استرسلت وإذا زجرت انزجرت وإذا قتلت صيدا لم تأكل منه شيئا وأن يتكرر ذلك منها فإن عدمت أحد الشرائط لم يحل ما أخذته إلا أن يدرك حيا فيذكى.",
+     "terjemahan": "Haiwan yang boleh disembelih, sembelihannya pada leher dan pangkal leher. Haiwan yang tidak mampu disembelih, sembelihannya dengan mencederakannya di mana-mana yang mampu. Kesempurnaan sembelihan ada empat: memutuskan halkum, saluran makanan dan dua urat leher. Yang memadai ada dua: memutuskan halkum dan saluran makanan. Harus berburu dengan setiap haiwan pemburu yang terlatih daripada binatang buas dan burung pemangsa. Syarat latihannya ada empat: apabila dilepaskan ia pergi, apabila ditegah ia berhenti, apabila membunuh buruan ia tidak memakannya sedikit pun, dan perkara itu berulang daripadanya. Jika kurang satu syarat, tidak halal apa yang ditangkapnya melainkan jika ditemui masih hidup lalu disembelih.",
+     "huraian": "Halkum ialah saluran nafas. Memutuskan halkum dan saluran makanan mesti sempurna."
+    },
+    {
+     "n": 127,
+     "tajuk": "Alat dan orang yang menyembelih",
+     "arab": "وتجوز الذكاة بكل ما يجرح إلا بالسن والظفر. وتحل ذكاة كل مسلم وكتابي ولا تحل ذبيحة مجوسي ولا وثني. وذكاة الجنين بذكاة أمه إلا أن يوجد حيا فيذكى. وما قطع من حي فهو ميت إلا الشعور المنتفع بها في المفارش والملابس.",
+     "terjemahan": "Harus menyembelih dengan setiap benda yang melukakan kecuali gigi dan kuku. Halal sembelihan setiap orang Islam dan ahli kitab, dan tidak halal sembelihan Majusi dan penyembah berhala. Sembelihan janin ialah dengan sembelihan ibunya, melainkan jika ia ditemui hidup maka disembelih. Apa yang dipotong daripada haiwan hidup adalah bangkai, kecuali bulu yang dimanfaatkan untuk hamparan dan pakaian.",
+     "huraian": "Ahli kitab dalam mazhab Syafie mempunyai syarat keturunan yang ketat; di Malaysia ikut pensijilan halal JAKIM."
+    },
+    {
+     "n": 128,
+     "tajuk": "Haiwan halal dan haram dimakan",
+     "arab": "وكل حيوان استطابته العرب فهو حلال إلا ما ورد الشرع بتحريمه، وكل حيوان استخبثته العرب فهو حرام إلا ما ورد الشرع بإباحته. ويحرم من السباع ما له ناب قوي يعدو به ويحرم من الطيور ما له مخلب قوي يجرح به. ويحل للمضطر في المخمصة أن يأكل من الميتة المحرمة ما يسد به رمقه. ولنا ميتتان حلالان: السمك والجراد، ودمان حلالان: الكبد والطحال.",
+     "terjemahan": "Setiap haiwan yang dianggap baik oleh orang Arab adalah halal kecuali yang diharamkan syarak, dan setiap haiwan yang dianggap jijik oleh mereka adalah haram kecuali yang diharuskan syarak. Haram daripada binatang buas yang bertaring kuat untuk menyerang, dan haram daripada burung yang berkuku kuat untuk mencederakan. Halal bagi orang yang terdesak ketika kebuluran memakan bangkai yang haram sekadar menyelamatkan nyawa. Bagi kita ada dua bangkai yang halal: ikan dan belalang; dan dua darah yang halal: hati dan limpa.",
+     "huraian": "Ukuran \"orang Arab\" merujuk kepada kebiasaan masyarakat ketika wahyu turun, bagi haiwan yang tiada nas tentangnya."
+    },
+    {
+     "n": 129,
+     "tajuk": "Korban",
+     "arab": "والأضحية سنة مؤكدة. ويجزئ فيها الجذع من الضأن والثني من المعز والثني من الإبل والثني من البقر. وتجزئ البدنة عن سبعة والبقرة عن سبعة والشاة عن واحد. وأربع لا تجزئ في الضحايا: العوراء البين عورها والعرجاء البين عرجها والمريضة البين مرضها والعجفاء التي ذهب مخها من الهزال. ويجزئ الخصي والمكسور القرن ولا تجزئ المقطوعة الأذن والذنب. ووقت الذبح من وقت صلاة العيد إلى غروب الشمس من آخر أيام التشريق.",
+     "terjemahan": "Korban adalah sunat muakkad. Memadai padanya jaza' daripada biri-biri, dan thani daripada kambing, unta dan lembu. Seekor unta memadai bagi tujuh orang, seekor lembu bagi tujuh orang, dan seekor kambing bagi seorang. Empat yang tidak memadai: yang nyata buta sebelah, yang nyata tempang, yang nyata sakit, dan yang kurus sehingga hilang sumsumnya. Memadai haiwan yang dikasi dan yang patah tanduk; tidak memadai yang terpotong telinga dan ekor. Waktu menyembelih bermula dari waktu solat hari raya hingga terbenam matahari hari terakhir tasyrik.",
+     "huraian": "Thani unta berumur lima tahun masuk enam; thani lembu dan kambing dua tahun masuk tiga; jaza' biri-biri setahun masuk dua."
+    },
+    {
+     "n": 130,
+     "tajuk": "Sunat menyembelih dan daging korban",
+     "arab": "ويستحب عند الذبح خمسة أشياء: التسمية والصلاة على النبي صلى الله عليه وسلم واستقبال القبلة والتكبير والدعاء بالقبول. ولا يأكل المضحي شيئا من الأضحية المنذورة ويأكل من المتطوع بها. ولا يبيع من الأضحية ويطعم الفقراء والمساكين.",
+     "terjemahan": "Disunatkan ketika menyembelih lima perkara: basmalah, selawat ke atas Nabi SAW, menghadap kiblat, takbir, dan berdoa supaya diterima. Orang yang berkorban tidak memakan sedikit pun daripada korban nazar, dan boleh makan daripada korban sunat. Dia tidak menjual apa-apa daripada korban, dan memberi makan orang fakir dan miskin.",
+     "huraian": "Larangan menjual meliputi kulitnya; upah tukang sembelih juga tidak dibayar dengan bahagian korban."
+    },
+    {
+     "n": 131,
+     "tajuk": "Akikah",
+     "arab": "والعقيقة مستحبة وهي الذبيحة عن المولود يوم سابعه. ويذبح عن الغلام شاتان وعن الجارية شاة ويطعم الفقراء والمساكين.",
+     "terjemahan": "Akikah disunatkan, iaitu sembelihan bagi anak yang lahir pada hari ketujuh. Disembelih dua ekor kambing bagi anak lelaki dan seekor bagi anak perempuan, dan diberi makan orang fakir dan miskin.",
+     "huraian": "Hari kelahiran dikira dalam tujuh hari itu."
+    }
+   ]
+  },
+  {
+   "nama": "Kitab Perlumbaan dan Memanah",
+   "arab": "كتاب السبق والرمي",
+   "fasal": [
+    {
+     "n": 132,
+     "tajuk": "Perlumbaan dan memanah",
+     "arab": "وتصح المسابقة على الدواب والمناضلة بالسهام إذا كانت المسافة معلومة وصفة المناضلة معلومة. ويخرج العوض أحد المتسابقين حتى إنه إذا سبق استرده وإن سبق أخذه صاحبه له. وإن أخرجاه معا لم يجز إلا أن يدخلا بينهما محللا فإن سبق أخذ العوض وإن سبق لم يغرم.",
+     "terjemahan": "Sah perlumbaan binatang tunggangan dan pertandingan memanah jika jaraknya diketahui dan sifat pertandingannya diketahui. Ganjaran dikeluarkan oleh salah seorang peserta: jika dia menang, dia mengambilnya kembali; jika dia kalah, lawannya mengambilnya. Jika kedua-duanya mengeluarkan ganjaran, tidak harus melainkan dimasukkan antara mereka seorang muhallil; jika dia menang dia mengambil ganjaran, dan jika kalah dia tidak membayar.",
+     "huraian": "Muhallil ialah peserta ketiga yang tidak mengeluarkan ganjaran, supaya pertandingan tidak menjadi judi."
+    }
+   ]
+  },
+  {
+   "nama": "Kitab Sumpah dan Nazar",
+   "arab": "كتاب الأيمان والنذور",
+   "fasal": [
+    {
+     "n": 133,
+     "tajuk": "Sumpah",
+     "arab": "لا ينعقد اليمين إلا بالله تعالى أو باسم من أسمائه أو صفة من صفات ذاته. ومن حلف بصدقة ماله فهو مخير بين الصدقة أو كفارة اليمين. ولا شيء في لغو اليمين. ومن حلف أن لا يفعل شيئا فأمر غيره بفعله لم يحنث. ومن حلف على فعل أمرين ففعل أحدهما لم يحنث. وكفارة اليمين هو مخير فيها بين ثلاثة أشياء: عتق رقبة مؤمنة أو إطعام عشرة مساكين كل مسكين مدا أو كسوتهم ثوبا ثوبا فإن لم يجد فصيام ثلاثة أيام.",
+     "terjemahan": "Sumpah tidak sah melainkan dengan nama Allah, salah satu nama-Nya, atau salah satu sifat zat-Nya. Sesiapa bersumpah akan menyedekahkan hartanya, dia memilih antara bersedekah atau kafarah sumpah. Tiada apa-apa pada sumpah laghwu (yang tidak disengajakan). Sesiapa bersumpah tidak akan melakukan sesuatu lalu menyuruh orang lain melakukannya, dia tidak melanggar sumpah. Sesiapa bersumpah tentang dua perkara lalu melakukan salah satunya, dia tidak melanggar sumpah. Kafarah sumpah boleh dipilih antara tiga: memerdekakan hamba mukmin, memberi makan sepuluh orang miskin satu cupak seorang, atau memberi mereka pakaian sehelai seorang. Jika tidak mampu, berpuasa tiga hari.",
+     "huraian": "Asas kafarah sumpah: Surah al-Ma'idah, 5:89. Puasa tiga hari itu tidak disyaratkan berturut-turut dalam pendapat yang azhar."
+    },
+    {
+     "n": 134,
+     "tajuk": "Nazar",
+     "arab": "والنذر يلزم في المجازاة على مباح وطاعة كقوله إن شفى الله مريضي فلله علي أن أصلي أو أصوم أو أتصدق ويلزمه من ذلك ما يقع عليه الاسم. ولا نذر في معصية كقوله إن قتلت فلانا فلله علي كذا. ولا يلزم النذر على ترك مباح كقوله لا آكل لحما ولا أشرب لبنا وما أشبه ذلك.",
+     "terjemahan": "Nazar menjadi wajib sebagai balasan atas perkara harus dan ketaatan, seperti katanya, \"Jika Allah menyembuhkan pesakitku, wajib atasku kerana Allah bersolat, berpuasa atau bersedekah\"; dan wajib atasnya kadar yang boleh dinamakan demikian. Tiada nazar dalam maksiat, seperti katanya, \"Jika aku membunuh si fulan, wajib atasku kerana Allah sekian.\" Tidak wajib nazar untuk meninggalkan perkara harus, seperti katanya, \"Aku tidak akan makan daging dan tidak akan minum susu\" dan seumpamanya.",
+     "huraian": "\"Kadar yang boleh dinamakan\" bermaksud sekurang-kurangnya: dua rakaat bagi solat dan sehari bagi puasa."
+    }
+   ]
+  },
+  {
+   "nama": "Kitab Kehakiman dan Persaksian",
+   "arab": "كتاب الأقضية والشهادات",
+   "fasal": [
+    {
+     "n": 135,
+     "tajuk": "Syarat hakim",
+     "arab": "ولا يجوز أن يلي القضاء إلا من استكملت فيه خمس عشرة خصلة: الإسلام والبلوغ والعقل والحرية والذكورية والعدالة ومعرفة أحكام الكتاب والسنة ومعرفة الإجماع ومعرفة الاختلاف ومعرفة طرق الاجتهاد ومعرفة طرف من لسان العرب ومعرفة تفسير كتاب الله تعالى وأن يكون سميعا وأن يكون بصيرا وأن يكون كاتبا وأن يكون مستيقظا.",
+     "terjemahan": "Tidak harus memegang jawatan hakim melainkan orang yang cukup lima belas sifat: Islam, baligh, berakal, merdeka, lelaki, adil, mengetahui hukum al-Quran dan Sunnah, mengetahui ijmak, mengetahui khilaf, mengetahui jalan ijtihad, mengetahui sebahagian bahasa Arab, mengetahui tafsir kitab Allah, mendengar, melihat, pandai menulis dan sentiasa peka.",
+     "huraian": "Senarai ini memberi gambaran tahap ilmu yang dituntut daripada seorang qadi mujtahid. Bilangan lima belas dikira dengan menggabungkan sebahagian butiran ilmu.",
+     "nota": "Kebolehan menulis tidak disyaratkan menurut pendapat yang asah."
+    },
+    {
+     "n": 136,
+     "tajuk": "Adab hakim",
+     "arab": "ويستحب أن يجلس في وسط البلد في موضع بارز للناس ولا حجاب له ولا يقعد للقضاء في المسجد. ويسوي بين الخصمين في ثلاثة أشياء: في المجلس واللفظ واللحظ. ولا يجوز أن يقبل الهدية من أهل عمله. ويجتنب القضاء في عشرة مواضع: عند الغضب والجوع والعطش وشدة الشهوة والحزن والفرح المفرط وعند المرض ومدافعة الأخبثين وعند النعاس وشدة الحر والبرد. ولا يسأل المدعى عليه إلا بعد كمال الدعوى ولا يحلفه إلا بعد سؤال المدعي. ولا يلقن خصما حجة ولا يفهمه كلاما ولا يتعنت بالشهداء. ولا يقبل الشهادة إلا ممن ثبتت عدالته ولا يقبل شهادة عدو على عدوه ولا شهادة والد لولده ولا ولد لوالده. ولا يقبل كتاب قاض إلى قاض آخر في الأحكام إلا بعد شهادة شاهدين يشهدان بما فيه.",
+     "terjemahan": "Disunatkan hakim duduk di tengah negeri di tempat yang terbuka kepada orang ramai tanpa penghalang, dan tidak duduk menghakimi di dalam masjid. Dia menyamakan dua pihak dalam tiga perkara: tempat duduk, tutur kata dan pandangan. Dia tidak harus menerima hadiah daripada orang di bawah kuasanya. Dia mengelak menghakimi dalam sepuluh keadaan: ketika marah, lapar, dahaga, sangat bersyahwat, sedih, terlalu gembira, sakit, menahan buang air, mengantuk, dan sangat panas atau sejuk. Dia tidak menyoal yang didakwa melainkan setelah dakwaan sempurna, dan tidak menyuruhnya bersumpah melainkan setelah diminta oleh pendakwa. Dia tidak mengajarkan hujah kepada mana-mana pihak, tidak memahamkan mereka cara bercakap, dan tidak menyusahkan saksi. Dia tidak menerima persaksian melainkan daripada orang yang sabit adilnya, dan tidak menerima persaksian musuh terhadap musuhnya, bapa bagi anaknya, atau anak bagi bapanya. Surat seorang hakim kepada hakim lain dalam hukum tidak diterima melainkan setelah disaksikan dua saksi tentang kandungannya.",
+     "huraian": "Banyak adab ini masih menjadi asas keadilan mahkamah: saksama, tidak terpengaruh emosi, dan bebas rasuah."
+    },
+    {
+     "n": 137,
+     "tajuk": "Pembahagian harta bersama",
+     "arab": "ويفتقر القاسم إلى سبعة شرائط: الإسلام والبلوغ والعقل والحرية والذكورة والعدالة والحساب فإن تراضى الشريكان بمن يقسم بينهما لم يفتقر إلى ذلك. وإن كان في القسمة تقويم لم يقتصر فيه على أقل من اثنين. وإذا دعا أحد الشريكين شريكه إلى قسمة ما لا ضرر فيه لزم الآخر إجابته.",
+     "terjemahan": "Orang yang membahagi harta memerlukan tujuh syarat: Islam, baligh, berakal, merdeka, lelaki, adil dan pandai kira-kira. Jika dua rakan kongsi bersetuju dengan seseorang untuk membahagi antara mereka, syarat itu tidak diperlukan. Jika pembahagian memerlukan penilaian harga, tidak memadai kurang daripada dua orang. Jika salah seorang rakan kongsi meminta dibahagikan harta yang tiada mudarat pada pembahagiannya, yang lain wajib memenuhinya.",
+     "huraian": "Contoh harta yang mudarat jika dibahagi ialah bilik mandi kecil atau sebentuk permata."
+    },
+    {
+     "n": 138,
+     "tajuk": "Dakwaan dan bukti",
+     "arab": "وإذا كان مع المدعي بينة سمعها الحاكم وحكم له بها وإن لم يكن له بينة فالقول قول المدعى عليه بيمينه فإن نكل عن اليمين ردت على المدعي فيحلف ويستحق. وإذا تداعيا شيئا في يد أحدهما فالقول قول صاحب اليد بيمينه وإن كان في أيديهما تحالفا وجعل بينهما. ومن حلف على فعل نفسه حلف على البت والقطع ومن حلف على فعل غيره فإن كان إثباتا حلف على البت والقطع وإن كان نفيا حلف على نفي العلم.",
+     "terjemahan": "Jika pendakwa ada bukti, hakim mendengarnya dan memutuskan baginya. Jika tiada bukti, diterima kata-kata yang didakwa dengan sumpahnya. Jika dia enggan bersumpah, sumpah dikembalikan kepada pendakwa, lalu dia bersumpah dan berhak. Jika dua orang mendakwa sesuatu yang berada di tangan salah seorang, diterima kata-kata orang yang memegangnya dengan sumpahnya; jika di tangan kedua-duanya, kedua-duanya bersumpah dan ia dibahagi antara mereka. Sesiapa bersumpah tentang perbuatan dirinya, dia bersumpah secara putus. Sesiapa bersumpah tentang perbuatan orang lain, jika mensabitkan dia bersumpah secara putus, dan jika menafikan dia bersumpah bahawa dia tidak mengetahuinya.",
+     "huraian": "Asasnya kaedah: bukti ke atas pendakwa, dan sumpah ke atas yang mengingkari."
+    },
+    {
+     "n": 139,
+     "tajuk": "Syarat saksi",
+     "arab": "ولا تقبل الشهادة إلا ممن اجتمعت فيه خمس خصال: الإسلام والبلوغ والعقل والحرية والعدالة. وللعدالة خمس شرائط: أن يكون مجتنبا للكبائر غير مصر على القليل من الصغائر سليم السريرة مأمون الغضب محافظا على مروءة مثله.",
+     "terjemahan": "Persaksian tidak diterima melainkan daripada orang yang ada padanya lima sifat: Islam, baligh, berakal, merdeka dan adil. Adil mempunyai lima syarat: menjauhi dosa besar, tidak berterusan melakukan dosa kecil, sejahtera akidahnya, terkawal ketika marah, dan menjaga maruah yang layak dengannya.",
+     "huraian": "Maruah (muru'ah) ialah menjaga kelakuan yang sesuai dengan orang yang setaraf dengannya pada masa dan tempatnya."
+    },
+    {
+     "n": 140,
+     "tajuk": "Bilangan saksi mengikut hak",
+     "arab": "والحقوق ضربان: حق الله تعالى وحق الآدمي. فأما حقوق الآدميين فثلاثة أضرب: ضرب لا يقبل فيه إلا شاهدان ذكران وهو ما لا يقصد منه المال ويطلع عليه الرجال. وضرب يقبل فيه شاهدان أو رجل وامرأتان أو شاهد ويمين المدعي وهو ما كان القصد منه المال. وضرب يقبل فيه رجل وامرأتان أو أربع نسوة وهو ما لا يطلع عليه الرجال. وأما حقوق الله تعالى فلا تقبل فيها النساء وهي على ثلاثة أضرب: ضرب لا يقبل فيه أقل من أربعة وهو الزنا وضرب يقبل فيه اثنان وهو ما سوى الزنا من الحدود وضرب يقبل فيه واحد وهو هلال رمضان. ولا تقبل شهادة الأعمى إلا في خمسة مواضع: الموت والنسب والملك المطلق والترجمة وما شهد به قبل العمى وما شهد به على المضبوط. ولا تقبل شهادة جار لنفسه نفعا ولا دافع عنها ضررا.",
+     "terjemahan": "Hak ada dua: hak Allah dan hak manusia. Hak manusia ada tiga jenis: yang hanya diterima dua saksi lelaki, iaitu perkara yang bukan bertujuan harta dan biasa diketahui lelaki; yang diterima dua saksi lelaki, atau seorang lelaki dan dua perempuan, atau seorang saksi dan sumpah pendakwa, iaitu perkara yang bertujuan harta; dan yang diterima seorang lelaki dan dua perempuan, atau empat perempuan, iaitu perkara yang tidak biasa diketahui lelaki. Hak Allah tidak diterima persaksian perempuan padanya, dan ia tiga jenis: yang tidak diterima kurang daripada empat orang, iaitu zina; yang diterima dua orang, iaitu had selain zina; dan yang diterima seorang, iaitu anak bulan Ramadan. Persaksian orang buta tidak diterima melainkan pada lima tempat: kematian, nasab, pemilikan mutlak, terjemahan, perkara yang disaksikan sebelum buta, dan perkara yang disaksikan terhadap orang yang dipegangnya. Tidak diterima persaksian orang yang menarik manfaat kepada dirinya atau menolak mudarat daripadanya.",
+     "huraian": "Perkara yang tidak biasa diketahui lelaki ialah seperti kelahiran dan aib perempuan yang tersembunyi. Bagi orang buta, butiran \"yang disaksikan sebelum buta\" tiada dalam sebahagian naskhah matan; sebab itu bilangannya disebut lima."
+    }
+   ]
+  },
+  {
+   "nama": "Kitab Memerdekakan Hamba",
+   "arab": "كتاب العتق",
+   "fasal": [
+    {
+     "n": 141,
+     "tajuk": "Memerdekakan hamba",
+     "arab": "ويصح العتق من كل مالك جائز الأمر في ملكه. ويقع بصريح العتق والكناية مع النية. وإذا أعتق بعض عبد عتق عليه جميعه. وإن أعتق شركا له في عبد وهو موسر سرى العتق إلى باقيه وكان عليه قيمة نصيب شريكه. ومن ملك واحدا من والديه أو مولوديه عتق عليه.",
+     "terjemahan": "Sah memerdekakan hamba daripada setiap pemilik yang berkuasa atas miliknya. Ia berlaku dengan lafaz sarih, dan dengan kinayah berserta niat. Jika dimerdekakan sebahagian hamba, merdekalah semuanya. Jika dimerdekakan bahagiannya pada hamba yang dikongsi sedang dia berharta, kemerdekaan menjalar kepada bakinya dan dia membayar nilai bahagian rakannya. Sesiapa memiliki salah seorang ibu bapanya atau anaknya, orang itu merdeka dengan sendirinya.",
+     "huraian": "Kitab ini menutup matan dengan pelbagai jalan pembebasan hamba. Perhambaan kini telah dihapuskan; teks disimpan sebagai sejarah fiqh."
+    },
+    {
+     "n": 142,
+     "tajuk": "Wala'",
+     "arab": "والولاء من حقوق العتق وحكمه حكم التعصيب عند عدمه. وينتقل الولاء عن المعتق إلى الذكور من عصبته. وترتيب العصبات في الولاء كترتيبهم في الإرث. ولا يجوز بيع الولاء ولا هبته.",
+     "terjemahan": "Wala' ialah sebahagian daripada hak pembebasan, dan hukumnya hukum asabah ketika tiada asabah nasab. Wala' berpindah daripada orang yang memerdekakan kepada waris asabahnya yang lelaki. Susunan asabah dalam wala' seperti susunan mereka dalam pusaka. Tidak harus menjual atau menghibahkan wala'.",
+     "huraian": "Wala' ialah pertalian antara orang yang memerdekakan dengan orang yang dimerdekakan."
+    },
+    {
+     "n": 143,
+     "tajuk": "Tadbir",
+     "arab": "ومن قال لعبده إذا مت فأنت حر فهو مدبر يعتق بعد وفاته من ثلثه. ويجوز له أن يبيعه في حال حياته ويبطل تدبيره. وحكم المدبر في حال حياة سيده حكم العبد القن.",
+     "terjemahan": "Sesiapa berkata kepada hambanya, \"Apabila aku mati, engkau merdeka\", maka dia mudabbar; dia merdeka selepas kematian tuannya daripada satu pertiga harta. Tuannya harus menjualnya semasa hidup dan terbatallah tadbir itu. Hukum mudabbar semasa hidup tuannya ialah hukum hamba biasa.",
+     "huraian": "Tadbir ialah menggantungkan kemerdekaan pada kematian tuan."
+    },
+    {
+     "n": 144,
+     "tajuk": "Kitabah",
+     "arab": "والكتابة مستحبة إذا سألها العبد وكان مأمونا مكتسبا. ولا تصح إلا بمال معلوم ويكون مؤجلا إلى أجل معلوم أقله نجمان. وهي من جهة السيد لازمة ومن جهة المكاتب جائزة فله فسخها متى شاء. وللمكاتب التصرف فيما في يده من المال. ويجب على السيد أن يضع عنه من مال الكتابة ما يستعين به على أداء نجوم الكتابة. ولا يعتق إلا بأداء جميع المال.",
+     "terjemahan": "Kitabah disunatkan apabila diminta oleh hamba yang amanah dan mampu bekerja. Ia tidak sah melainkan dengan harta yang diketahui, ditangguhkan hingga tempoh yang diketahui, sekurang-kurangnya dua ansuran. Ia mengikat bagi pihak tuan dan tidak mengikat bagi pihak hamba, maka hamba boleh membatalkannya pada bila-bila masa. Hamba mukatab boleh menguruskan harta di tangannya. Wajib tuan mengurangkan sebahagian bayaran untuk membantunya melunaskan ansuran. Dia tidak merdeka melainkan setelah membayar semua harta itu.",
+     "huraian": "Kitabah ialah perjanjian hamba menebus dirinya secara ansuran."
+    },
+    {
+     "n": 145,
+     "tajuk": "Ummu walad",
+     "arab": "وإذا أصاب السيد أمته فوضعت ما تبين فيه شيء من خلق آدمي حرم عليه بيعها ورهنها وهبتها وجاز له التصرف فيها بالاستخدام والوطء. وإذا مات السيد عتقت من رأس ماله قبل الديون والوصايا. وولدها من غيره بمنزلتها. ومن أصاب أمة غيره بنكاح فولده منها مملوك لسيدها وإن أصابها بشبهة فولده منها حر وعليه قيمته للسيد. وإن ملك الأمة المطلقة بعد ذلك لم تصر أم ولد له بالوطء في النكاح وصارت أم ولد له بالوطء بالشبهة على أحد القولين. والله أعلم.",
+     "terjemahan": "Jika tuan menyetubuhi hambanya lalu dia melahirkan sesuatu yang nyata padanya bentuk manusia, haram menjual, menggadai dan menghibahkannya, dan harus baginya mengambil khidmat dan menyetubuhinya. Apabila tuan mati, dia merdeka daripada pokok harta, didahulukan daripada hutang dan wasiat. Anaknya daripada orang lain mengikut kedudukannya. Sesiapa menyetubuhi hamba orang lain dengan nikah, anaknya milik tuan hamba itu; jika menyetubuhinya kerana syubhah, anaknya merdeka dan dia membayar nilainya kepada tuan. Jika kemudian dia memiliki hamba yang telah ditalaknya itu, dia tidak menjadi ummu walad dengan sebab persetubuhan dalam nikah dahulu, dan menjadi ummu walad dengan sebab persetubuhan syubhah menurut salah satu dua qaul. Wallahu a'lam.",
+     "huraian": "Dengan status ini, ibu dan anaknya dijamin merdeka. Fasal ini disimpan sebagai teks sejarah fiqh; perhambaan telah dihapuskan dan segala bentuk pemerdagangan orang adalah haram serta jenayah.",
+     "nota": "Yang rajih, dia tidak menjadi ummu walad dengan sebab persetubuhan syubhah itu."
+    }
+   ]
+  }
+ ]
+}

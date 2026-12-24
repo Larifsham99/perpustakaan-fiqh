@@ -18,6 +18,7 @@
     <h1>Perpustakaan Fiqah Syafie</h1>
     <nav aria-label="Bahagian">
       <a href="#katalog">Katalog</a>
+      <a href="#teks">Rujukan</a>
       <a href="#pdf">PDF saya <span id="bil-pdf"></span></a>
     </nav>
   </header>
@@ -27,6 +28,17 @@
       <div id="tapis" role="group" aria-label="Tapis ikut tahap"></div>
       <p id="kiraan" role="status"></p>
       <ul id="senarai" class="grid"></ul>
+    </section>
+    <section id="v-teks" hidden>
+      <p id="amaran" class="nota">Terjemahan dan huraian belum disemak oleh guru agama. Guna sebagai bantuan belajar, bukan fatwa. Untuk masalah sebenar, rujuk ustaz atau pejabat mufti.</p>
+      <div id="daftar">
+        <h2 id="tajuk-teks"></h2>
+        <p id="arab-teks" class="arab" lang="ar" dir="rtl"></p>
+        <input type="search" id="cari-teks" placeholder="Cari masalah, contoh: wuduk" aria-label="Cari dalam teks kitab" autocomplete="off">
+        <p id="kiraan-teks" class="kecil" role="status"></p>
+        <div id="isi"></div>
+      </div>
+      <article id="fasal" hidden></article>
     </section>
     <section id="v-pdf" hidden>
       <button id="import" class="utama">Simpan PDF saya</button>

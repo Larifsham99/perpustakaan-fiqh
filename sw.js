@@ -1,7 +1,7 @@
 // Naikkan VERSI apabila vendor/ atau senarai FAIL berubah. Fail lain dikemas kini sendiri semasa dalam talian.
-const VERSI = 'fiqah-v1';
+const VERSI = 'fiqah-v2';
 const FONT = ['FoxitDingbats.pfb', 'FoxitFixed.pfb', 'FoxitFixedBold.pfb', 'FoxitFixedBoldItalic.pfb', 'FoxitFixedItalic.pfb', 'FoxitSerif.pfb', 'FoxitSerifBold.pfb', 'FoxitSerifBoldItalic.pfb', 'FoxitSerifItalic.pfb', 'FoxitSymbol.pfb', 'LiberationSans-Bold.ttf', 'LiberationSans-BoldItalic.ttf', 'LiberationSans-Italic.ttf', 'LiberationSans-Regular.ttf'];
-const FAIL = ['./', 'index.html', 'style.css', 'app.js', 'db.js', 'reader.js', 'books.json', 'manifest.webmanifest',
+const FAIL = ['./', 'index.html', 'style.css', 'app.js', 'db.js', 'reader.js', 'teks.js', 'books.json', 'kitab/matan-abi-syuja.json', 'manifest.webmanifest',
   'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-512.png',
   'vendor/pdfjs/pdf.min.js', 'vendor/pdfjs/pdf.worker.min.js', ...FONT.map(f => 'vendor/pdfjs/standard_fonts/' + f)];
 

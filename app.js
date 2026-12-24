@@ -1,20 +1,11 @@
 import { senaraiPdf, tambahPdf, padamPdf } from './db.js';
 import { bukaPembaca, tutupPembaca } from './reader.js';
+import { bukaTeks, el, ringkas } from './teks.js';
 
 const $ = id => document.getElementById(id);
 const TAHAP = ['Semua', 'Asas', 'Pertengahan', 'Lanjutan', 'Rujukan', 'Moden'];
 const HAK = { L: 'Cetakan lama', '?': 'Semak edisi', C: 'Hak cipta' };
 let kitab = [], pdfs = [], tahap = 'Semua', untukKitab = null;
-
-function el(tag, sifat = {}, ...anak) {
-  const e = Object.assign(document.createElement(tag), sifat);
-  e.append(...anak.filter(Boolean));
-  return e;
-}
-
-// Abaikan tanda baca, harakat dan variasi huruf Arab semasa mencari.
-const ringkas = s => s.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase()
-  .replace(/ى/g, 'ي').replace(/ة/g, 'ه').replace(/['’‘`]/g, '').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
 
 function kadKitab(b) {
   const ada = pdfs.find(p => p.kitab === b.id);
@@ -31,8 +22,9 @@ function kadKitab(b) {
       tanda && el('span', { textContent: tanda }),
       b.nota && el('span', { textContent: b.nota })),
     el('div', { className: 'tindakan' },
-      ada && el('a', { className: 'butang utama', href: '#baca/' + ada.id, textContent: 'Baca' }),
-      sumber && el('a', { className: 'butang' + (ada ? '' : ' utama'), href: 'https://archive.org/details/' + encodeURIComponent(b.archive), target: '_blank', rel: 'noopener noreferrer', textContent: 'Buka sumber' }),
+      b.teks && el('a', { className: 'butang utama', href: '#teks/' + b.id, textContent: 'Baca teks' }),
+      ada && el('a', { className: 'butang utama', href: '#baca/' + ada.id, textContent: b.teks ? 'Baca PDF' : 'Baca' }),
+      sumber && el('a', { className: 'butang' + (ada || b.teks ? '' : ' utama'), href: 'https://archive.org/details/' + encodeURIComponent(b.archive), target: '_blank', rel: 'noopener noreferrer', textContent: 'Buka sumber' }),
       b.beli && el('a', { className: 'butang utama', href: b.beli, target: '_blank', rel: 'noopener noreferrer', textContent: 'Beli' }),
       !ada && el('button', { textContent: 'Import PDF', ariaLabel: 'Import PDF untuk ' + b.nama, onclick: () => pilihFail(b.id) })));
 }
@@ -107,14 +99,17 @@ $('fail').onchange = async e => {
 };
 
 function laluan() {
-  const [v, id] = location.hash.slice(1).split('/');
+  const [v, id, n] = location.hash.slice(1).split('/');
   if (v === 'baca' && id) return bukaPembaca(id);
   tutupPembaca();
-  const pdf = v === 'pdf';
-  $('v-pdf').hidden = !pdf;
-  $('v-katalog').hidden = pdf;
+  const paparan = ['pdf', 'teks'].includes(v) ? v : 'katalog';
+  for (const p of ['katalog', 'teks', 'pdf']) $('v-' + p).hidden = p !== paparan;
   for (const a of document.querySelectorAll('nav a'))
-    a.hash === (pdf ? '#pdf' : '#katalog') ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current');
+    a.hash === '#' + paparan ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current');
+  if (paparan === 'teks') {
+    const sah = kitab.find(b => b.teks && b.id === id) || kitab.find(b => b.teks);
+    if (sah) bukaTeks(sah.id, sah.id === id && n).catch(() => mesej('Teks kitab gagal dimuatkan. Semak sambungan dan cuba lagi.'));
+  }
   segar();
 }
 
