@@ -1,10 +1,10 @@
 // Naikkan VERSI apabila vendor/ atau senarai FAIL berubah. Fail lain dikemas kini sendiri semasa dalam talian.
-const VERSI = 'fiqah-v8';
+const VERSI = 'fiqah-v9';
 const FONT = ['FoxitDingbats.pfb', 'FoxitFixed.pfb', 'FoxitFixedBold.pfb', 'FoxitFixedBoldItalic.pfb', 'FoxitFixedItalic.pfb', 'FoxitSerif.pfb', 'FoxitSerifBold.pfb', 'FoxitSerifBoldItalic.pfb', 'FoxitSerifItalic.pfb', 'FoxitSymbol.pfb', 'LiberationSans-Bold.ttf', 'LiberationSans-BoldItalic.ttf', 'LiberationSans-Italic.ttf', 'LiberationSans-Regular.ttf'];
 const FAIL = ['./', 'index.html', 'style.css', 'app.js', 'db.js', 'reader.js', 'teks.js', 'baris.js', 'ui.js', 'simpan.js', 'books.json', 'kitab/safinah-al-naja.json', 'kitab/safinah-al-naja.baris.json', 'kitab/al-muqaddimah-al-hadramiyyah.json', 'kitab/matan-abi-syuja.json', 'kitab/matan-abi-syuja.baris.json', 'manifest.webmanifest',
   'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/maskable-512.png',
-  'imej/logo.svg', 'imej/masjid.svg', 'imej/pustaka.svg', 'imej/bingkai.svg',
-  'vendor/fonts/amiri-arabic-400-normal.woff2', 'vendor/fonts/amiri-arabic-700-normal.woff2', 'vendor/fonts/noto-sans-latin-wght-normal.woff2', 'vendor/fonts/noto-serif-latin-700-normal.woff2',
+  'imej/logo.svg', 'imej/logo-biru.svg', 'imej/bandar.svg', 'imej/pemandangan.webp', 'imej/b-bersuci.webp', 'imej/b-solat.webp', 'imej/b-zakat.webp', 'imej/b-puasa.webp', 'imej/b-haji.webp', 'imej/b-muamalat.webp', 'imej/pustaka.svg', 'imej/bingkai.svg',
+  'vendor/fonts/amiri-arabic-400-normal.woff2', 'vendor/fonts/amiri-arabic-700-normal.woff2', 'vendor/fonts/kaushan-script-latin-400-normal.woff2', 'vendor/fonts/noto-sans-latin-wght-normal.woff2', 'vendor/fonts/noto-serif-latin-700-normal.woff2',
   'vendor/pdfjs/pdf.min.js', 'vendor/pdfjs/pdf.worker.min.js', ...FONT.map(f => 'vendor/pdfjs/standard_fonts/' + f)];
 
 self.addEventListener('install', e => e.waitUntil(
