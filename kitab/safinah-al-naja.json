@@ -1,0 +1,532 @@
+{
+ "id": "safinah-al-naja",
+ "nama": "Safinah al-Naja",
+ "arab": "سفينة النجا في أصول الدين والفقه",
+ "pengarang": "Salim bin Sumair al-Hadrami (fasal puasa: Muhammad Nawawi al-Jawi)",
+ "disemak": false,
+ "sumber": "Teks Arab matan digital OpenITI/al-Maktabah al-Syamilah, dibetulkan ejaan dan bahagian yang tercicir dengan membandingkannya dengan teks imbasan Kasyifah al-Saja (Nawawi al-Jawi, cetakan Maktabah al-Turmusi) dan cetakan Dar al-Minhaj. Matan asal berakhir pada zakat; fasal puasa ialah tambahan Nawawi al-Jawi. Tajuk bahagian dan fasal, terjemahan dan huraian ialah tulisan aplikasi ini.",
+ "bab": [
+  {
+   "nama": "Mukadimah",
+   "arab": "مقدمة",
+   "fasal": [
+    {
+     "n": 1,
+     "tajuk": "Pembuka kitab",
+     "arab": "بسم الله الرحمن الرحيم. الحمد لله رب العالمين، وبه نستعين على أمور الدنيا والدين، وصلى الله وسلم على سيدنا محمد خاتم النبيين، وآله وصحبه أجمعين، ولا حول ولا قوة إلا بالله العلي العظيم.",
+     "terjemahan": "Dengan nama Allah Yang Maha Pemurah lagi Maha Penyayang. Segala puji bagi Allah, Tuhan sekalian alam. Kepada-Nya kami memohon pertolongan dalam urusan dunia dan agama. Semoga Allah melimpahkan selawat dan salam ke atas penghulu kami Nabi Muhammad, penutup sekalian nabi, serta keluarga dan sekalian sahabatnya. Tiada daya dan tiada kekuatan melainkan dengan Allah Yang Maha Tinggi lagi Maha Agung.",
+     "huraian": "Safinah al-Naja bermaksud \"bahtera keselamatan\". Kitab ringkas ini memuatkan asas akidah dan ibadat yang perlu diketahui oleh setiap Muslim. Matan asal Syeikh Salim bin Sumair berakhir pada zakat. Fasal-fasal puasa ditambah oleh Syeikh Muhammad Nawawi al-Jawi (al-Bantani), seperti yang beliau nyatakan dalam Kasyifah al-Saja."
+    }
+   ]
+  },
+  {
+   "nama": "Asas Agama",
+   "arab": "أصول الدين",
+   "fasal": [
+    {
+     "n": 2,
+     "tajuk": "Rukun Islam",
+     "arab": "أركان الإسلام خمسة: شهادة أن لا إله إلا الله وأن محمدا رسول الله، وإقام الصلاة، وإيتاء الزكاة، وصوم رمضان، وحج البيت من استطاع إليه سبيلا.",
+     "terjemahan": "Rukun Islam ada lima: (1) bersaksi bahawa tiada tuhan melainkan Allah dan bahawa Nabi Muhammad pesuruh Allah; (2) mendirikan solat; (3) menunaikan zakat; (4) berpuasa Ramadan; (5) menunaikan haji ke Baitullah bagi yang mampu pergi kepadanya.",
+     "huraian": "Rukun ialah tiang yang menegakkan sesuatu. Dua kalimah syahadah dikira satu rukun kerana kedua-duanya tidak terpisah."
+    },
+    {
+     "n": 3,
+     "tajuk": "Rukun Iman",
+     "arab": "أركان الإيمان ستة: أن تؤمن بالله، وملائكته، وكتبه، ورسله، وباليوم الآخر، وبالقدر خيره وشره من الله تعالى.",
+     "terjemahan": "Rukun iman ada enam: beriman kepada (1) Allah, (2) malaikat-malaikat-Nya, (3) kitab-kitab-Nya, (4) rasul-rasul-Nya, (5) hari akhirat, dan (6) qadar, yang baik dan yang buruknya daripada Allah Taala.",
+     "huraian": "Iman ialah membenarkan dengan hati. Beriman kepada qadar bermaksud meyakini bahawa semua yang berlaku adalah dengan ilmu, kehendak dan ciptaan Allah, sedangkan manusia tetap wajib berusaha dan bertanggungjawab atas perbuatannya."
+    },
+    {
+     "n": 4,
+     "tajuk": "Makna La ilaha illallah",
+     "arab": "ومعنى لا إله إلا الله: لا معبود بحق في الوجود إلا الله.",
+     "terjemahan": "Makna \"La ilaha illallah\" ialah: tiada yang disembah dengan sebenarnya dalam kewujudan ini melainkan Allah.",
+     "huraian": "Perkataan \"dengan sebenarnya\" penting, kerana ada benda lain yang disembah manusia, tetapi semuanya disembah secara batil."
+    }
+   ]
+  },
+  {
+   "nama": "Kitab Bersuci",
+   "arab": "كتاب الطهارة",
+   "fasal": [
+    {
+     "n": 5,
+     "tajuk": "Tanda baligh",
+     "arab": "علامات البلوغ ثلاث: تمام خمس عشرة سنة في الذكر والأنثى، والاحتلام في الذكر والأنثى لتسع سنين، والحيض في الأنثى لتسع سنين.",
+     "terjemahan": "Tanda baligh ada tiga: (1) genap umur lima belas tahun bagi lelaki dan perempuan; (2) keluar mani bagi lelaki dan perempuan setelah berumur sembilan tahun; (3) haid bagi perempuan setelah berumur sembilan tahun.",
+     "huraian": "Umur di sini dikira dengan tahun qamariah (Hijrah). Cukup satu tanda sahaja untuk menjadi baligh. Sejak itu seseorang yang berakal wajib menunaikan solat, puasa dan kewajipan lain.",
+     "nota": "Ulama mazhab berbeza sama ada had sembilan tahun bagi keluar mani itu tepat atau anggaran. Kasyifah al-Saja menukilkan \"tepat\" daripada al-Bajuri dan al-Syirbini, dan \"anggaran\" daripada Ibn Hajar dan Syeikh al-Islam Zakariyya al-Ansari."
+    },
+    {
+     "n": 6,
+     "tajuk": "Syarat istinjak dengan batu",
+     "arab": "شروط إجزاء الحجر ثمانية: أن يكون بثلاثة أحجار، وأن ينقي المحل، وأن لا يجف النجس، ولا ينتقل، ولا يطرأ عليه آخر، ولا يجاوز صفحته وحشفته، ولا يصيبه ماء، وأن تكون الأحجار طاهرة.",
+     "terjemahan": "Syarat memadai istinjak dengan batu ada lapan: (1) dengan tiga batu; (2) batu itu membersihkan tempat najis; (3) najis belum kering; (4) najis tidak berpindah; (5) tidak didatangi najis lain; (6) najis tidak melampaui bahagian punggung yang terkatup atau hasyafah (kepala zakar); (7) tidak terkena air; (8) batu itu suci.",
+     "huraian": "Benda kesat lain yang suci, kering dan dapat menanggalkan najis, seperti tisu, mengambil hukum batu. Jika satu syarat tidak cukup, wajib beristinjak dengan air."
+    },
+    {
+     "n": 7,
+     "tajuk": "Fardu wuduk",
+     "arab": "فروض الوضوء ستة: الأول: النية، الثاني: غسل الوجه، الثالث: غسل اليدين مع المرفقين، الرابع: مسح شيء من الرأس، الخامس: غسل الرجلين مع الكعبين، السادس: الترتيب.",
+     "terjemahan": "Fardu wuduk ada enam: (1) niat; (2) membasuh muka; (3) membasuh dua tangan berserta siku; (4) menyapu sebahagian kepala; (5) membasuh dua kaki berserta buku lali; (6) tertib.",
+     "huraian": "Empat anggota ini disebut dalam al-Quran, surah al-Maidah ayat 6. Siku dan buku lali wajib dibasuh sekali."
+    },
+    {
+     "n": 8,
+     "tajuk": "Niat dan tertib",
+     "arab": "النية: قصد الشيء مقترنا بفعله، ومحلها القلب، والتلفظ بها سنة، ووقتها عند غسل أول جزء من الوجه. والترتيب أن لا يقدم عضو على عضو.",
+     "terjemahan": "Niat ialah menyengajakan sesuatu serentak dengan perbuatannya. Tempatnya di hati, dan melafazkannya sunat. Waktunya ketika membasuh bahagian pertama daripada muka. Tertib pula ialah tidak mendahulukan satu anggota atas anggota lain (yang sepatutnya didahulukan).",
+     "huraian": "Lafaz di lidah membantu hati, tetapi yang dikira ialah niat di hati."
+    },
+    {
+     "n": 9,
+     "tajuk": "Air sedikit dan air banyak",
+     "arab": "الماء قليل وكثير: القليل ما دون القلتين، والكثير قلتان فأكثر. القليل يتنجس بوقوع النجاسة فيه وإن لم يتغير، والماء الكثير لا يتنجس إلا إذا تغير طعمه أو لونه أو ريحه.",
+     "terjemahan": "Air ada yang sedikit dan ada yang banyak. Air sedikit ialah yang kurang daripada dua kolah, dan air banyak ialah dua kolah atau lebih. Air sedikit menjadi mutanajjis apabila jatuh najis ke dalamnya walaupun tidak berubah. Air banyak tidak menjadi mutanajjis kecuali jika berubah rasa, warna atau baunya.",
+     "huraian": "Dua kolah ialah sukatan yang memisahkan air sedikit daripada air banyak. Anggaran liternya berbeza mengikut kiraan ulama semasa, jadi rujuk panduan pihak berkuasa agama tempatan."
+    },
+    {
+     "n": 10,
+     "tajuk": "Perkara yang mewajibkan mandi",
+     "arab": "موجبات الغسل ستة: إيلاج الحشفة في الفرج، وخروج المني، والحيض، والنفاس، والولادة، والموت.",
+     "terjemahan": "Perkara yang mewajibkan mandi ada enam: (1) memasukkan hasyafah ke dalam faraj; (2) keluar mani; (3) haid; (4) nifas; (5) bersalin; (6) mati.",
+     "huraian": "Jimak mewajibkan mandi walaupun tidak keluar mani. Bagi kematian, kewajipan memandikan jenazah terletak pada orang yang hidup."
+    },
+    {
+     "n": 11,
+     "tajuk": "Fardu mandi",
+     "arab": "فروض الغسل اثنان: النية، وتعميم البدن بالماء.",
+     "terjemahan": "Fardu mandi ada dua: (1) niat; (2) meratakan air ke seluruh badan.",
+     "huraian": "Niat dibuat ketika air mula mengenai badan. Air wajib sampai ke kulit, rambut hingga ke pangkalnya, dan lipatan badan yang zahir."
+    },
+    {
+     "n": 12,
+     "tajuk": "Syarat wuduk",
+     "arab": "شروط الوضوء عشرة: الإسلام، والتمييز، والنقاء عن الحيض والنفاس، وعما يمنع وصول الماء إلى البشرة، وأن لا يكون على العضو ما يغير الماء، والعلم بفرضيته، وأن لا يعتقد فرضا من فروضه سنة، والماء الطهور، ودخول الوقت، والموالاة لدائم الحدث.",
+     "terjemahan": "Syarat wuduk ada sepuluh: (1) Islam; (2) mumayyiz; (3) suci daripada haid dan nifas; (4) bersih daripada apa yang menghalang air sampai ke kulit; (5) tiada pada anggota sesuatu yang mengubah air; (6) mengetahui bahawa wuduk itu fardu; (7) tidak menganggap mana-mana fardunya sebagai sunat; (8) air yang suci lagi menyucikan; (9) masuk waktu; (10) berturut-turut (muwalat), kedua-duanya bagi orang yang berterusan hadas.",
+     "huraian": "Dua syarat terakhir khusus untuk orang yang berterusan hadas, seperti wanita istihadah atau penghidap kencing tidak lawas. Syarat-syarat ini turut terpakai pada mandi wajib, seperti yang disebut dalam Kasyifah al-Saja."
+    },
+    {
+     "n": 13,
+     "tajuk": "Perkara yang membatalkan wuduk",
+     "arab": "نواقض الوضوء أربعة أشياء: الأول: الخارج من أحد السبيلين من قبل أو دبر، ريح أو غيره، إلا المني. الثاني: زوال العقل بنوم أو غيره، إلا نوم قاعد ممكن مقعده من الأرض. الثالث: التقاء بشرتي رجل وامرأة كبيرين أجنبيين من غير حائل. الرابع: مس قبل الآدمي أو حلقة دبره ببطن الراحة أو بطون الأصابع.",
+     "terjemahan": "Perkara yang membatalkan wuduk ada empat: (1) apa yang keluar daripada salah satu dua jalan, qubul atau dubur, sama ada angin atau lainnya, kecuali mani; (2) hilang akal kerana tidur atau lainnya, kecuali tidur orang yang duduk dengan tetap punggungnya di tempat duduk; (3) bersentuh kulit lelaki dan perempuan ajnabi yang sudah besar tanpa lapik; (4) menyentuh qubul manusia atau halkah duburnya dengan perut tapak tangan atau perut jari.",
+     "huraian": "Keluar mani mewajibkan mandi, sebab itu ia dikecualikan di sini. \"Sudah besar\" bermaksud sampai had syahwat menurut kebiasaan. Bersentuh dengan mahram tidak membatalkan wuduk."
+    },
+    {
+     "n": 14,
+     "tajuk": "Larangan ketika berhadas",
+     "arab": "من انتقض وضوؤه حرم عليه أربعة أشياء: الصلاة، والطواف، ومس المصحف، وحمله. ويحرم على الجنب ستة أشياء: الصلاة، والطواف، ومس المصحف، وحمله، واللبث في المسجد، وقراءة القرآن. ويحرم بالحيض عشرة أشياء: الصلاة، والطواف، ومس المصحف، وحمله، واللبث في المسجد، وقراءة القرآن، والصوم، والطلاق، والمرور في المسجد إن خافت تلويثه، والاستمتاع بما بين السرة والركبة.",
+     "terjemahan": "Orang yang batal wuduknya haram melakukan empat perkara: solat, tawaf, menyentuh mushaf dan membawanya. Orang berjunub haram melakukan enam perkara: solat, tawaf, menyentuh mushaf, membawanya, berhenti di dalam masjid dan membaca al-Quran. Dengan sebab haid haram sepuluh perkara: solat, tawaf, menyentuh mushaf, membawanya, berhenti di dalam masjid, membaca al-Quran, puasa, talak, melintas di dalam masjid jika bimbang mengotorkannya, dan berseronok pada bahagian antara pusat dan lutut.",
+     "huraian": "Larangan talak ditujukan kepada suami, iaitu haram menjatuhkannya ketika isteri haid. Wanita haid wajib mengqada puasa, tetapi tidak mengqada solat. Membaca ayat al-Quran dengan niat zikir atau doa, bukan niat membaca al-Quran, tidak termasuk dalam larangan ini."
+    },
+    {
+     "n": 15,
+     "tajuk": "Sebab tayamum",
+     "arab": "أسباب التيمم ثلاثة: فقد الماء، والمرض، والاحتياج إليه لعطش حيوان محترم. غير المحترم ستة: تارك الصلاة، والزاني المحصن، والمرتد، والكافر الحربي، والكلب العقور، والخنزير.",
+     "terjemahan": "Sebab tayamum ada tiga: (1) tiada air; (2) sakit; (3) air diperlukan untuk kehausan haiwan (makhluk bernyawa) yang dihormati. Yang tidak dihormati ada enam: orang yang meninggalkan solat, penzina muhsan, orang murtad, kafir harbi, anjing yang menggigit dan babi.",
+     "huraian": "\"Dihormati\" ialah istilah fiqh bagi nyawa yang wajib dipelihara. Senarai enam itu hanya menerangkan sama ada keperluan air mereka menjadi sebab tayamum. Ia bukan kebenaran untuk sesiapa mencederakan mereka; hukuman jenayah ialah urusan pemerintah dan mahkamah."
+    },
+    {
+     "n": 16,
+     "tajuk": "Syarat tayamum",
+     "arab": "شروط التيمم عشرة: أن يكون بتراب، وأن يكون التراب طاهرا، وأن لا يكون مستعملا، ولا يخالطه دقيق ونحوه، وأن يقصده، وأن يمسح وجهه ويديه بضربتين، وأن يزيل النجاسة أولا، وأن يجتهد في القبلة قبله، وأن يكون التيمم بعد دخول الوقت، وأن يتيمم لكل فرض.",
+     "terjemahan": "Syarat tayamum ada sepuluh: (1) dengan tanah; (2) tanah itu suci; (3) tidak musta'mal; (4) tidak bercampur tepung dan seumpamanya; (5) menyengajakan tanah itu; (6) menyapu muka dan dua tangan dengan dua kali tepukan; (7) menghilangkan najis dahulu; (8) berijtihad mencari arah kiblat sebelumnya; (9) dilakukan selepas masuk waktu; (10) bertayamum bagi setiap satu fardu.",
+     "huraian": "Tanah yang dimaksudkan ialah yang berdebu. Satu tayamum cukup untuk satu solat fardu dan seberapa banyak solat sunat."
+    },
+    {
+     "n": 17,
+     "tajuk": "Fardu tayamum",
+     "arab": "فروض التيمم خمسة: الأول: نقل التراب، الثاني: النية، الثالث: مسح الوجه، الرابع: مسح اليدين إلى المرفقين، الخامس: الترتيب بين المسحتين.",
+     "terjemahan": "Fardu tayamum ada lima: (1) memindahkan tanah; (2) niat; (3) menyapu muka; (4) menyapu dua tangan hingga ke siku; (5) tertib antara dua sapuan.",
+     "huraian": "Niatnya ialah untuk mengharuskan solat atau seumpamanya, bukan untuk mengangkat hadas, kerana tayamum tidak mengangkat hadas."
+    },
+    {
+     "n": 18,
+     "tajuk": "Perkara yang membatalkan tayamum",
+     "arab": "مبطلات التيمم ثلاثة: ما أبطل الوضوء، والردة، وتوهم الماء إن تيمم لفقده.",
+     "terjemahan": "Perkara yang membatalkan tayamum ada tiga: (1) apa yang membatalkan wuduk; (2) murtad; (3) menyangka ada air, jika dia bertayamum kerana ketiadaan air.",
+     "huraian": "Sangkaan ada air yang dimaksudkan ialah yang berlaku sebelum memulakan solat. Sesetengah cetakan menulis \"empat\" dengan tambahan \"dan syak\". Teks di sini mengikut matan dalam Kasyifah al-Saja, iaitu tiga."
+    },
+    {
+     "n": 19,
+     "tajuk": "Najis yang boleh menjadi suci",
+     "arab": "الذي يطهر من النجاسات ثلاثة: الخمر إذا تخللت بنفسها، وجلد الميتة إذا دبغ، وما صار حيوانا.",
+     "terjemahan": "Najis yang boleh menjadi suci ada tiga: (1) arak apabila menjadi cuka dengan sendirinya; (2) kulit bangkai apabila disamak; (3) apa yang bertukar menjadi haiwan.",
+     "huraian": "Kulit anjing dan babi tidak menjadi suci dengan samak. Contoh yang bertukar menjadi haiwan ialah ulat yang terjadi daripada bangkai."
+    },
+    {
+     "n": 20,
+     "tajuk": "Jenis najis",
+     "arab": "النجاسات ثلاث: مغلظة، ومخففة، ومتوسطة. المغلظة: نجاسة الكلب والخنزير وفرع أحدهما. والمخففة: بول الصبي الذي لم يطعم غير اللبن ولم يبلغ الحولين. والمتوسطة: سائر النجاسات.",
+     "terjemahan": "Najis ada tiga: mughallazah (berat), mukhaffafah (ringan) dan mutawassitah (pertengahan). Mughallazah ialah najis anjing, babi dan yang lahir daripada salah satunya. Mukhaffafah ialah kencing kanak-kanak lelaki yang belum makan selain susu dan belum sampai dua tahun. Mutawassitah ialah najis-najis yang lain.",
+     "huraian": "Kencing bayi perempuan termasuk najis mutawassitah. Contoh lain mutawassitah ialah darah, tahi, nanah dan bangkai."
+    },
+    {
+     "n": 21,
+     "tajuk": "Cara menyucikan najis",
+     "arab": "المغلظة: تطهر بسبع غسلات بعد إزالة عينها، إحداهن بتراب. والمخففة: تطهر برش الماء عليها مع الغلبة وإزالة عينها. والمتوسطة تنقسم إلى قسمين: عينية وحكمية. العينية: التي لها لون وريح وطعم، فلا بد من إزالة لونها وريحها وطعمها. والحكمية: التي لا لون لها ولا ريح ولا طعم، يكفيك جري الماء عليها.",
+     "terjemahan": "Najis mughallazah suci dengan tujuh basuhan selepas dihilangkan ainnya, salah satunya dengan tanah. Mukhaffafah suci dengan memercikkan air yang melitupinya serta menghilangkan ainnya. Mutawassitah terbahagi dua: ainiyyah, iaitu yang ada warna, bau dan rasa, maka mesti dihilangkan warna, bau dan rasanya; dan hukmiyyah, iaitu yang tiada warna, bau dan rasa, maka memadai mengalirkan air ke atasnya.",
+     "huraian": "Ain najis ialah zat najis itu sendiri. Buang ain dahulu, kemudian barulah dibasuh. Contoh hukmiyyah ialah kencing yang sudah kering dan hilang kesannya."
+    },
+    {
+     "n": 22,
+     "tajuk": "Haid, suci dan nifas",
+     "arab": "أقل الحيض يوم وليلة، وغالبه ست أو سبع، وأكثره خمسة عشر يوما بلياليها. أقل الطهر بين الحيضتين خمسة عشر يوما، وغالبه أربعة وعشرون يوما أو ثلاثة وعشرون يوما، ولا حد لأكثره. أقل النفاس مجة، وغالبه أربعون يوما، وأكثره ستون يوما.",
+     "terjemahan": "Haid paling sedikit sehari semalam, kebiasaannya enam atau tujuh hari, dan paling lama lima belas hari dengan malamnya. Suci antara dua haid paling sedikit lima belas hari, kebiasaannya dua puluh empat atau dua puluh tiga hari, dan tiada had bagi paling lamanya. Nifas paling sedikit seketika, kebiasaannya empat puluh hari, dan paling lama enam puluh hari.",
+     "huraian": "Darah yang kurang daripada had paling sedikit atau melebihi had paling lama berkait dengan hukum istihadah. Orang istihadah tetap wajib solat dan puasa, dan perincian kesnya perlu dirujuk kepada guru."
+    }
+   ]
+  },
+  {
+   "nama": "Kitab Solat",
+   "arab": "كتاب الصلاة",
+   "fasal": [
+    {
+     "n": 23,
+     "tajuk": "Uzur solat",
+     "arab": "أعذار الصلاة اثنان: النوم، والنسيان.",
+     "terjemahan": "Uzur solat ada dua: (1) tidur; (2) lupa.",
+     "huraian": "Maksudnya uzur yang mengangkat dosa kerana solat terlepas daripada waktunya. Solat itu tetap wajib diqada. Tidur atau lupa yang berpunca daripada kecuaian, seperti sengaja tidur dalam waktu tanpa sangkaan akan terjaga, tidak termasuk."
+    },
+    {
+     "n": 24,
+     "tajuk": "Syarat solat",
+     "arab": "شروط الصلاة ثمانية: طهارة الحدثين، والطهارة عن النجاسة في الثوب والبدن والمكان، وستر العورة، واستقبال القبلة، ودخول الوقت، والعلم بفرضيتها، وأن لا يعتقد فرضا من فروضها سنة، واجتناب المبطلات.",
+     "terjemahan": "Syarat solat ada lapan: (1) suci daripada dua hadas; (2) suci daripada najis pada pakaian, badan dan tempat; (3) menutup aurat; (4) menghadap kiblat; (5) masuk waktu; (6) mengetahui kefarduannya; (7) tidak menganggap mana-mana fardunya sebagai sunat; (8) menjauhi perkara yang membatalkan solat.",
+     "huraian": "Syarat mesti ada sebelum solat dan berterusan hingga selesai, berbeza daripada rukun yang menjadi sebahagian solat."
+    },
+    {
+     "n": 25,
+     "tajuk": "Hadas dan aurat",
+     "arab": "الأحداث اثنان: أصغر وأكبر. فالأصغر ما أوجب الوضوء، والأكبر ما أوجب الغسل. العورات أربع: عورة الرجل مطلقا والأمة في الصلاة: ما بين السرة والركبة. وعورة الحرة في الصلاة: جميع بدنها ما سوى الوجه والكفين. وعورة الحرة والأمة عند الأجانب: جميع البدن. وعند محارمهما والنساء: ما بين السرة والركبة.",
+     "terjemahan": "Hadas ada dua: kecil dan besar. Hadas kecil ialah yang mewajibkan wuduk, dan hadas besar ialah yang mewajibkan mandi. Aurat ada empat: (1) aurat lelaki secara mutlak dan hamba perempuan dalam solat ialah antara pusat dan lutut; (2) aurat perempuan merdeka dalam solat ialah seluruh badannya selain muka dan dua tapak tangan; (3) aurat perempuan merdeka dan hamba di hadapan lelaki ajnabi ialah seluruh badan; (4) di hadapan mahram mereka dan sesama wanita ialah antara pusat dan lutut.",
+     "huraian": "Hukum hamba disebut mengikut keadaan masyarakat pada zaman kitab ini ditulis.",
+     "nota": "Tentang muka dan dua tapak tangan perempuan di hadapan lelaki ajnabi, terdapat khilaf dalam mazhab. Matan ini memilih bahawa ia aurat dari segi pandangan. Untuk amalan, ikut panduan guru atau pihak berkuasa agama tempatan."
+    },
+    {
+     "n": 26,
+     "tajuk": "Rukun solat",
+     "arab": "أركان الصلاة سبعة عشر: الأول النية، الثاني تكبيرة الإحرام، الثالث القيام على القادر في الفرض، الرابع قراءة الفاتحة، الخامس الركوع، السادس الطمأنينة فيه، السابع الاعتدال، الثامن الطمأنينة فيه، التاسع السجود مرتين، العاشر الطمأنينة فيه، الحادي عشر الجلوس بين السجدتين، الثاني عشر الطمأنينة فيه، الثالث عشر التشهد الأخير، الرابع عشر القعود فيه، الخامس عشر الصلاة على النبي صلى الله عليه وسلم فيه، السادس عشر السلام، السابع عشر الترتيب.",
+     "terjemahan": "Rukun solat ada tujuh belas: (1) niat; (2) takbiratul ihram; (3) berdiri bagi yang mampu dalam solat fardu; (4) membaca al-Fatihah; (5) rukuk; (6) tamakninah padanya; (7) iktidal; (8) tamakninah padanya; (9) sujud dua kali; (10) tamakninah padanya; (11) duduk antara dua sujud; (12) tamakninah padanya; (13) tasyahud akhir; (14) duduk padanya; (15) selawat ke atas Nabi SAW padanya; (16) salam; (17) tertib.",
+     "huraian": "Kitab lain ada yang mengira tiga belas rukun kerana memasukkan tamakninah ke dalam rukun asalnya. Perbezaan itu pada cara mengira, bukan pada hukum."
+    },
+    {
+     "n": 27,
+     "tajuk": "Peringkat niat solat",
+     "arab": "النية ثلاث درجات: إن كانت الصلاة فرضا وجب قصد الفعل والتعيين والفرضية، وإن كانت نافلة مؤقتة كراتبة أو ذات سبب وجب قصد الفعل والتعيين، وإن كانت نافلة مطلقة وجب قصد الفعل فقط. الفعل: أصلي، والتعيين: ظهرا أو عصرا، والفرضية: فرضا.",
+     "terjemahan": "Niat ada tiga peringkat: (1) solat fardu wajib diqasadkan perbuatan, penentuan dan kefarduan; (2) solat sunat yang berwaktu seperti rawatib, atau yang bersebab, wajib diqasadkan perbuatan dan penentuan; (3) solat sunat mutlak wajib diqasadkan perbuatan sahaja. Perbuatan ialah \"sahaja aku solat\", penentuan ialah \"Zohor\" atau \"Asar\", dan kefarduan ialah \"fardu\".",
+     "huraian": "Contoh bagi solat fardu: \"Sahaja aku solat fardu Zohor\". Bilangan rakaat dan lafaz \"kerana Allah Taala\" tidak wajib disebut dalam niat, tetapi elok disertakan."
+    },
+    {
+     "n": 28,
+     "tajuk": "Syarat takbiratul ihram",
+     "arab": "شروط تكبيرة الإحرام ستة عشر: أن تقع حالة القيام في الفرض، وأن تكون بالعربية، وأن تكون بلفظ الجلالة، وبلفظ أكبر، والترتيب بين اللفظين، وأن لا يمد همزة الجلالة، وعدم مد باء أكبر، وأن لا يشدد الباء، وأن لا يزيد واوا ساكنة أو متحركة بين الكلمتين، وأن لا يزيد واوا قبل الجلالة، وأن لا يقف بين كلمتي التكبير وقفة طويلة ولا قصيرة، وأن يسمع نفسه جميع حروفها، ودخول الوقت في المؤقت، وإيقاعها حال الاستقبال، وأن لا يخل بحرف من حروفها، وتأخير تكبيرة المأموم عن تكبيرة الإمام.",
+     "terjemahan": "Syarat takbiratul ihram ada enam belas: (1) dilakukan ketika berdiri dalam solat fardu; (2) dalam bahasa Arab; (3) dengan lafaz \"Allah\"; (4) dengan lafaz \"Akbar\"; (5) tertib antara dua lafaz; (6) tidak memanjangkan hamzah lafaz Allah; (7) tidak memanjangkan ba' pada \"Akbar\"; (8) tidak mentasydidkan ba'; (9) tidak menambah wau, bersukun atau berbaris, antara dua kalimah; (10) tidak menambah wau sebelum lafaz Allah; (11) tidak berhenti antara dua kalimah, lama atau sekejap; (12) memperdengarkan semua hurufnya kepada diri sendiri; (13) masuk waktu bagi solat yang berwaktu; (14) dilakukan ketika menghadap kiblat; (15) tidak mencacatkan mana-mana hurufnya; (16) takbir makmum selepas takbir imam.",
+     "huraian": "Memanjangkan hamzah menjadikan \"Allah\" berbunyi seperti soalan, dan memanjangkan ba' mengubah makna \"Akbar\". Orang yang tidak mampu berbahasa Arab hendaklah belajar menyebutnya."
+    },
+    {
+     "n": 29,
+     "tajuk": "Syarat al-Fatihah",
+     "arab": "شروط الفاتحة عشرة: الترتيب، والموالاة، ومراعاة حروفها، ومراعاة تشديداتها، وأن لا يسكت سكتة طويلة ولا قصيرة يقصد بها قطع القراءة، وقراءة كل آياتها ومنها البسملة، وعدم اللحن المخل بالمعنى، وأن تكون حالة القيام في الفرض، وأن يسمع نفسه القراءة، وأن لا يتخللها ذكر أجنبي.",
+     "terjemahan": "Syarat al-Fatihah ada sepuluh: (1) tertib; (2) berturut-turut; (3) menjaga huruf-hurufnya; (4) menjaga tasydid-tasydidnya; (5) tidak diam lama, atau diam sekejap dengan qasad memutuskan bacaan; (6) membaca semua ayatnya, termasuk basmalah; (7) tiada kesalahan bacaan yang merosakkan makna; (8) dibaca ketika berdiri dalam solat fardu; (9) memperdengarkan bacaan kepada diri sendiri; (10) tidak diselangi zikir yang asing daripadanya.",
+     "huraian": "Dalam mazhab Syafie, basmalah ialah satu ayat daripada al-Fatihah. Mengaminkan bacaan imam tidak dikira zikir asing."
+    },
+    {
+     "n": 30,
+     "tajuk": "Tasydid al-Fatihah",
+     "arab": "تشديدات الفاتحة أربع عشرة: بسم الله فوق اللام، الرحمن فوق الراء، الرحيم فوق الراء، الحمد لله فوق لام الجلالة، رب العالمين فوق الباء، الرحمن فوق الراء، الرحيم فوق الراء، مالك يوم الدين فوق الدال، إياك نعبد فوق الياء، وإياك نستعين فوق الياء، اهدنا الصراط المستقيم فوق الصاد، صراط الذين فوق اللام، أنعمت عليهم غير المغضوب عليهم ولا الضالين فوق الضاد واللام.",
+     "terjemahan": "Tasydid al-Fatihah ada empat belas: pada (1) lam \"bismillah\"; (2) ra' \"al-Rahman\"; (3) ra' \"al-Rahim\"; (4) lam lafaz Allah dalam \"al-hamdu lillah\"; (5) ba' \"Rabbil 'alamin\"; (6) ra' \"al-Rahman\"; (7) ra' \"al-Rahim\"; (8) dal \"yaumid din\"; (9) ya' \"iyyaka na'budu\"; (10) ya' \"wa iyyaka nasta'in\"; (11) sad \"al-sirat al-mustaqim\"; (12) lam \"siratal lazina\"; (13) dan (14) dad serta lam \"walad dallin\".",
+     "huraian": "Meninggalkan satu tasydid bererti meninggalkan satu huruf, maka bacaan kalimah itu wajib diulang. Bacaan yang betul perlu ditalaqqi dengan guru."
+    },
+    {
+     "n": 31,
+     "tajuk": "Tempat sunat angkat tangan",
+     "arab": "يسن رفع اليدين في أربعة مواضع: عند تكبيرة الإحرام، وعند الركوع، وعند الاعتدال، وعند القيام من التشهد الأول.",
+     "terjemahan": "Sunat mengangkat dua tangan pada empat tempat: (1) ketika takbiratul ihram; (2) ketika rukuk; (3) ketika iktidal; (4) ketika bangun daripada tasyahud awal.",
+     "huraian": "Tangan diangkat setentang dengan dua bahu."
+    },
+    {
+     "n": 32,
+     "tajuk": "Syarat sujud",
+     "arab": "شروط السجود سبعة: أن يسجد على سبعة أعضاء، وأن تكون جبهته مكشوفة، والتحامل برأسه، وعدم الهوي لغيره، وأن لا يسجد على شيء يتحرك بحركته، وارتفاع أسافله على أعاليه، والطمأنينة فيه. خاتمة: أعضاء السجود سبعة: الجبهة، وبطون الكفين، والركبتان، وبطون أصابع الرجلين.",
+     "terjemahan": "Syarat sujud ada tujuh: (1) sujud atas tujuh anggota; (2) dahi terbuka; (3) menekankan kepala; (4) tidak turun dengan tujuan lain; (5) tidak sujud atas sesuatu yang bergerak dengan gerakannya; (6) bahagian bawah badan lebih tinggi daripada bahagian atasnya; (7) tamakninah padanya. Penutup: anggota sujud ada tujuh, iaitu dahi, dua tapak tangan, dua lutut dan perut jari dua kaki.",
+     "huraian": "Contoh benda yang bergerak dengan gerakannya ialah hujung serban atau telekung yang dipakai. \"Bahagian bawah\" ialah punggung dan sekitarnya; \"bahagian atas\" ialah kepala dan bahu."
+    },
+    {
+     "n": 33,
+     "tajuk": "Tasydid tasyahud",
+     "arab": "تشديدات التشهد إحدى وعشرون: خمس في أكمله وستة عشر في أقله: التحيات على التاء والياء، المباركات الصلوات على الصاد، الطيبات على الطاء والياء، لله على لام الجلالة، السلام على السين، عليك أيها النبي على الياء والنون والياء، ورحمة الله على لام الجلالة، وبركاته السلام على السين، علينا وعلى عباد الله على لام الجلالة، الصالحين على الصاد، أشهد أن لا إله على لام ألف، إلا الله على لام ألف ولام الجلالة، وأشهد أن على النون، محمدا رسول الله على ميم محمدا وعلى الراء وعلى لام الجلالة.",
+     "terjemahan": "Tasydid tasyahud ada dua puluh satu: lima pada tasyahud yang sempurna dan enam belas pada yang paling ringkas. Letaknya pada: \"al-tahiyyat\" (ta' dan ya'); \"al-mubarakat al-salawat\" (sad); \"al-tayyibat\" (ta' dan ya'); \"lillah\" (lam lafaz Allah); \"al-salam\" (sin); \"'alaika ayyuhan nabiyyu\" (ya', nun dan ya'); \"wa rahmatullah\" (lam lafaz Allah); \"wa barakatuh, al-salam\" (sin); \"'alaina wa 'ala 'ibadillah\" (lam lafaz Allah); \"al-salihin\" (sad); \"asyhadu alla ilaha\" (lam alif); \"illallah\" (lam alif dan lam lafaz Allah); \"wa asyhadu anna\" (nun); \"Muhammadar rasulullah\" (mim \"Muhammad\", ra' dan lam lafaz Allah).",
+     "huraian": "Jumlah dua puluh satu diperoleh dengan mengira setiap huruf yang disebut. Lima yang tambahan terletak pada kalimah yang hanya ada dalam lafaz sempurna."
+    },
+    {
+     "n": 34,
+     "tajuk": "Tasydid selawat",
+     "arab": "تشديدات أقل الصلاة على النبي أربع: اللهم على اللام والميم، صل على اللام، على محمد على الميم.",
+     "terjemahan": "Tasydid pada selawat yang paling ringkas ada empat: \"Allahumma\" pada lam dan mim; \"salli\" pada lam; \"'ala Muhammad\" pada mim.",
+     "huraian": "Lafaz paling ringkas ialah \"Allahumma salli 'ala Muhammad\"."
+    },
+    {
+     "n": 35,
+     "tajuk": "Salam paling ringkas",
+     "arab": "أقل السلام: السلام عليكم، تشديد السلام على السين.",
+     "terjemahan": "Salam yang paling ringkas ialah \"al-salamu 'alaikum\", dan tasydidnya pada huruf sin.",
+     "huraian": "Yang wajib hanyalah salam pertama. Lafaz sempurna ialah \"al-salamu 'alaikum wa rahmatullah\", dua kali, ke kanan dan ke kiri."
+    },
+    {
+     "n": 36,
+     "tajuk": "Waktu solat",
+     "arab": "أوقات الصلاة خمس: أول وقت الظهر زوال الشمس، وآخره مصير ظل الشيء مثله غير ظل الاستواء. وأول وقت العصر إذا صار ظل كل شيء مثله وزاد قليلا، وآخره غروب الشمس. وأول وقت المغرب غروب الشمس، وآخره غروب الشفق الأحمر. وأول وقت العشاء غروب الشفق الأحمر، وآخره طلوع الفجر الصادق. وأول وقت الصبح طلوع الفجر الصادق، وآخره طلوع الشمس. الأشفاق ثلاثة: أحمر وأصفر وأبيض. الأحمر مغرب، والأصفر والأبيض عشاء. ويندب تأخير صلاة العشاء إلى أن يغيب الشفق الأصفر والأبيض.",
+     "terjemahan": "Waktu solat ada lima. Zohor bermula ketika gelincir matahari dan berakhir apabila bayang sesuatu sama panjang dengannya, selain bayang ketika istiwa'. Asar bermula apabila bayang setiap benda sama panjang dengannya dan lebih sedikit, dan berakhir ketika terbenam matahari. Maghrib bermula ketika terbenam matahari dan berakhir ketika hilang syafak merah. Isyak bermula ketika hilang syafak merah dan berakhir ketika terbit fajar sadiq. Subuh bermula ketika terbit fajar sadiq dan berakhir ketika terbit matahari. Syafak ada tiga: merah, kuning dan putih. Merah ialah waktu Maghrib; kuning dan putih ialah waktu Isyak. Sunat melewatkan solat Isyak hingga hilang syafak kuning dan putih.",
+     "huraian": "Fajar sadiq ialah cahaya yang melintang di ufuk timur. Dalam amalan harian, ikut jadual waktu solat rasmi negeri. Beberapa cetakan tercicir ayat tentang awal Isyak dan Subuh; ayat itu dilengkapkan di sini mengikut cetakan yang lengkap."
+    },
+    {
+     "n": 37,
+     "tajuk": "Waktu haram solat",
+     "arab": "تحرم الصلاة التي ليس لها سبب متقدم ولا مقارن في خمسة أوقات: عند طلوع الشمس حتى ترتفع قدر رمح، وعند الاستواء في غير يوم الجمعة حتى تزول، وعند الاصفرار حتى تغرب، وبعد صلاة الصبح حتى تطلع الشمس، وبعد صلاة العصر حتى تغرب.",
+     "terjemahan": "Haram solat yang tiada sebab terdahulu atau seiring pada lima waktu: (1) ketika terbit matahari hingga naik kadar segalah; (2) ketika istiwa' pada selain hari Jumaat hingga gelincir; (3) ketika matahari kekuningan hingga terbenam; (4) selepas solat Subuh hingga terbit matahari; (5) selepas solat Asar hingga terbenam matahari.",
+     "huraian": "Solat yang ada sebab terdahulu, seperti qada, sunat wuduk dan tahiyyat masjid, atau sebab seiring, seperti solat gerhana, tidak dilarang selama tidak sengaja ditangguh ke waktu itu. Solat di Tanah Haram Makkah juga dikecualikan, seperti yang disebut dalam Kasyifah al-Saja."
+    },
+    {
+     "n": 38,
+     "tajuk": "Saktah dalam solat",
+     "arab": "سكتات الصلاة ستة: بين تكبيرة الإحرام ودعاء الافتتاح، وبين دعاء الافتتاح والتعوذ، وبين الفاتحة والتعوذ، وبين آخر الفاتحة وآمين، وبين آمين والسورة، وبين السورة والركوع.",
+     "terjemahan": "Saktah (diam seketika) dalam solat ada enam: (1) antara takbiratul ihram dan doa iftitah; (2) antara doa iftitah dan ta'awwuz; (3) antara ta'awwuz dan al-Fatihah; (4) antara akhir al-Fatihah dan amin; (5) antara amin dan surah; (6) antara surah dan rukuk.",
+     "huraian": "Kadarnya kira-kira menyebut \"subhanallah\". Imam dalam solat jahar sunat memanjangkan saktah selepas amin supaya makmum sempat membaca al-Fatihah."
+    },
+    {
+     "n": 39,
+     "tajuk": "Rukun yang wajib tamakninah",
+     "arab": "الأركان التي تلزمه فيها الطمأنينة أربعة: الركوع، والاعتدال، والسجود، والجلوس بين السجدتين. الطمأنينة هي: سكون بعد حركة بحيث يستقر كل عضو محله بقدر سبحان الله.",
+     "terjemahan": "Rukun yang wajib ada tamakninah ada empat: (1) rukuk; (2) iktidal; (3) sujud; (4) duduk antara dua sujud. Tamakninah ialah diam selepas bergerak, sehingga setiap anggota tetap di tempatnya, sekadar menyebut \"subhanallah\".",
+     "huraian": "Solat yang terlalu laju sehingga tiada tamakninah tidak sah."
+    },
+    {
+     "n": 40,
+     "tajuk": "Sebab sujud sahwi",
+     "arab": "أسباب سجود السهو أربعة: الأول ترك بعض من أبعاض الصلاة أو بعض البعض، الثاني فعل ما يبطل عمده ولا يبطل سهوه إذا فعله ناسيا، الثالث نقل ركن قولي إلى غير محله، الرابع إيقاع ركن فعلي مع احتمال الزيادة.",
+     "terjemahan": "Sebab sujud sahwi ada empat: (1) meninggalkan satu sunat ab'ad atau sebahagian daripadanya; (2) terlupa melakukan perkara yang membatalkan jika disengajakan tetapi tidak membatalkan jika terlupa; (3) memindahkan rukun qauli ke tempat lain; (4) melakukan rukun fi'li dengan kemungkinan ia terlebih.",
+     "huraian": "Contoh: (1) tertinggal tasyahud awal; (2) terlupa lalu menambah rukuk; (3) membaca al-Fatihah ketika duduk; (4) syak sama ada tiga atau empat rakaat, lalu menambah satu rakaat. Sujud sahwi sunat, dua kali sujud sebelum salam."
+    },
+    {
+     "n": 41,
+     "tajuk": "Sunat ab'ad",
+     "arab": "أبعاض الصلاة سبعة: التشهد الأول، وقعوده، والصلاة على النبي صلى الله عليه وسلم فيه، والصلاة على الآل في التشهد الأخير، والقنوت، وقيامه، والصلاة والسلام على النبي صلى الله عليه وسلم وآله وصحبه فيه.",
+     "terjemahan": "Sunat ab'ad ada tujuh: (1) tasyahud awal; (2) duduknya; (3) selawat ke atas Nabi SAW padanya; (4) selawat ke atas keluarga Nabi dalam tasyahud akhir; (5) qunut; (6) berdiri untuknya; (7) selawat dan salam ke atas Nabi SAW, keluarga dan sahabatnya dalam qunut.",
+     "huraian": "Ab'ad ialah sunat yang ditampung dengan sujud sahwi jika ditinggalkan. Qunut di sini ialah qunut Subuh dan qunut witir pada separuh akhir Ramadan."
+    },
+    {
+     "n": 42,
+     "tajuk": "Perkara yang membatalkan solat",
+     "arab": "تبطل الصلاة بأربع عشرة خصلة: بالحدث، وبوقوع النجاسة إن لم تلق حالا من غير حمل، وانكشاف العورة إن لم تستر حالا، والنطق بحرفين أو حرف مفهم عمدا، وبالمفطر عمدا، والأكل الكثير ناسيا، وثلاث حركات متواليات ولو سهوا، والوثبة الفاحشة، والضربة المفرطة، وزيادة ركن فعلي عمدا، والتقدم على إمامه بركنين فعليين والتخلف بهما بغير عذر، ونية قطع الصلاة، وتعليق قطعها بشيء، والتردد في قطعها.",
+     "terjemahan": "Solat batal dengan empat belas perkara: (1) hadas; (2) terkena najis jika tidak dibuang serta-merta tanpa menanggungnya; (3) terbuka aurat jika tidak ditutup serta-merta; (4) sengaja menyebut dua huruf, atau satu huruf yang memberi makna; (5) sengaja melakukan perkara yang membatalkan puasa; (6) makan banyak walaupun terlupa; (7) tiga pergerakan berturut-turut walaupun terlupa; (8) lompatan yang keterlaluan; (9) pukulan yang melampau; (10) sengaja menambah rukun fi'li; (11) mendahului imam atau ketinggalan daripadanya dengan dua rukun fi'li tanpa uzur; (12) niat memutuskan solat; (13) menggantungkan pemutusannya dengan sesuatu; (14) ragu-ragu untuk memutuskannya.",
+     "huraian": "Pergerakan yang dimaksudkan ialah gerakan anggota besar. Gerakan kecil seperti menggerakkan jari tanpa menggerakkan tapak tangan tidak membatalkan solat, tetapi elok dijauhi."
+    },
+    {
+     "n": 43,
+     "tajuk": "Bila wajib niat imam",
+     "arab": "الذي يلزم فيه نية الإمامة أربع: الجمعة، والمعادة، والمنذورة جماعة، والمتقدمة في المطر.",
+     "terjemahan": "Solat yang wajib padanya niat menjadi imam ada empat: (1) Jumaat; (2) solat yang diulang (mu'adah); (3) solat yang dinazarkan berjemaah; (4) solat yang dijamak taqdim kerana hujan.",
+     "huraian": "Pada solat lain, niat menjadi imam sunat supaya imam mendapat pahala berjemaah."
+    },
+    {
+     "n": 44,
+     "tajuk": "Syarat mengikut imam",
+     "arab": "شروط القدوة أحد عشر: أن لا يعلم بطلان صلاة إمامه بحدث أو غيره، وأن لا يعتقد وجوب قضائها عليه، وأن لا يكون مأموما، ولا أميا، وأن لا يتقدم عليه في الموقف، وأن يعلم انتقالات إمامه، وأن يجتمعا في مسجد أو في ثلاثمائة ذراع تقريبا، وأن ينوي القدوة أو الجماعة، وأن يتوافق نظم صلاتيهما، وأن لا يخالفه في سنة فاحشة المخالفة، وأن يتابعه.",
+     "terjemahan": "Syarat mengikut imam ada sebelas: (1) tidak mengetahui solat imamnya batal kerana hadas atau lainnya; (2) tidak meyakini imam wajib mengqada solat itu; (3) imam itu bukan makmum; (4) bukan ummi; (5) makmum tidak ke hadapan daripada imam; (6) mengetahui perpindahan imam; (7) berhimpun dalam satu masjid, atau dalam jarak kira-kira tiga ratus hasta; (8) berniat mengikut imam atau berjemaah; (9) sama susunan solat kedua-duanya; (10) tidak menyalahi imam pada sunat yang ketara; (11) mengikuti perbuatan imam.",
+     "huraian": "Ummi di sini ialah orang yang tidak dapat membaca al-Fatihah dengan betul; dia tidak sah menjadi imam kepada orang yang boleh membacanya. Contoh sunat yang ketara ialah tasyahud awal dan sujud tilawah."
+    },
+    {
+     "n": 45,
+     "tajuk": "Bentuk ikutan imam",
+     "arab": "صور القدوة تسع، تصح في خمس: قدوة رجل برجل، وقدوة امرأة برجل، وقدوة خنثى برجل، وقدوة امرأة بخنثى، وقدوة امرأة بامرأة. وتبطل في أربع: قدوة رجل بامرأة، وقدوة رجل بخنثى، وقدوة خنثى بامرأة، وقدوة خنثى بخنثى.",
+     "terjemahan": "Bentuk ikutan imam ada sembilan. Lima sah: (1) lelaki mengikut lelaki; (2) perempuan mengikut lelaki; (3) khunsa mengikut lelaki; (4) perempuan mengikut khunsa; (5) perempuan mengikut perempuan. Empat tidak sah: (1) lelaki mengikut perempuan; (2) lelaki mengikut khunsa; (3) khunsa mengikut perempuan; (4) khunsa mengikut khunsa.",
+     "huraian": "Khunsa ialah orang yang tidak jelas jantinanya sejak lahir. Ikutannya dihukum secara berhati-hati kerana kemungkinan makmum itu lelaki dan imamnya perempuan."
+    },
+    {
+     "n": 46,
+     "tajuk": "Syarat jamak taqdim",
+     "arab": "شروط جمع التقديم أربعة: البداءة بالأولى، ونية الجمع فيها، والموالاة بينهما، ودوام العذر.",
+     "terjemahan": "Syarat jamak taqdim ada empat: (1) memulakan dengan solat pertama; (2) niat jamak di dalamnya; (3) berturut-turut antara kedua-duanya; (4) uzur berterusan.",
+     "huraian": "Jamak taqdim ialah melakukan Asar dalam waktu Zohor, atau Isyak dalam waktu Maghrib. Uzur musafir mesti berterusan hingga memulakan solat kedua.",
+     "nota": "Jamak kerana sakit tidak dibenarkan menurut pendapat muktamad, tetapi Kasyifah al-Saja menukilkan daripada al-Ziyadi bahawa sebahagian ulama memilih keharusannya."
+    },
+    {
+     "n": 47,
+     "tajuk": "Syarat jamak ta'khir",
+     "arab": "شروط جمع التأخير اثنان: نية التأخير وقد بقي من وقت الأولى ما يسعها، ودوام العذر إلى تمام الثانية.",
+     "terjemahan": "Syarat jamak ta'khir ada dua: (1) niat melewatkan ketika waktu solat pertama masih berbaki kadar yang memuatkannya; (2) uzur berterusan hingga sempurna solat kedua.",
+     "huraian": "Jamak ta'khir ialah melakukan Zohor dalam waktu Asar, atau Maghrib dalam waktu Isyak. Tanpa niat dalam waktu pertama, solat itu menjadi qada dan orang yang sengaja berdosa."
+    },
+    {
+     "n": 48,
+     "tajuk": "Syarat qasar",
+     "arab": "شروط القصر سبعة: أن يكون سفره مرحلتين، وأن يكون مباحا، والعلم بجواز القصر، ونية القصر عند الإحرام، وأن تكون الصلاة رباعية، ودوام السفر إلى تمامها، وأن لا يقتدي بمتم في جزء من صلاته.",
+     "terjemahan": "Syarat qasar ada tujuh: (1) perjalanannya dua marhalah; (2) perjalanan itu harus; (3) mengetahui keharusan qasar; (4) niat qasar ketika takbiratul ihram; (5) solat itu empat rakaat; (6) musafir berterusan hingga sempurna solat; (7) tidak mengikut imam yang solat penuh walaupun dalam sebahagian solatnya.",
+     "huraian": "Qasar ialah memendekkan solat empat rakaat menjadi dua. Ukuran kilometer bagi dua marhalah berbeza mengikut kiraan; ikut penetapan pihak berkuasa agama tempatan."
+    },
+    {
+     "n": 49,
+     "tajuk": "Syarat Jumaat",
+     "arab": "شروط الجمعة ستة: أن تكون كلها في وقت الظهر، وأن تقام في خطة البلد، وأن تصلى جماعة، وأن يكونوا أربعين أحرارا ذكورا بالغين مستوطنين، وأن لا تسبقها ولا تقارنها جمعة في تلك البلد، وأن يتقدمها خطبتان.",
+     "terjemahan": "Syarat (sah) Jumaat ada enam: (1) semuanya dalam waktu Zohor; (2) didirikan dalam kawasan penempatan; (3) dikerjakan berjemaah; (4) jemaahnya empat puluh orang yang merdeka, lelaki, baligh dan bermastautin; (5) tidak didahului atau diseiringi Jumaat lain di tempat itu; (6) didahului dua khutbah.",
+     "huraian": "Larangan berbilang Jumaat ialah pada keadaan tiada keperluan. Jika sukar menghimpunkan penduduk di satu tempat, ia dibenarkan sekadar keperluan. Di Malaysia, urusan ini diselaraskan oleh pihak berkuasa agama negeri."
+    },
+    {
+     "n": 50,
+     "tajuk": "Rukun khutbah",
+     "arab": "أركان الخطبتين خمسة: حمد الله فيهما، والصلاة على النبي صلى الله عليه وسلم فيهما، والوصية بالتقوى فيهما، وقراءة آية من القرآن في إحداهما، والدعاء للمؤمنين والمؤمنات في الأخيرة.",
+     "terjemahan": "Rukun dua khutbah ada lima: (1) memuji Allah pada kedua-duanya; (2) berselawat ke atas Nabi SAW pada kedua-duanya; (3) berwasiat dengan takwa pada kedua-duanya; (4) membaca satu ayat al-Quran pada salah satunya; (5) berdoa untuk mukminin dan mukminat pada khutbah terakhir.",
+     "huraian": "Membaca ayat lebih utama pada khutbah pertama."
+    },
+    {
+     "n": 51,
+     "tajuk": "Syarat khutbah",
+     "arab": "شروط الخطبتين عشرة: الطهارة عن الحدثين الأصغر والأكبر، والطهارة عن النجاسة في الثوب والبدن والمكان، وستر العورة، والقيام على القادر، والجلوس بينهما فوق طمأنينة الصلاة، والموالاة بينهما، والموالاة بينهما وبين الصلاة، وأن تكون بالعربية، وأن يسمعها أربعون، وأن تكون كلها في وقت الظهر.",
+     "terjemahan": "Syarat dua khutbah ada sepuluh: (1) suci daripada hadas kecil dan besar; (2) suci daripada najis pada pakaian, badan dan tempat; (3) menutup aurat; (4) berdiri bagi yang mampu; (5) duduk antara kedua-duanya melebihi kadar tamakninah solat; (6) berturut-turut antara dua khutbah; (7) berturut-turut antara khutbah dan solat; (8) dalam bahasa Arab; (9) didengar oleh empat puluh orang; (10) semuanya dalam waktu Zohor.",
+     "huraian": "Syarat bahasa Arab dikenakan pada rukun-rukun khutbah. Nasihat selebihnya boleh disampaikan dalam bahasa setempat, seperti yang diamalkan di Malaysia."
+    }
+   ]
+  },
+  {
+   "nama": "Kitab Jenazah",
+   "arab": "كتاب الجنائز",
+   "fasal": [
+    {
+     "n": 52,
+     "tajuk": "Kewajipan terhadap jenazah",
+     "arab": "الذي يلزم للميت أربع خصال: غسله، وتكفينه، والصلاة عليه، ودفنه.",
+     "terjemahan": "Yang wajib dilakukan terhadap jenazah ada empat: (1) memandikannya; (2) mengkafankannya; (3) menyembahyangkannya; (4) mengebumikannya.",
+     "huraian": "Kewajipan ini fardu kifayah: jika sebahagian orang melaksanakannya, gugur dosa daripada yang lain. Orang yang mati syahid di medan perang tidak dimandikan dan tidak disembahyangkan."
+    },
+    {
+     "n": 53,
+     "tajuk": "Memandikan jenazah",
+     "arab": "أقل الغسل: تعميم بدنه بالماء. وأكمله أن يغسل سوأتيه، وأن يزيل القذر من أنفه، وأن يوضئه، وأن يدلك بدنه بالسدر، وأن يصب الماء عليه ثلاثا.",
+     "terjemahan": "Mandian paling ringkas ialah meratakan air ke seluruh badannya. Yang paling sempurna ialah membasuh qubul dan duburnya, menghilangkan kotoran dari hidungnya, mewudukkannya, menggosok badannya dengan daun bidara, dan menjirus air ke atasnya tiga kali.",
+     "huraian": "Aurat jenazah wajib ditutup ketika dimandikan, dan kemaluannya dibasuh dengan berlapik."
+    },
+    {
+     "n": 54,
+     "tajuk": "Mengkafankan jenazah",
+     "arab": "أقل الكفن: ثوب يعمه. وأكمله للرجال ثلاث لفائف، وللمرأة قميص وخمار وإزار ولفافتان.",
+     "terjemahan": "Kafan paling ringkas ialah sehelai kain yang meliputi seluruh badannya. Yang paling sempurna bagi lelaki ialah tiga helai kain pembalut; bagi perempuan ialah baju, tudung kepala, kain sarung dan dua helai kain pembalut.",
+     "huraian": "Kafan putih lebih utama. Orang yang meninggal dalam ihram ada hukum khas."
+    },
+    {
+     "n": 55,
+     "tajuk": "Rukun solat jenazah",
+     "arab": "أركان صلاة الجنازة سبعة: الأول النية، الثاني أربع تكبيرات، الثالث القيام على القادر، الرابع قراءة الفاتحة، الخامس الصلاة على النبي صلى الله عليه وسلم بعد الثانية، السادس الدعاء للميت بعد الثالثة، السابع السلام.",
+     "terjemahan": "Rukun solat jenazah ada tujuh: (1) niat; (2) empat takbir; (3) berdiri bagi yang mampu; (4) membaca al-Fatihah; (5) selawat ke atas Nabi SAW selepas takbir kedua; (6) doa untuk si mati selepas takbir ketiga; (7) salam.",
+     "huraian": "Solat ini tiada rukuk dan sujud. Al-Fatihah biasanya dibaca selepas takbir pertama."
+    },
+    {
+     "n": 56,
+     "tajuk": "Mengebumikan jenazah",
+     "arab": "أقل الدفن: حفرة تكتم رائحته وتحرسه من السباع. وأكمله قامة وبسطة، ويوضع خده على التراب، ويجب توجيهه إلى القبلة.",
+     "terjemahan": "Kubur paling ringkas ialah lubang yang menahan baunya dan melindunginya daripada binatang buas. Yang paling sempurna ialah sedalam seorang berdiri dengan tangan diangkat. Pipinya diletakkan di atas tanah, dan wajib menghadapkannya ke arah kiblat.",
+     "huraian": "Sunat jenazah diletakkan mengiring atas lambung kanan."
+    },
+    {
+     "n": 57,
+     "tajuk": "Bila boleh digali semula",
+     "arab": "ينبش الميت لأربع خصال: للغسل إذا لم يتغير، ولتوجيهه إلى القبلة، وللمال إذا دفن معه، وللمرأة إذا دفن جنينها معها وأمكنت حياته.",
+     "terjemahan": "Kubur digali semula kerana empat perkara: (1) untuk dimandikan jika jenazah belum berubah; (2) untuk dihadapkan ke arah kiblat; (3) kerana harta yang tertanam bersamanya; (4) kerana wanita yang ditanam bersama janinnya dan janin itu mungkin masih hidup.",
+     "huraian": "Selain sebab yang dibenarkan syarak, menggali kubur sebelum jenazah hancur adalah haram. Pada zaman ini, ia juga memerlukan kebenaran pihak berkuasa."
+    },
+    {
+     "n": 58,
+     "tajuk": "Hukum meminta bantuan",
+     "arab": "الاستعانات أربع خصال: مباحة، وخلاف الأولى، ومكروهة، وواجبة. فالمباحة هي تقريب الماء، وخلاف الأولى هي صب الماء على نحو المتوضئ، والمكروهة هي لمن يغسل أعضاءه، والواجبة هي للمريض عند العجز.",
+     "terjemahan": "Meminta bantuan (dalam bersuci) ada empat hukum: harus, khilaf al-aula, makruh dan wajib. Harus ialah mendekatkan air. Khilaf al-aula ialah menuangkan air kepada orang yang berwuduk dan seumpamanya. Makruh ialah meminta orang lain membasuh anggotanya. Wajib ialah bagi orang sakit ketika tidak mampu.",
+     "huraian": "Fasal ini berkait dengan wuduk dan mandi, tetapi pengarang meletakkannya di sini. Khilaf al-aula bermaksud menyalahi yang lebih utama, lebih ringan daripada makruh."
+    }
+   ]
+  },
+  {
+   "nama": "Kitab Zakat",
+   "arab": "كتاب الزكاة",
+   "fasal": [
+    {
+     "n": 59,
+     "tajuk": "Harta yang wajib dizakatkan",
+     "arab": "الأموال التي تلزم فيها الزكاة ستة أنواع: النعم، والنقدان، والمعشرات، وأموال التجارة، واجبها ربع عشر قيمة عروض التجارة، والركاز، والمعدن.",
+     "terjemahan": "Harta yang wajib dikeluarkan zakatnya ada enam jenis: (1) binatang ternakan; (2) emas dan perak; (3) hasil tanaman yang dikenakan sepersepuluh (atau separuhnya); (4) harta perniagaan, dan zakatnya ialah satu perempat puluh (2.5%) daripada nilai barang dagangan; (5) harta rikaz; (6) hasil galian.",
+     "huraian": "Ternakan ialah unta, lembu atau kerbau, dan kambing. Rikaz ialah harta tanaman orang jahiliah yang ditemui; zakatnya satu perlima. Nisab dan haul tidak dihuraikan dalam matan ini. Untuk pengiraan sebenar, rujuk pusat zakat negeri. Matan asal Syeikh Salim bin Sumair berakhir di sini."
+    }
+   ]
+  },
+  {
+   "nama": "Kitab Puasa",
+   "arab": "كتاب الصيام",
+   "fasal": [
+    {
+     "n": 60,
+     "tajuk": "Sebab wajib puasa Ramadan",
+     "arab": "يجب صوم رمضان بأحد أمور خمسة: أحدها: بكمال شعبان ثلاثين يوما. وثانيها: برؤية الهلال في حق من رآه وإن كان فاسقا. وثالثها: بثبوته في حق من لم يره بعدل شهادة. ورابعها: بإخبار عدل رواية موثوق به، سواء وقع في القلب صدقه أم لا، أو غير موثوق به إن وقع في القلب صدقه. وخامسها: بظن دخول رمضان بالاجتهاد فيمن اشتبه عليه ذلك.",
+     "terjemahan": "Puasa Ramadan wajib dengan salah satu daripada lima perkara: (1) genap bulan Syaaban tiga puluh hari; (2) melihat anak bulan, bagi orang yang melihatnya walaupun dia fasik; (3) sabit melalui kesaksian orang yang adil, bagi orang yang tidak melihatnya; (4) khabar orang yang adil riwayatnya lagi dipercayai, sama ada hati membenarkannya atau tidak, atau khabar orang yang tidak dipercayai jika hati membenarkannya; (5) sangkaan masuk Ramadan melalui ijtihad, bagi orang yang keliru tentangnya.",
+     "huraian": "Mulai fasal ini ialah tambahan Syeikh Muhammad Nawawi al-Jawi. Di Malaysia, permulaan puasa mengikut pengisytiharan rasmi Penyimpan Mohor Besar Raja-Raja."
+    },
+    {
+     "n": 61,
+     "tajuk": "Syarat sah puasa",
+     "arab": "شروط صحته أربعة أشياء: إسلام، وعقل، ونقاء من نحو حيض، وعلم بكون الوقت قابلا للصوم.",
+     "terjemahan": "Syarat sah puasa ada empat: (1) Islam; (2) berakal; (3) suci daripada haid dan seumpamanya; (4) mengetahui bahawa waktu itu boleh dipuasakan.",
+     "huraian": "Waktu yang tidak boleh dipuasakan ialah dua hari raya dan hari-hari tasyrik (11, 12 dan 13 Zulhijah)."
+    },
+    {
+     "n": 62,
+     "tajuk": "Syarat wajib puasa",
+     "arab": "شروط وجوبه خمسة أشياء: إسلام، وتكليف، وإطاقة، وصحة، وإقامة.",
+     "terjemahan": "Syarat wajib puasa ada lima: (1) Islam; (2) mukalaf; (3) mampu; (4) sihat; (5) bermukim.",
+     "huraian": "Mukalaf ialah baligh dan berakal. Orang sakit dan musafir boleh berbuka, kemudian mengqadakannya."
+    },
+    {
+     "n": 63,
+     "tajuk": "Rukun puasa",
+     "arab": "أركانه ثلاثة أشياء: نية ليلا لكل يوم في الفرض، وترك مفطر ذاكرا مختارا غير جاهل معذور، وصائم.",
+     "terjemahan": "Rukun puasa ada tiga: (1) niat pada waktu malam bagi setiap hari dalam puasa fardu; (2) meninggalkan perkara yang membatalkan puasa dalam keadaan ingat, dengan pilihan sendiri dan bukan jahil yang dimaafkan; (3) orang yang berpuasa.",
+     "huraian": "Waktu malam bermula dari terbenam matahari hingga terbit fajar. Niat puasa sunat boleh dibuat sebelum gelincir matahari jika belum melakukan perkara yang membatalkan puasa."
+    },
+    {
+     "n": 64,
+     "tajuk": "Kaffarah dan wajib imsak",
+     "arab": "ويجب مع القضاء للصوم الكفارة العظمى والتعزير على من أفسد صومه في رمضان يوما كاملا بجماع تام آثم به للصوم. ويجب مع القضاء الإمساك للصوم في ستة مواضع: الأول: في رمضان لا في غيره على متعد بفطره. والثاني: على تارك النية ليلا في الفرض. والثالث: على من تسحر ظانا بقاء الليل فبان خلافه. والرابع: على من أفطر ظانا الغروب فبان خلافه أيضا. والخامس: على من بان له يوم ثلاثين من شعبان أنه من رمضان. والسادس: على من سبقه ماء المبالغة من مضمضة واستنشاق.",
+     "terjemahan": "Wajib qada berserta kaffarah besar dan takzir ke atas orang yang merosakkan puasa Ramadannya sehari penuh dengan jimak yang sempurna, yang dia berdosa kerana puasa itu. Wajib qada berserta menahan diri (imsak) pada enam keadaan: (1) orang yang sengaja berbuka, dalam Ramadan sahaja; (2) orang yang meninggalkan niat malam dalam puasa fardu; (3) orang yang bersahur kerana menyangka masih malam, lalu nyata sebaliknya; (4) orang yang berbuka kerana menyangka matahari sudah terbenam, lalu nyata sebaliknya; (5) orang yang mendapati hari ketiga puluh Syaaban itu sebenarnya Ramadan; (6) orang yang termasuk air kerana berlebihan berkumur atau memasukkan air ke hidung.",
+     "huraian": "Kaffarah besar mengikut tertib: memerdekakan hamba yang beriman; jika tidak mampu, berpuasa dua bulan berturut-turut; jika tidak mampu, memberi makan enam puluh orang miskin. Imsak di sini ialah menahan diri hingga Maghrib walaupun puasanya tidak dikira."
+    },
+    {
+     "n": 65,
+     "tajuk": "Perkara yang membatalkan puasa",
+     "arab": "يبطل الصوم بردة، وحيض، ونفاس، أو ولادة، وجنون ولو لحظة، وبإغماء وسكر تعدى به إن عما جميع النهار.",
+     "terjemahan": "Puasa batal dengan (1) murtad; (2) haid; (3) nifas; (4) bersalin; (5) gila walaupun seketika; (6) pengsan dan (7) mabuk yang disengajakan, jika kedua-duanya meliputi sepanjang siang.",
+     "huraian": "Senarai ini menyebut perkara yang menghilangkan kelayakan berpuasa. Makan, minum, jimak dan sengaja muntah juga membatalkan puasa, dan termasuk dalam rukun kedua yang lalu.",
+     "nota": "Kasyifah al-Saja menukilkan daripada al-Ramli bahawa pengsan tidak merosakkan puasa jika dia sedar walaupun seketika pada waktu siang. Sebutan \"disengajakan\" pula dijelaskan sebagai syarat bagi wajib qada, bukan bagi batalnya puasa."
+    },
+    {
+     "n": 66,
+     "tajuk": "Hukum berbuka pada bulan Ramadan",
+     "arab": "الإفطار في رمضان أربعة أنواع: واجب كما في الحائض والنفساء، وجائز كما في المسافر والمريض، ولا ولا كما في المجنون، ومحرم كمن أخر قضاء رمضان مع تمكنه حتى ضاق الوقت عنه. وأقسام الإفطار أربعة أيضا: أولها ما يلزم فيه القضاء والفدية، وهو اثنان: الأول الإفطار لخوف على غيره، والثاني الإفطار مع تأخير قضاء مع إمكانه حتى يأتي رمضان آخر. وثانيها ما يلزم فيه القضاء دون الفدية، وهو يكثر كمغمى عليه. وثالثها ما يلزم فيه الفدية دون القضاء، وهو شيخ كبير. ورابعها لا ولا، وهو المجنون الذي لم يتعد بجنونه.",
+     "terjemahan": "Berbuka pada bulan Ramadan ada empat jenis: (1) wajib, seperti wanita haid dan nifas; (2) harus, seperti musafir dan orang sakit; (3) tidak wajib dan tidak harus, seperti orang gila; (4) haram, seperti orang yang melewatkan qada Ramadan walaupun mampu hingga sempit waktunya. Dari segi akibatnya juga ada empat: (1) wajib qada dan fidyah, iaitu dua: berbuka kerana bimbangkan orang lain, dan berbuka serta melewatkan qada walaupun mampu hingga datang Ramadan berikutnya; (2) wajib qada tanpa fidyah, dan ini banyak, seperti orang yang pengsan; (3) wajib fidyah tanpa qada, iaitu orang yang sangat tua; (4) tiada qada dan tiada fidyah, iaitu orang gila yang tidak menyebabkan gilanya sendiri.",
+     "huraian": "Contoh berbuka kerana bimbangkan orang lain ialah ibu hamil atau menyusukan yang bimbangkan anaknya sahaja. Fidyah ialah secupak makanan asasi bagi setiap hari. Untuk kadar wang semasa, rujuk pejabat zakat atau mufti."
+    },
+    {
+     "n": 67,
+     "tajuk": "Yang masuk ke rongga tetapi tidak membatalkan",
+     "arab": "الذي لا يفطر مما يصل إلى الجوف سبعة أفراد: ما يصل إلى الجوف بنسيان، أو جهل، أو إكراه، وبجريان ريق بما بين أسنانه وقد عجز عن مجه لعذره، وما وصل إلى الجوف وكان غبار طريق، وما وصل إليه وكان غربلة دقيق، أو ذبابا طائرا أو نحوه.",
+     "terjemahan": "Yang sampai ke rongga tetapi tidak membatalkan puasa ada tujuh: apa yang sampai (1) kerana lupa; (2) kerana jahil; (3) kerana dipaksa; (4) kerana air liur mengalir membawa sisa di celah gigi sedangkan dia tidak mampu meludahkannya kerana uzur; (5) debu jalan; (6) debu ayakan tepung; (7) lalat yang terbang atau seumpamanya.",
+     "huraian": "Jahil yang dimaafkan ialah orang yang baru memeluk Islam atau yang hidup jauh daripada ulama. Orang yang terlupa lalu makan hendaklah berhenti sebaik sahaja teringat dan meneruskan puasanya."
+    },
+    {
+     "n": 68,
+     "tajuk": "Doa penutup",
+     "arab": "والله أعلم بالصواب. نسأل الله الكريم بجاه نبيه الوسيم، أن يخرجني من الدنيا مسلما، ووالدي وأحبائي ومن إلي انتمى، وأن يغفر لي ولهم مقحمات ولمما، وصلى الله على سيدنا محمد بن عبد الله بن عبد المطلب بن هاشم بن عبد مناف، رسول الله إلى كافة الخلق، رسول الملاحم، حبيب الله الفاتح الخاتم، وآله وصحبه أجمعين، والحمد لله رب العالمين.",
+     "terjemahan": "Allah lebih mengetahui yang sebenarnya. Kami memohon kepada Allah Yang Maha Mulia, dengan kedudukan Nabi-Nya yang elok, agar mengeluarkan aku dari dunia ini sebagai seorang Muslim, juga ibu bapaku, orang yang aku kasihi dan sesiapa yang bernasab kepadaku, dan agar mengampunkan dosa besar dan dosa kecilku serta mereka. Semoga Allah berselawat ke atas penghulu kami Muhammad bin Abdullah bin Abdul Muttalib bin Hasyim bin Abdu Manaf, pesuruh Allah kepada seluruh makhluk, rasul al-malahim, kekasih Allah, pembuka dan penutup, serta keluarga dan sekalian sahabatnya. Segala puji bagi Allah, Tuhan sekalian alam.",
+     "huraian": "Doa ini menutup bahagian puasa tambahan Syeikh Muhammad Nawawi al-Jawi. Sesetengah cetakan baharu menambah bab haji dan umrah karangan Syeikh Muhammad Ali Ba'atiyah. Bahagian itu bukan matan asal dan ialah karangan moden, maka ia tidak dimasukkan di sini."
+    }
+   ]
+  }
+ ]
+}
