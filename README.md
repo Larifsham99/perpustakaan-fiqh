@@ -1,9 +1,11 @@
-# Perpustakaan Fiqah Syafie
+# Maktabah Kitab Pondok
 
 PWA senarai kitab fiqah mazhab Syafie dengan pembaca PDF luar talian. HTML/CSS/JS biasa, tanpa langkah binaan.
 
 - Cuba setempat: `python3 -m http.server`, kemudian buka `http://localhost:8000`.
 - Data: `books.json`. `hak`: `L` cetakan lama, `?` semak edisi, `C` hak cipta (tiada pautan archive.org). `archive`: ID archive.org atau `null`. `semakId`: pautan perlu disahkan.
+- Bookmark, nota, highlight, sejarah dan profil disimpan dalam `localStorage` peranti (`simpan.js`). Tiada akaun atau pelayan.
+- Ilustrasi dalam `imej/` dilukis untuk aplikasi ini. Fon Amiri dan Noto (OFL-1.1) dalam `vendor/fonts`.
 - Teks penuh: `kitab/<id>.json`, diaktifkan dengan `"teks": true` dalam `books.json` dan disenaraikan dalam `FAIL` di `sw.js`. Tukar `disemak` kepada `true` selepas guru menyemaknya.
 - Repo ini tidak mengandungi PDF. PDF pengguna kekal dalam IndexedDB peranti.
 - pdf.js 4.10.38 (Apache-2.0) disimpan dalam `vendor/pdfjs`. Naikkan `VERSI` dalam `sw.js` jika ia dikemas kini.

@@ -1,6 +1,7 @@
 import { ambilFail, ambilInfo, kemasInfo } from './db.js';
+import { $, ikon, mesej, kembali } from './ui.js';
+import { adaTanda, togolTanda, catat } from './simpan.js';
 
-const $ = id => document.getElementById(id);
 const PIKSEL_MAKS = 16_000_000; // had kanvas Safari iOS
 let pdfjs, tugas, pdf, info, halaman = 1, zum = 1, lukisan, sesi = 0, giliran = 0;
 
@@ -20,7 +21,7 @@ function sumberBlob(lib, blob, gagal) {
   return t;
 }
 
-export async function bukaPembaca(id) {
+export async function bukaPembaca(id, n) {
   tutupPembaca();
   const s = sesi;
   $('pembaca').hidden = false;
@@ -49,12 +50,13 @@ export async function bukaPembaca(id) {
     if (s !== sesi) return;
     pdf = d;
     zum = i.zum || 1;
-    halaman = Math.min(i.halaman || 1, d.numPages);
+    halaman = Math.min(+n >= 1 ? Math.round(n) : i.halaman || 1, d.numPages);
     $('jumlah').textContent = $('ms').max = d.numPages;
     $('status-pdf').textContent = '';
     $('kanvas').hidden = false;
     kawalan(true);
-    kemasInfo(id, { jumlah: d.numPages }).catch(() => {});
+    kemasInfo(id, { jumlah: d.numPages, halaman }).catch(() => {});
+    rekod();
     await lukis();
   } catch (e) {
     if (s !== sesi) return;
@@ -72,11 +74,19 @@ export function tutupPembaca() {
   tugas = pdf = info = lukisan = undefined;
   $('kanvas').width = $('kanvas').height = 0;
   $('pembaca').hidden = true;
-  $('utama').hidden = false;
+}
+
+const rujukan = () => ({ jenis: 'pdf', id: info.id, n: halaman, nama: info.nama, tajuk: 'Muka surat ' + halaman, jumlah: pdf.numPages, kitab: info.kitab });
+function rekod() {
+  history.replaceState(history.state, '', `#baca/${info.id}/${halaman}`);
+  catat(rujukan());
 }
 
 function kawalan(aktif) {
-  for (const id of ['sebelum', 'ms', 'selepas', 'zum-kurang', 'zum-asal', 'zum-tambah']) $(id).disabled = !aktif;
+  for (const id of ['sebelum', 'ms', 'selepas', 'zum-kurang', 'zum-asal', 'zum-tambah', 'p-tanda']) $(id).disabled = !aktif;
+  const ada = aktif && adaTanda(rujukan());
+  $('p-tanda').ariaPressed = String(ada);
+  $('p-tanda').replaceChildren(ikon(ada ? 'tanda' : 'tanda-kosong'));
   if (!aktif) { $('ms').value = ''; return; }
   $('ms').value = halaman;
   $('sebelum').disabled = halaman <= 1;
@@ -122,6 +132,7 @@ function pergi(n) {
   halaman = Math.min(n, pdf.numPages);
   $('kanvas-kotak').scrollTop = 0;
   kemasInfo(info.id, { halaman }).catch(() => {});
+  rekod();
   lukis();
 }
 
@@ -140,10 +151,13 @@ $('ms').onchange = e => pergi(+e.target.value);
 $('zum-kurang').onclick = () => setZum(zum - .25);
 $('zum-tambah').onclick = () => setZum(zum + .25);
 $('zum-asal').onclick = () => setZum(1);
-$('tutup').onclick = () => { location.hash = '#pdf'; };
+$('p-tanda').onclick = () => {
+  mesej(togolTanda(rujukan()) ? 'Bookmark disimpan.' : 'Bookmark dibuang.');
+  kawalan(true);
+};
 addEventListener('keydown', e => {
   if ($('pembaca').hidden || e.target.id === 'ms') return;
-  if (e.key === 'Escape') location.hash = '#pdf';
+  if (e.key === 'Escape') kembali('#pdf');
   if (e.key === 'PageDown') { e.preventDefault(); pergi(halaman + 1); }
   if (e.key === 'PageUp' && halaman > 1) { e.preventDefault(); pergi(halaman - 1); }
 });
