@@ -1,8 +1,10 @@
-# Semakan baris Matan Abi Syuja' untuk guru
+# Semakan baris untuk guru
 
-Baris ditulis mengikut i'rab dan makna ayat, tanpa dibandingkan dengan naskhah cetak yang berbaris. Semua 145 fasal perlu semakan guru. Tempat di bawah perlu diutamakan kerana ada lebih daripada satu wajah, atau lafaz teks asalnya sendiri perlu diperiksa.
+Baris ditulis mengikut i'rab dan makna ayat, tanpa dibandingkan dengan naskhah cetak yang berbaris. Semua fasal (145 Matan Abi Syuja', 68 Safinah al-Naja) perlu semakan guru. Tempat di bawah perlu diutamakan kerana ada lebih daripada satu wajah, atau lafaz teks asalnya sendiri perlu diperiksa.
 
-Selepas disahkan, betulkan `kitab/matan-abi-syuja.baris.json` jika perlu dan tukar `disemak` kepada `true`.
+Selepas disahkan, betulkan `kitab/<id>.baris.json` jika perlu dan tukar `disemak` kepada `true`.
+
+# Matan Abi Syuja'
 
 ## Lafaz teks asal yang perlu diperiksa (huruf tidak diubah)
 
@@ -46,3 +48,39 @@ Selepas disahkan, betulkan `kitab/matan-abi-syuja.baris.json` jika perlu dan tuk
 | 91 | الْقَرَنِ | الْقَرْنِ |
 | 107 | حَضَانَتِهِ | حِضَانَتِهِ |
 | 108 | عَمْدُ خَطَأٍ | عَمْدٌ خَطَأٌ |
+
+# Safinah al-Naja
+
+## Lafaz teks asal yang perlu diperiksa (huruf tidak diubah)
+
+| Fasal | Teks | Sebab |
+|---|---|---|
+| 33 | خَمْسٌ ... وَسِتَّةَ عَشَرَ | Bilangan pertama muannath, kedua mudhakkar, untuk ma'dud yang sama |
+| 36 | أَوْقَاتُ الصَّلَاةِ خَمْسٌ | Ma'dud mudhakkar (وقت); kaedahnya خَمْسَةٌ |
+| 38 | سَكَتَاتُ الصَّلَاةِ سِتَّةٌ | Ma'dud muannath (سكتة); kaedahnya سِتٌّ |
+| 49 | تِلْكَ الْبَلَدِ | الْبَلَدُ lazimnya mudhakkar |
+
+## Lebih daripada satu wajah i'rab
+
+| Fasal | Dipilih | Wajah lain atau sebab |
+|---|---|---|
+| 13 | رِيحٌ أَوْ غَيْرُهُ | Marfu', kembali kepada الخارج |
+| 21, 45 | عَيْنِيَّةٍ وَحُكْمِيَّةٍ، قُدْوَةِ رَجُلٍ | Badal; marfu' jika khabar mubtada' yang dibuang |
+| 26 | الْحَادِيَ عَشَرَ، الثَّانِيَ عَشَرَ | Mabni atas fathah; ya' sukun juga harus |
+| 27 | وَالتَّعْيِينُ وَالْفَرْضِيَّةُ | 'Ataf kepada قصد; majrur jika kepada الفعل |
+| 28 | بِلَفْظِ أَكْبَرَ | Mudaf ilaih ghair munsarif; أَكْبَرُ jika hikayah lafaz takbir |
+| 30, 33 | Lafaz Fatihah dan tasyahhud | Dibaca hikayah, mengikut baris asalnya |
+| 64 | آثِمٍ بِهِ | Sifat جماع |
+| 66 | رَمَضَانٌ آخَرُ | Bertanwin kerana nakirah |
+
+## Lebih daripada satu bacaan sorof
+
+| Fasal | Dipilih | Bacaan lain |
+|---|---|---|
+| 14 | اللُّبْثُ | اللَّبْثُ |
+| 32 | الْهُوِيِّ | الْهَوِيِّ |
+| 46 | الْبَدَاءَةُ | الْبُدَاءَةُ، الْبِدَاءَةُ |
+| 53, 57 | الْغُسْلِ | الْغَسْلِ |
+| 55 | الْجَنَازَةِ | الْجِنَازَةِ |
+| 67 | لَا يُفَطِّرُ | لَا يُفْطِرُ |
+| 68 | مُقْحِمَاتٍ | مُقْحَمَاتٍ |
