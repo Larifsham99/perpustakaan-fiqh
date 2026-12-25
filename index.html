@@ -3,66 +3,204 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Perpustakaan Fiqah Syafie</title>
-<meta name="description" content="Senarai kitab fiqah mazhab Syafie dan pembaca PDF luar talian.">
-<meta name="theme-color" content="#f2df9f" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#1d1a12" media="(prefers-color-scheme: dark)">
+<title>Maktabah Kitab Pondok</title>
+<meta name="description" content="Kitab fiqah mazhab Syafie: baca matan, simpan bookmark dan nota, dan baca PDF luar talian.">
+<meta name="theme-color" content="#0b4a3a">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="preload" href="vendor/fonts/noto-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
+<script>try{const t=localStorage.tema;document.documentElement.dataset.tema=t==='gelap'||(t==='ikut'&&matchMedia('(prefers-color-scheme:dark)').matches)?'gelap':'terang'}catch{}</script>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-rumah" viewBox="0 0 24 24"><path d="M12 3 2.5 11.200l1.300 1.5L5 11.700V20a1 1 0 0 0 1 1h4v-6h4v6h4a1 1 0 0 0 1-1v-8.300l1.200 1 1.300-1.5z"/></symbol>
+  <symbol id="i-maktabah" viewBox="0 0 24 24"><path d="M3 6.500 7 5v14.500l-4 .8zM8.500 4.500 11.400 6v14.500l-2.900-1zM12.600 6l2.900-1.5v15l-2.900 1zM17 5l4 1.5v13.800l-4-.8z"/></symbol>
+  <symbol id="i-tanda" viewBox="0 0 24 24"><path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4.500L5 21V4a1 1 0 0 1 1-1z"/></symbol>
+  <symbol id="i-tanda-kosong" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M6 4h12v16l-6-4-6 4z"/></symbol>
+  <symbol id="i-nota" viewBox="0 0 24 24"><path d="M5 3h14a1 1 0 0 1 1 1v10h-5a1 1 0 0 0-1 1v6H5a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1zm2 4v1.700h10V7zm0 4v1.700h10V11zm0 4v1.700h5V15zM15.500 21v-5.500H20z"/></symbol>
+  <symbol id="i-orang" viewBox="0 0 24 24"><circle cx="12" cy="7.500" r="4.500"/><path d="M3.500 21c0-5 3.500-7.500 8.500-7.500s8.500 2.5 8.500 7.500z"/></symbol>
+  <symbol id="i-cari" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" d="M15.500 15.500 21 21M10.500 4a6.500 6.500 0 1 1 0 13 6.500 6.500 0 0 1 0-13z"/></symbol>
+  <symbol id="i-bulan" viewBox="0 0 24 24"><path d="M14.500 2.5A9.700 9.700 0 1 0 21.5 15 8.500 8.500 0 0 1 14.500 2.5z"/></symbol>
+  <symbol id="i-matahari" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.500"/><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 2v2.5M12 19.500V22M2 12h2.5M19.500 12H22M5 5l1.700 1.700M17.300 17.300 19 19M19 5l-1.700 1.700M6.700 17.300 5 19"/></symbol>
+  <symbol id="i-gear" viewBox="0 0 24 24"><path fill-rule="evenodd" d="m10 2-.5 2.700-1.600.9L5.300 4.700l-2 3.500 2.100 1.800v2l-2.100 1.800 2 3.500 2.600-.9 1.600.9L10 22h4l.5-2.700 1.600-.9 2.600.9 2-3.500-2.100-1.800v-2l2.100-1.800-2-3.500-2.600.9-1.600-.9L14 2zm2 6.700a3.300 3.300 0 1 1 0 6.600 3.300 3.300 0 0 1 0-6.600z"/></symbol>
+  <symbol id="i-kiri" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round" d="M20 12H4m6.500-6.500L4 12l6.500 6.500"/></symbol>
+  <symbol id="i-lagi" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round" d="m9 5 7 7-7 7"/></symbol>
+  <symbol id="i-tambah" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round" d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-warna" viewBox="0 0 24 24"><path d="m15.500 3 5.500 5.500-9 9L6.500 12zM5.500 13.200l5.300 5.300L9 20H3.500l2.300-2.400z"/></symbol>
+  <symbol id="i-titik" viewBox="0 0 24 24"><circle cx="5" cy="12" r="2.200"/><circle cx="12" cy="12" r="2.200"/><circle cx="19" cy="12" r="2.200"/></symbol>
+  <symbol id="i-jam" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M4 4.500V9h4.500M4.300 9A8.500 8.500 0 1 1 3.500 13M12 7.500V12l3 2"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2a10 10 0 1 1 0 20 10 10 0 0 1 0-20zm-1.200 8.500V17h2.400v-6.500zM12 6.500a1.400 1.400 0 1 0 0 2.800 1.400 1.400 0 0 0 0-2.800z"/></symbol>
+  <symbol id="i-bantuan" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M12 3a9 9 0 1 1 0 18 9 9 0 0 1 0-18zM9.500 9.700a2.5 2.5 0 1 1 3.700 2.200c-.8.400-1.200.9-1.200 1.800"/><circle cx="12" cy="16.700" r="1.200"/></symbol>
+  <symbol id="i-pensel" viewBox="0 0 24 24"><path d="m16 3 5 5L8.500 20.500 3 21l.5-5.500z"/></symbol>
+  <symbol id="i-buku" viewBox="0 0 24 24"><path d="M2 5c3.500-1 6.500-.7 9.200 1.200V19C8.500 17.300 5.500 17 2 17.800zM22 5c-3.500-1-6.500-.7-9.200 1.200V19c2.700-1.700 5.700-2 9.200-1.200z"/></symbol>
+  <symbol id="i-timbunan" viewBox="0 0 24 24"><path d="m3 7.500 9-4 9 3-9 4.500zM3 9.500l9 3.700 9-4.500v3L12 16l-9-3.700zM3 14.300 12 18l9-4.500v3L12 21l-9-3.700z"/></symbol>
+  <symbol id="i-pena" viewBox="0 0 24 24"><path d="M21.5 2.5C12 3 6 8 5.500 16L3 21l1.5.7L7 17.500c7 .3 11-3 12-8l-3.500.3 4.300-2.600c.8-1.5 1.400-3 1.700-4.700zM7.500 15.500C9 11 12 8 16.500 6 13 9 10 12 7.500 15.500z"/></symbol>
+  <symbol id="i-rak" viewBox="0 0 24 24"><path d="M3 3h4v14H3zM8.500 5.500h3V17h-3zM13 3.500l3.300-.9L20 16l-3.300.9zM2 18.500h20V21H2z"/></symbol>
+  <symbol id="i-moden" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M6 2h13v20H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2zm.5 15.500v2H17v-2zM11.5 5l1.100 2.700 2.700 1.100-2.700 1.100-1.100 2.700-1.100-2.700L7.700 8.800l2.700-1.100z"/></symbol>
+  <symbol id="i-pdf" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M6 2h8l6 6v13a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1zm7 1.800V9h5.200zM11 11v4.200H8.500L12 19l3.500-3.800H13V11z"/></symbol>
+  <symbol id="i-air" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2c4 5 7 8.500 7 12.5a7 7 0 0 1-14 0C5 10.500 8 7 12 2zM8 14.500a4 4 0 0 0 4 4V17a2.5 2.5 0 0 1-2.5-2.5z"/></symbol>
+  <symbol id="i-masjid" viewBox="0 0 24 24"><path d="M12 1.5l.9 1.800c2.600 2 5.600 3.600 5.600 7.200 0 1-.2 1.800-.6 2.5H6.100a5 5 0 0 1-.6-2.5c0-3.600 3-5.200 5.600-7.200zM3 14.500h18V22h-6v-2.5a3 3 0 0 0-6 0V22H3z"/></symbol>
+  <symbol id="i-syiling" viewBox="0 0 24 24"><path d="M12 3c4.500 0 8 1.300 8 3s-3.500 3-8 3-8-1.300-8-3 3.500-3 8-3zM4 8.500C5.500 10 8.500 10.700 12 10.700s6.500-.7 8-2.200V11c0 1.700-3.500 3-8 3s-8-1.300-8-3zM4 13.500c1.5 1.5 4.500 2.200 8 2.200s6.500-.7 8-2.200V18c0 1.700-3.500 3-8 3s-8-1.300-8-3z"/></symbol>
+  <symbol id="i-sabit" viewBox="0 0 24 24"><path d="M13.500 3A9.300 9.300 0 1 0 20 16.500 7.700 7.700 0 1 1 13.500 3zM17.500 5l1 2.300 2.5.2-1.900 1.600.6 2.400-2.200-1.300-2.200 1.300.6-2.400L14 7.500l2.5-.2z"/></symbol>
+  <symbol id="i-kaabah" viewBox="0 0 24 24"><path d="m12 2 9 3.500v2.800l-9 2.5-9-2.5V5.500zM3 10l8.200 2.300V22L3 18.500zM21 10l-8.200 2.300V22l3-1.300V15l2.700-.8v5.400l2.5-1.100z"/></symbol>
+  <symbol id="i-neraca" viewBox="0 0 24 24"><path d="M11 2h2v2.200l6.500 1.300-.4 1.900-.6-.1L22 14a3.700 3.700 0 0 1-7.400 0l3-6.900L13 6.200V19h4v2H7v-2h4V6.200L6.400 7.100l3 6.900A3.700 3.700 0 0 1 2 14l3.500-6.700-.6.100-.4-1.900L11 4.200zM5.800 9.500 3.700 14h4.200zm12.5 0L16.200 14h4.200z"/></symbol>
+</svg>
+
 <div id="utama">
-  <header>
-    <h1>Perpustakaan Fiqah Syafie</h1>
-    <nav aria-label="Bahagian">
-      <a href="#katalog">Katalog</a>
-      <a href="#teks">Rujukan</a>
-      <a href="#pdf">PDF saya <span id="bil-pdf"></span></a>
-    </nav>
-  </header>
   <main>
-    <section id="v-katalog">
-      <input type="search" id="cari" placeholder="Cari kitab atau pengarang" aria-label="Cari kitab atau pengarang" autocomplete="off">
-      <div id="tapis" role="group" aria-label="Tapis ikut tahap"></div>
-      <p id="kiraan" role="status"></p>
-      <ul id="senarai" class="grid"></ul>
+    <section id="v-utama">
+      <header class="wira">
+        <div class="wira-atas">
+          <img src="imej/logo.svg" alt="" width="58" height="54">
+          <h1>Maktabah<br>Kitab Pondok</h1>
+          <button class="bulat" id="tukar-tema" aria-label="Tukar tema terang atau gelap"><svg class="ikon"><use href="#i-bulan"/></svg></button>
+        </div>
+        <p class="salam">Assalamualaikum</p>
+        <p class="alu">Selamat Datang<br>ke Maktabah</p>
+        <p class="alu-kecil">Pusat pengajian kitab fiqah Syafie</p>
+        <form id="borang-cari" role="search">
+          <svg class="ikon"><use href="#i-cari"/></svg>
+          <input type="search" id="cari-utama" placeholder="Cari kitab atau pengarang" aria-label="Cari kitab atau pengarang" autocomplete="off" enterkeyhint="search">
+        </form>
+      </header>
+      <div class="lembaran">
+        <h2 class="hias">Bidang Pengajian</h2>
+        <div id="bidang" class="petak"></div>
+        <div id="sambung"></div>
+        <div class="kepala"><h2>Untuk Permulaan</h2><a href="#senarai/Asas">Lihat semua</a></div>
+        <div id="rak-asas" class="rak"></div>
+      </div>
     </section>
+
+    <section id="v-maktabah" hidden>
+      <header class="palang">
+        <img src="imej/logo.svg" alt="" width="48" height="45">
+        <h1>Maktabah<br>Digital</h1>
+        <a class="bulat" href="#senarai/cari" aria-label="Cari kitab"><svg class="ikon"><use href="#i-cari"/></svg></a>
+      </header>
+      <div class="lembaran">
+        <div class="sepanduk">
+          <h2><span id="bil-kitab">Kitab</span><br>Fiqah Syafie</h2>
+          <p>Dalam satu aplikasi</p>
+          <a class="butang emas" href="#senarai">Terokai sekarang</a>
+        </div>
+        <div class="kepala"><h2>Kategori Kitab</h2><a href="#senarai">Lihat semua</a></div>
+        <div id="kategori" class="petak"></div>
+        <div class="kepala"><h2>Kitab Pilihan</h2><a href="#senarai">Lihat semua</a></div>
+        <div id="rak-pilihan" class="rak"></div>
+      </div>
+    </section>
+
+    <section id="v-senarai" hidden>
+      <header class="palang tengah"><button class="bulat balik" aria-label="Kembali"><svg class="ikon"><use href="#i-kiri"/></svg></button><h1>Senarai Kitab</h1></header>
+      <div class="lembaran">
+        <input type="search" id="cari" class="medan" placeholder="Cari kitab atau pengarang" aria-label="Cari kitab atau pengarang" autocomplete="off">
+        <div id="tapis" class="cip" role="group" aria-label="Tapis ikut tahap"></div>
+        <p id="kiraan" class="kecil" role="status"></p>
+        <ul id="senarai" class="baris"></ul>
+      </div>
+    </section>
+
+    <section id="v-kitab" hidden>
+      <header class="palang tengah"><button class="bulat balik" aria-label="Kembali"><svg class="ikon"><use href="#i-kiri"/></svg></button><h1>Maklumat Kitab</h1></header>
+      <div class="lembaran" id="butiran"></div>
+    </section>
+
     <section id="v-teks" hidden>
-      <p id="amaran" class="nota">Terjemahan dan huraian belum disemak oleh guru agama. Guna sebagai bantuan belajar, bukan fatwa. Untuk masalah sebenar, rujuk ustaz atau pejabat mufti.</p>
-      <div id="daftar">
-        <h2 id="tajuk-teks"></h2>
+      <header class="palang tengah"><button class="bulat balik" aria-label="Kembali"><svg class="ikon"><use href="#i-kiri"/></svg></button><h1 id="tajuk-teks"></h1></header>
+      <div class="lembaran sempit">
         <p id="arab-teks" class="arab" lang="ar" dir="rtl"></p>
-        <input type="search" id="cari-teks" placeholder="Cari masalah, contoh: wuduk" aria-label="Cari dalam teks kitab" autocomplete="off">
+        <input type="search" id="cari-teks" class="medan" placeholder="Cari masalah, contoh: wuduk" aria-label="Cari dalam teks kitab" autocomplete="off">
         <p id="kiraan-teks" class="kecil" role="status"></p>
         <div id="isi"></div>
+        <p id="amaran" class="nota">Terjemahan dan huraian belum disemak oleh guru agama. Guna sebagai bantuan belajar, bukan fatwa. Untuk masalah sebenar, rujuk ustaz atau pejabat mufti.</p>
       </div>
-      <article id="fasal" hidden></article>
     </section>
+
     <section id="v-pdf" hidden>
-      <button id="import" class="utama">Simpan PDF saya</button>
-      <p class="kecil">PDF disimpan dalam peranti ini sahaja dan boleh dibaca tanpa Internet. Ia hilang jika data pelayar dipadam, jadi simpan fail asal.</p>
-      <ul id="senarai-pdf" class="grid"></ul>
+      <header class="palang tengah"><button class="bulat balik" aria-label="Kembali"><svg class="ikon"><use href="#i-kiri"/></svg></button><h1>PDF Saya</h1></header>
+      <div class="lembaran sempit">
+        <button id="import" class="butang utama penuh">Simpan PDF saya</button>
+        <p class="kecil">PDF disimpan dalam peranti ini sahaja dan boleh dibaca tanpa Internet. Ia hilang jika data pelayar dipadam, jadi simpan fail asal.</p>
+        <ul id="senarai-pdf" class="baris"></ul>
+      </div>
+    </section>
+
+    <section id="v-simpanan" hidden>
+      <header class="palang tengah"><button class="bulat balik" aria-label="Kembali"><svg class="ikon"><use href="#i-kiri"/></svg></button><h1>Simpanan &amp; Nota</h1></header>
+      <div class="lembaran sempit">
+        <nav id="tab-simpanan" class="tab" aria-label="Jenis simpanan">
+          <a href="#simpanan"><svg class="ikon"><use href="#i-tanda"/></svg>Bookmark</a>
+          <a href="#nota"><svg class="ikon"><use href="#i-nota"/></svg>Nota</a>
+          <a href="#sejarah"><svg class="ikon"><use href="#i-jam"/></svg>Sejarah</a>
+        </nav>
+        <ul id="isi-simpanan" class="baris"></ul>
+        <button id="tambah-nota" class="butang lembut penuh"><svg class="ikon"><use href="#i-tambah"/></svg>Tambah nota baru</button>
+      </div>
+    </section>
+
+    <section id="v-profil" hidden>
+      <header class="palang profil">
+        <svg class="avatar" viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="40" fill="#f3e8d3"/><path fill="#0f5b47" d="M10 80c2-17 14-22 30-22s28 5 30 22z"/><path fill="#d99f72" d="M33 50h14v10q-7 7-14 0z"/><circle cx="21.5" cy="39" r="4" fill="#d99f72"/><circle cx="58.500" cy="39" r="4" fill="#d99f72"/><path fill="#ebb88a" d="M22 28h36v12c0 11-8 17-18 17s-18-6-18-17z"/><path fill="#17211e" d="M21 30l2-16q17-6 34 0l2 16q-19-6-38 0z"/><path d="M29 35q4-3 7 0M44 35q4-3 7 0" stroke="#17211e" stroke-width="1.800" fill="none" stroke-linecap="round"/><circle cx="33" cy="40" r="2.200" fill="#17211e"/><circle cx="47" cy="40" r="2.200" fill="#17211e"/><path d="M34 48q6 5 12 0" stroke="#7a3f22" stroke-width="2" fill="none" stroke-linecap="round"/></svg>
+        <div><h1 id="nama-profil"></h1><p id="peranan-profil"></p></div>
+        <button class="bulat" id="ubah-profil" aria-label="Ubah profil"><svg class="ikon"><use href="#i-pensel"/></svg></button>
+      </header>
+      <div class="lembaran sempit">
+        <div id="angka" class="angka"></div>
+        <ul id="menu-profil" class="menu"></ul>
+      </div>
     </section>
   </main>
+  <nav id="nav" aria-label="Utama">
+    <a href="#utama"><svg class="ikon"><use href="#i-rumah"/></svg>Utama</a>
+    <a href="#maktabah"><svg class="ikon"><use href="#i-maktabah"/></svg>Maktabah</a>
+    <a href="#simpanan"><svg class="ikon"><use href="#i-tanda"/></svg>Simpanan</a>
+    <a href="#nota"><svg class="ikon"><use href="#i-nota"/></svg>Nota</a>
+    <a href="#profil"><svg class="ikon"><use href="#i-orang"/></svg>Profil</a>
+  </nav>
 </div>
-<div id="pembaca" hidden>
-  <div class="bar">
-    <button id="tutup" aria-label="Tutup pembaca">✕</button>
-    <span id="tajuk"></span>
+
+<div id="fasal" class="pembaca" hidden>
+  <header class="palang">
+    <button class="bulat balik" aria-label="Kembali"><svg class="ikon"><use href="#i-kiri"/></svg></button>
+    <h1 id="tajuk-fasal"></h1>
+    <button class="bulat" id="cari-fasal" aria-label="Cari dalam kitab"><svg class="ikon"><use href="#i-cari"/></svg></button>
+    <a class="bulat" id="daftar-fasal" aria-label="Daftar isi"><svg class="ikon"><use href="#i-buku"/></svg></a>
+    <button class="bulat" id="tetapan-fasal" aria-label="Tetapan pembacaan"><svg class="ikon"><use href="#i-gear"/></svg></button>
+  </header>
+  <article id="badan" tabindex="0"></article>
+  <div class="alat">
+    <button id="f-tanda" aria-pressed="false"><svg class="ikon"><use href="#i-tanda"/></svg>Bookmark</button>
+    <button id="f-warna"><svg class="ikon"><use href="#i-warna"/></svg>Highlight</button>
+    <button id="f-nota"><svg class="ikon"><use href="#i-nota"/></svg>Nota</button>
+    <button id="f-lagi"><svg class="ikon"><use href="#i-titik"/></svg>Lagi</button>
   </div>
+  <div class="kawalan">
+    <div class="deret"><button id="saiz-kurang" aria-label="Kecilkan tulisan">A−</button><output id="saiz-kini" aria-label="Saiz tulisan"></output><button id="saiz-tambah" aria-label="Besarkan tulisan">A+</button></div>
+    <div class="deret">
+      <button id="t-gelap" aria-label="Tema gelap"><svg class="ikon"><use href="#i-bulan"/></svg></button>
+      <span class="muka"><button id="f-sebelum" aria-label="Fasal sebelum">◀&#xFE0E;</button><span id="f-kira"></span><button id="f-selepas" aria-label="Fasal selepas">▶&#xFE0E;</button></span>
+      <button id="t-terang" aria-label="Tema terang"><svg class="ikon"><use href="#i-matahari"/></svg></button>
+    </div>
+  </div>
+</div>
+
+<div id="pembaca" class="pembaca" hidden>
+  <header class="palang">
+    <button class="bulat balik" id="tutup" aria-label="Tutup pembaca"><svg class="ikon"><use href="#i-kiri"/></svg></button>
+    <h1 id="tajuk"></h1>
+    <button class="bulat" id="p-tanda" aria-label="Bookmark muka surat ini" aria-pressed="false"><svg class="ikon"><use href="#i-tanda-kosong"/></svg></button>
+  </header>
   <div id="kanvas-kotak" tabindex="0"><canvas id="kanvas"></canvas><p id="status-pdf" role="status"></p></div>
-  <div class="bar bawah">
-    <button id="sebelum" aria-label="Muka surat sebelum">‹</button>
-    <label><input id="ms" type="number" inputmode="numeric" min="1" aria-label="Muka surat"> / <span id="jumlah">–</span></label>
-    <button id="selepas" aria-label="Muka surat selepas">›</button>
-    <span class="ruang"></span>
-    <button id="zum-kurang" aria-label="Zum keluar">−</button>
-    <button id="zum-asal" aria-label="Muat lebar skrin">100%</button>
-    <button id="zum-tambah" aria-label="Zum masuk">+</button>
+  <div class="kawalan">
+    <div class="deret"><button id="zum-kurang" aria-label="Zum keluar">−</button><button id="zum-asal" aria-label="Muat lebar skrin">100%</button><button id="zum-tambah" aria-label="Zum masuk">+</button></div>
+    <div class="deret"><button id="sebelum" aria-label="Muka surat sebelum">◀&#xFE0E;</button><label><input id="ms" type="number" inputmode="numeric" min="1" aria-label="Muka surat"> / <span id="jumlah">–</span></label><button id="selepas" aria-label="Muka surat selepas">▶&#xFE0E;</button></div>
   </div>
 </div>
+
+<dialog id="lembar" aria-labelledby="lembar-tajuk"></dialog>
 <input type="file" id="fail" accept="application/pdf,.pdf" multiple hidden>
 <div id="mesej" role="alert" hidden></div>
 <script type="module" src="app.js"></script>
