@@ -6,10 +6,11 @@ import { ambil, kemas, catat, togolTanda, pautanRujukan, lupakanPdf } from './si
 
 const TAHAP = ['Semua', 'Asas', 'Pertengahan', 'Lanjutan', 'Rujukan', 'Moden'];
 const HAK = { L: 'Cetakan lama', '?': 'Semak edisi', C: 'Hak cipta' };
-// Bahagian dalam kitab/matan-abi-syuja.json: [ikon, nama, indeks, warna]
+// Bahagian dalam kitab/matan-abi-syuja.json: [gambar, nama, indeks, warna]
 const MATAN = 'matan-abi-syuja';
-const BIDANG = [['air', 'Bersuci', 1, 'biru'], ['masjid', 'Solat', 2, 'hijau'], ['syiling', 'Zakat', 3, 'kuning'], ['sabit', 'Puasa', 4, 'jambu'], ['kaabah', 'Haji', 5, 'hitam'], ['neraca', 'Muamalat', 6, 'oren']];
-const WARNA_TAHAP = { Asas: 'hijau', Pertengahan: 'biru', Lanjutan: 'oren', Rujukan: 'jambu', Moden: 'kuning' };
+const BIDANG = [['bersuci', 'Bersuci', 1, 'biru'], ['solat', 'Solat', 2, 'hijau'], ['zakat', 'Zakat', 3, 'kuning'], ['puasa', 'Puasa', 4, 'ungu'], ['haji', 'Haji', 5, 'hitam'], ['muamalat', 'Muamalat', 6, 'oren']];
+const GAMBAR = new Set(BIDANG.map(b => b[0])); // imej/b-<nama>.webp
+const WARNA_TAHAP = { Asas: 'hijau', Pertengahan: 'biru', Lanjutan: 'oren', Rujukan: 'ungu', Moden: 'kuning' };
 const KATEGORI = [['buku', 'Asas'], ['timbunan', 'Pertengahan'], ['pena', 'Lanjutan'], ['rak', 'Rujukan'], ['moden', 'Moden']];
 const PILIHAN = [MATAN, 'fath-al-qarib', 'fath-al-muin', 'minhaj-al-talibin', 'sabil-al-muhtadin', 'matla-al-badrain', 'al-umm'];
 let kitab = [], pdfs = [], tahap = 'Semua', untukKitab = null, laluanKini = '';
@@ -24,11 +25,12 @@ function kulit(b, pautan, nama) {
   if (pautan) e.href = pautan; else e.ariaHidden = 'true';
   return e;
 }
-const petak = (i, nama, href, warna) => el('a', { href, className: 'w-' + warna }, ikon(i), nama);
+const petak = (i, nama, href, warna) => el('a', { href, className: 'w-' + warna }, GAMBAR.has(i) ? el('img', { src: `imej/b-${i}.webp`, alt: '', width: 80, height: 80 }) : ikon(i), el('span', { textContent: nama }), ikon('kanan', 'anak'));
 const kosong = (teks, ...anak) => el('li', { className: 'kosong' }, teks, el('br'), ...anak);
 
 /* Utama dan Maktabah */
 function paparUtama() {
+  $('pil-nama').textContent = ambil().profil.nama.split(' ')[0] || 'Profil';
   const r = ambil().sejarah[0], b = cariKitab(r ? r.kitab || r.id : MATAN);
   const peratus = r ? Math.round(r.n / r.jumlah * 100) : 0;
   $('sambung').replaceChildren(el('a', { className: 'sambung', href: r ? pautanRujukan(r) : `#teks/${MATAN}/1` },
@@ -37,8 +39,8 @@ function paparUtama() {
       el('h2', { textContent: r ? 'Sambung Bacaan' : 'Mula Membaca' }),
       el('p', { className: 'judul', textContent: r?.nama || b?.nama || '' }),
       el('p', { textContent: r?.tajuk || 'Teks Arab, terjemahan dan huraian' }),
-      r && el('div', { className: 'maju' }, el('progress', { max: 100, value: peratus, ariaLabel: 'Kemajuan bacaan' }), `${peratus}%`)),
-    el('span', { className: 'pergi' }, ikon('lagi'))));
+      r && el('div', { className: 'maju' }, el('progress', { max: 100, value: peratus, ariaLabel: 'Kemajuan bacaan' }), el('span', { className: 'peratus', textContent: `${peratus}%` }))),
+    el('span', { className: 'pergi' }, ikon('kanan'))));
 }
 
 function paparTetap() {
@@ -234,7 +236,7 @@ function laluan() {
     });
   } else $('utama').hidden = false;
   for (const s of new Set(Object.values(SEKSYEN))) $('v-' + s).hidden = s !== SEKSYEN[v];
-  for (const a of $('nav').children)
+  for (const a of $('nav').querySelectorAll('a'))
     a.hash === '#' + (NAV[v] || v) ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current');
   if (dulu !== laluanKini) scrollTo(0, 0);
   if (v === 'utama') paparUtama();

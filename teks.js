@@ -5,8 +5,8 @@ import { keBerbaris, keGundul } from './baris.js';
 
 const cache = new Map();
 // Bidang utama sentiasa berwarna sama dalam semua kitab; bab lain bergilir.
-const WARNA_BAB = { 'Kitab Bersuci': 'biru', 'Kitab Solat': 'hijau', 'Kitab Zakat': 'kuning', 'Kitab Puasa': 'jambu', 'Kitab Haji': 'hitam', 'Kitab Jual Beli dan Muamalat': 'oren' };
-const GILIR = ['oren', 'biru', 'jambu', 'hijau', 'kuning'];
+const WARNA_BAB = { 'Kitab Bersuci': 'biru', 'Kitab Solat': 'hijau', 'Kitab Zakat': 'kuning', 'Kitab Puasa': 'ungu', 'Kitab Haji': 'hitam', 'Kitab Jual Beli dan Muamalat': 'oren' };
+const GILIR = ['oren', 'biru', 'ungu', 'hijau', 'kuning'];
 const warnaBab = b => WARNA_BAB[b.nama] || GILIR[k.bab.indexOf(b) % GILIR.length];
 const SAIZ = [14, 16, 18, 22, 26];
 const hadSaiz = n => Number.isInteger(n) && n >= 0 && n < SAIZ.length ? n : 1;
