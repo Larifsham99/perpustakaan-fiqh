@@ -4,6 +4,7 @@ PWA senarai kitab fiqah mazhab Syafie dengan pembaca PDF luar talian. HTML/CSS/J
 
 - Cuba setempat: `python3 -m http.server`, kemudian buka `http://localhost:8000`.
 - Data: `books.json`. `hak`: `L` cetakan lama, `?` semak edisi, `C` hak cipta (tiada pautan archive.org). `archive`: ID archive.org atau `null`. `semakId`: pautan perlu disahkan.
+- Hanya kitab yang boleh dibaca dipaparkan: yang ada `"teks": true`, atau yang pengguna sudah simpan PDF untuknya. Kitab lain kekal dalam `books.json` dan muncul sendiri apabila teksnya ditambah.
 - Bookmark, nota, highlight, sejarah dan profil disimpan dalam `localStorage` peranti (`simpan.js`). Tiada akaun atau pelayan.
 - Gambar `pemandangan.webp` dan `b-*.webp` dalam `imej/` dipotong daripada mockup pemilik repo; ilustrasi lain dilukis untuk aplikasi ini. Fon Amiri, Noto dan Kaushan Script (OFL-1.1) dalam `vendor/fonts`.
 - Teks penuh: `kitab/<id>.json`, diaktifkan dengan `"teks": true` dalam `books.json` dan disenaraikan dalam `FAIL` di `sw.js`. Tukar `disemak` kepada `true` selepas guru menyemaknya.

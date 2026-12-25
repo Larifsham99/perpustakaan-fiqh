@@ -12,9 +12,10 @@ const BIDANG = [['bersuci', 'Bersuci', 1, 'biru'], ['solat', 'Solat', 2, 'hijau'
 const GAMBAR = new Set(BIDANG.map(b => b[0])); // imej/b-<nama>.webp
 const WARNA_TAHAP = { Asas: 'hijau', Pertengahan: 'biru', Lanjutan: 'oren', Rujukan: 'ungu', Moden: 'kuning' };
 const KATEGORI = [['buku', 'Asas'], ['timbunan', 'Pertengahan'], ['pena', 'Lanjutan'], ['rak', 'Rujukan'], ['moden', 'Moden']];
-const PILIHAN = [MATAN, 'fath-al-qarib', 'fath-al-muin', 'minhaj-al-talibin', 'sabil-al-muhtadin', 'matla-al-badrain', 'al-umm'];
 let kitab = [], pdfs = [], tahap = 'Semua', untukKitab = null, laluanKini = '';
 
+// Hanya kitab yang boleh dibaca dipaparkan: ada teks penuh, atau pengguna sudah menyimpan PDF untuknya.
+const bolehBaca = () => kitab.filter(b => b.teks || pdfs.some(p => p.kitab === b.id));
 const cariKitab = id => kitab.find(b => b.id === id);
 const pengarang = b => b.pengarang === 'Perlu semak' ? 'Pengarang perlu semak' : b.pengarang;
 
@@ -45,16 +46,30 @@ function paparUtama() {
 
 function paparTetap() {
   $('bidang').replaceChildren(...BIDANG.map(([i, nama, n, w]) => petak(i, nama, `#teks/${MATAN}/b${n}`, w)));
-  $('kategori').replaceChildren(...KATEGORI.map(([i, t]) => petak(i, t, '#senarai/' + t, WARNA_TAHAP[t])), petak('pdf', 'PDF Saya', '#pdf', 'hitam'));
-  $('rak-asas').replaceChildren(...kitab.filter(b => b.tahap === 'Asas').map(b => kulit(b, '#kitab/' + b.id, true)));
-  $('rak-pilihan').replaceChildren(...PILIHAN.map(cariKitab).filter(Boolean).map(b => kulit(b, '#kitab/' + b.id, true)));
-  if (kitab.length) $('bil-kitab').textContent = `${kitab.length} Kitab`;
+  paparRak();
+}
+
+// Bahagian yang bergantung pada kitab yang ada; dilukis semula hanya apabila senarainya berubah.
+let rakKini;
+function paparRak() {
+  const ada = bolehBaca(), kunci = ada.map(b => b.id).join();
+  if (kunci === rakKini) return;
+  rakKini = kunci;
+  const adaTahap = t => ada.some(b => b.tahap === t), rak = b => kulit(b, '#kitab/' + b.id, true);
+  $('kategori').replaceChildren(...KATEGORI.filter(([, t]) => adaTahap(t)).map(([i, t]) => petak(i, t, '#senarai/' + t, WARNA_TAHAP[t])), petak('pdf', 'PDF Saya', '#pdf', 'hitam'));
+  $('rak-asas').replaceChildren(...ada.filter(b => b.tahap === 'Asas').map(rak));
+  $('rak-pilihan').replaceChildren(...ada.map(rak));
+  if (ada.length) $('bil-kitab').textContent = `${ada.length} Kitab`;
+  const cip = TAHAP.filter(t => t === 'Semua' || adaTahap(t));
+  if (!cip.includes(tahap)) tahap = 'Semua';
+  $('tapis').replaceChildren(...cip.map(t => el('button', { textContent: t, onclick: () => { tahap = t; paparSenarai(); } })));
+  $('tapis').hidden = cip.length < 3; // satu tahap sahaja: tiada apa untuk ditapis
 }
 
 /* Senarai dan maklumat kitab */
 function paparSenarai() {
   const kata = ringkas($('cari').value).split(' ');
-  const hasil = kitab.filter(b => (tahap === 'Semua' || b.tahap === tahap) && kata.every(k => b.cari.includes(k)));
+  const hasil = bolehBaca().filter(b => (tahap === 'Semua' || b.tahap === tahap) && kata.every(k => b.cari.includes(k)));
   $('senarai').replaceChildren(...hasil.map(b => el('li', {},
     el('a', { href: '#kitab/' + b.id }, kulit(b),
       el('div', { className: 'teks' },
@@ -62,7 +77,7 @@ function paparSenarai() {
         el('p', { textContent: pengarang(b) }),
         el('p', { className: 'pudar', textContent: [b.tahap, b.teks && 'ada teks penuh', pdfs.some(p => p.kitab === b.id) && 'PDF disimpan'].filter(Boolean).join(', ') })),
       ikon('lagi', 'hujung')))));
-  $('kiraan').textContent = hasil.length ? `${hasil.length} kitab` : 'Tiada kitab sepadan. Cuba ejaan lain atau pilih "Semua".';
+  $('kiraan').textContent = hasil.length ? `${hasil.length} kitab` : 'Tiada kitab sepadan. Cuba ejaan lain' + ($('tapis').hidden ? '.' : ' atau pilih "Semua".');
   for (const b of $('tapis').children) b.ariaPressed = String(b.textContent === tahap);
 }
 
@@ -111,6 +126,7 @@ function paparPdf() {
 async function segar() {
   try { pdfs = (await senaraiPdf()).sort((a, b) => b.masa - a.masa); }
   catch { mesej('Simpanan peranti tidak dapat dibuka. Elakkan mod peribadi pelayar.'); }
+  paparRak();
   const [v, id] = laluanKini.split('/');
   if (v === 'senarai') paparSenarai();
   if (v === 'pdf') paparPdf();
@@ -241,7 +257,7 @@ function laluan() {
   if (dulu !== laluanKini) scrollTo(0, 0);
   if (v === 'utama') paparUtama();
   if (v === 'senarai') {
-    if (TAHAP.includes(id)) { tahap = id; if (dulu.split('/')[0] !== 'kitab') $('cari').value = ''; }
+    if (TAHAP.includes(id) && bolehBaca().some(b => b.tahap === id)) { tahap = id; if (dulu.split('/')[0] !== 'kitab') $('cari').value = ''; }
     else if (dulu.split('/')[0] !== 'kitab') tahap = 'Semua';
     paparSenarai();
     if (id === 'cari') $('cari').focus();
@@ -252,7 +268,6 @@ function laluan() {
   segar().then(() => { if (laluanKini === 'profil') paparProfil(); });
 }
 
-$('tapis').append(...TAHAP.map(t => el('button', { textContent: t, onclick: () => { tahap = t; paparSenarai(); } })));
 $('cari').oninput = paparSenarai;
 $('borang-cari').onsubmit = e => {
   e.preventDefault();
