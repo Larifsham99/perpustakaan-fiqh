@@ -1,6 +1,7 @@
 // Kitab teks penuh (kitab/<id>.json): daftar isi, carian dan pembaca fasal.
 import { $, el, ikon, ringkas, lembar, tutupLembar, mesej, setTema, gantiLaluan } from './ui.js';
 import { ambil, kemas, adaTanda, togolTanda, catat, simpanNota, padamNota, notaUntuk, warnaUntuk, tambahWarna, buangWarna } from './simpan.js';
+import { keBerbaris, keGundul } from './baris.js';
 
 const cache = new Map();
 const SAIZ = [14, 16, 18, 22, 26];
@@ -12,9 +13,16 @@ async function muat(id) {
     const r = await fetch(`kitab/${id}.json`);
     if (!r.ok) throw new Error(r.status);
     const x = await r.json();
+    if (x.baris) {
+      // Tanpa fail baris, kitab masih boleh dibaca gundul.
+      const b = await fetch(`kitab/${id}.baris.json`).then(r => r.ok ? r.json() : null).catch(() => null);
+      x.baris = b;
+      if (b) x.bab.forEach((bab, i) => { bab.berbaris = b.bab[i]; bab.fasal.forEach(g => { g.berbaris = b.fasal[g.n]; }); });
+    }
     x.fasal = x.bab.flatMap(b => b.fasal.map(g => ({
       ...g, bab: b, cari: ringkas([b.nama, g.tajuk, g.arab, g.terjemahan, g.huraian, g.nota || ''].join(' ')),
     })));
+    if (x.baris === null) return x; // cuba lagi pada bukaan seterusnya
     cache.set(id, x);
   }
   return cache.get(id);
@@ -53,12 +61,16 @@ function paparIsi(bab) {
 const kunci = () => `${k.id}/${f.n}`;
 const rujukan = () => ({ jenis: 'teks', id: k.id, n: f.n, nama: k.nama, tajuk: f.tajuk, jumlah: k.fasal.length });
 
+const berbaris = () => !!k.baris && !!ambil().papar.baris;
+const arab = () => berbaris() ? f.berbaris : f.arab;
+
 function perenggan(bhg, teks, sifat = {}) {
   const p = el('p', sifat);
   p.dataset.bhg = bhg;
   let x = 0;
   warnaUntuk(kunci()).forEach(([b, mula, tamat], i) => {
     if (b !== bhg) return;
+    if (b === 'arab' && berbaris()) [mula, tamat] = [mula, tamat].map(n => keBerbaris(teks, n));
     p.append(teks.slice(x, mula), el('mark', { textContent: teks.slice(mula, tamat), title: 'Tekan untuk buang highlight', onclick: () => {
       if (!getSelection().isCollapsed) return;
       buangWarna(kunci(), i); paparBadan(); mesej('Highlight dibuang.');
@@ -74,9 +86,10 @@ function paparBadan() {
   const hias = document.createElement('template');
   hias.innerHTML = '<svg class="pemisah" viewBox="0 0 190 22" aria-hidden="true"><path fill="none" stroke-width="1.5" d="M4 11h68M118 11h68M95 2l9 9-9 9-9-9zM80 11l5-4M80 11l5 4M110 11l-5-4M110 11l-5 4"/><path stroke="none" d="M95 7l4 4-4 4-4-4z"/></svg>';
   $('badan').replaceChildren(...[
-    el('p', { className: 'bingkai', lang: 'ar', dir: 'rtl', textContent: f.bab.arab }),
+    el('p', { className: 'bingkai', lang: 'ar', dir: 'rtl', textContent: berbaris() ? f.bab.berbaris : f.bab.arab }),
     el('h2', { textContent: f.tajuk }),
-    perenggan('arab', f.arab, { className: 'matan', lang: 'ar', dir: 'rtl' }),
+    perenggan('arab', arab(), { className: 'matan', lang: 'ar', dir: 'rtl' }),
+    berbaris() && !k.baris.disemak && el('p', { className: 'kecil amaran-baris', textContent: 'Baris belum disemak oleh guru.' }),
     (papar.terjemahan || papar.huraian || f.nota || nota.length) && hias.content.firstChild,
     papar.terjemahan && el('h3', { textContent: 'Terjemahan' }), papar.terjemahan && perenggan('terjemahan', f.terjemahan),
     papar.huraian && el('h3', { textContent: 'Huraian' }), papar.huraian && perenggan('huraian', f.huraian),
@@ -85,6 +98,8 @@ function paparBadan() {
       el('button', { className: 'butang', textContent: 'Ubah nota', onclick: () => borangNota({ nota: n, siap: paparBadan }) }))),
     (papar.terjemahan || papar.huraian) && !k.disemak && el('p', { className: 'kecil', textContent: 'Terjemahan dan huraian belum disemak oleh guru agama. Guna sebagai bantuan belajar, bukan fatwa.' }),
   ].filter(Boolean));
+  $('f-baris').hidden = !k.baris;
+  $('f-baris').ariaPressed = String(berbaris());
   julat = [];
 }
 
@@ -140,7 +155,7 @@ export function tetapanBaca() {
   };
   const contoh = el('p', { className: 'matan', lang: 'ar', dir: 'rtl', textContent: 'كتاب الطهارة' });
   const segar = d => { ubahSaiz(d); contoh.style.fontSize = SAIZ[saiz] * 1.6 / 16 + 'rem'; };
-  lembar('Tetapan pembacaan', pilih('terjemahan', 'Papar terjemahan'), pilih('huraian', 'Papar huraian'), contoh,
+  lembar('Tetapan pembacaan', pilih('baris', 'Papar baris (harakat) pada teks Arab'), pilih('terjemahan', 'Papar terjemahan'), pilih('huraian', 'Papar huraian'), contoh,
     el('div', { className: 'dua' },
       el('button', { className: 'butang', textContent: 'Kecilkan tulisan', onclick: () => segar(-1) }),
       el('button', { className: 'butang', textContent: 'Besarkan tulisan', onclick: () => segar(1) })));
@@ -157,7 +172,8 @@ document.addEventListener('selectionchange', () => {
     const jarak = (nod, o) => { const q = document.createRange(); q.selectNodeContents(p); q.setEnd(nod, o); return q.toString().length; };
     return [p.dataset.bhg, p.contains(r.startContainer) ? jarak(r.startContainer, r.startOffset) : 0,
       p.contains(r.endContainer) ? jarak(r.endContainer, r.endOffset) : p.textContent.length];
-  }).filter(([, a, b]) => b > a);
+  }).map(([b, x, y]) => b === 'arab' && berbaris() ? [b, keGundul(f.berbaris, x), keGundul(f.berbaris, y)] : [b, x, y])
+    .filter(([, a, b]) => b > a);
 });
 $('badan').addEventListener('pointerdown', () => { julat = []; });
 $('f-warna').onpointerdown = e => e.preventDefault();
@@ -172,9 +188,13 @@ $('f-tanda').onclick = () => {
   $('f-tanda').ariaPressed = String(ada);
   mesej(ada ? 'Bookmark disimpan.' : 'Bookmark dibuang.');
 };
+$('f-baris').onclick = () => {
+  kemas({ papar: { ...ambil().papar, baris: !ambil().papar.baris } });
+  paparBadan();
+};
 $('f-nota').onclick = () => borangNota({ rujukan: rujukan(), siap: paparBadan });
 $('f-lagi').onclick = () => {
-  const teks = () => `${f.arab}\n\n${f.terjemahan}\n\n${k.nama}, ${f.bab.nama}: ${f.tajuk}`;
+  const teks = () => `${arab()}\n\n${f.terjemahan}\n\n${k.nama}, ${f.bab.nama}: ${f.tajuk}`;
   lembar(f.tajuk,
     el('ul', { className: 'menu' },
       el('li', {}, el('button', { onclick: async () => {
