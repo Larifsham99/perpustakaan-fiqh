@@ -1,5 +1,5 @@
 [
-  {"id": "safinah-al-naja", "nama": "Safinah al-Naja", "pengarang": "Salim bin Sumair al-Hadrami", "arab": "سفينة النجا", "tahap": "Asas", "hak": "?", "archive": "safinatounnaja", "semakId": true},
+  {"id": "safinah-al-naja", "teks": true, "nama": "Safinah al-Naja", "pengarang": "Salim bin Sumair al-Hadrami", "arab": "سفينة النجا", "tahap": "Asas", "hak": "?", "archive": "safinatounnaja", "semakId": true},
   {"id": "al-muqaddimah-al-hadramiyyah", "nama": "al-Muqaddimah al-Hadramiyyah", "pengarang": "Abdullah bin Abdul Rahman Bafadhal al-Hadrami", "arab": "المقدمة الحضرمية", "tahap": "Asas", "hak": "C", "archive": null},
   {"id": "matan-abi-syuja", "teks": true, "nama": "Matan Abi Syuja'", "pengarang": "Abu Syuja' Ahmad bin al-Husain al-Asfahani", "arab": "متن أبي شجاع", "tahap": "Asas", "hak": "L", "archive": "20190823_20190823_0129", "semakId": true},
   {"id": "perukunan", "nama": "Perukunan", "pengarang": "Perlu semak", "arab": "ڤروكونن", "tahap": "Asas", "hak": "L", "archive": "perukunan_202102"},

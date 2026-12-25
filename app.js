@@ -184,7 +184,7 @@ function paparProfil() {
     item('bulan', 'Tema aplikasi', pilihTema, TEMA[temaKini()]),
     item('info', 'Maklumat aplikasi', () => lembar('Maklumat aplikasi',
       el('p', { textContent: 'Maktabah Kitab Pondok ialah senarai kitab fiqah mazhab Syafie dengan pembaca teks dan PDF yang berfungsi tanpa Internet.' }),
-      el('p', { textContent: "Terjemahan dan huraian Matan Abi Syuja' belum disemak oleh guru agama. Guna sebagai bantuan belajar, bukan fatwa. Untuk masalah sebenar, rujuk ustaz atau pejabat mufti." }),
+      el('p', { textContent: "Terjemahan dan huraian kitab teks penuh belum disemak oleh guru agama. Guna sebagai bantuan belajar, bukan fatwa. Untuk masalah sebenar, rujuk ustaz atau pejabat mufti." }),
       el('p', { textContent: 'Profil, bookmark, nota dan PDF kekal dalam peranti ini. Semuanya hilang jika data pelayar dipadam.' }))),
     item('bantuan', 'Bantuan', () => lembar('Bantuan',
       el('h3', { textContent: 'Highlight ayat' }), el('p', { textContent: 'Tekan lama pada ayat untuk memilihnya, kemudian tekan Highlight. Tekan ayat yang berwarna untuk membuangnya.' }),
