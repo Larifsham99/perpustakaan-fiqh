@@ -6,9 +6,10 @@ import { ambil, kemas, catat, togolTanda, pautanRujukan, lupakanPdf } from './si
 
 const TAHAP = ['Semua', 'Asas', 'Pertengahan', 'Lanjutan', 'Rujukan', 'Moden'];
 const HAK = { L: 'Cetakan lama', '?': 'Semak edisi', C: 'Hak cipta' };
-// Bahagian dalam kitab/matan-abi-syuja.json: [ikon, nama, indeks]
+// Bahagian dalam kitab/matan-abi-syuja.json: [ikon, nama, indeks, warna]
 const MATAN = 'matan-abi-syuja';
-const BIDANG = [['air', 'Bersuci', 1], ['masjid', 'Solat', 2], ['syiling', 'Zakat', 3], ['sabit', 'Puasa', 4], ['kaabah', 'Haji', 5], ['neraca', 'Muamalat', 6]];
+const BIDANG = [['air', 'Bersuci', 1, 'biru'], ['masjid', 'Solat', 2, 'hijau'], ['syiling', 'Zakat', 3, 'kuning'], ['sabit', 'Puasa', 4, 'jambu'], ['kaabah', 'Haji', 5, 'hitam'], ['neraca', 'Muamalat', 6, 'oren']];
+const WARNA_TAHAP = { Asas: 'hijau', Pertengahan: 'biru', Lanjutan: 'oren', Rujukan: 'jambu', Moden: 'kuning' };
 const KATEGORI = [['buku', 'Asas'], ['timbunan', 'Pertengahan'], ['pena', 'Lanjutan'], ['rak', 'Rujukan'], ['moden', 'Moden']];
 const PILIHAN = [MATAN, 'fath-al-qarib', 'fath-al-muin', 'minhaj-al-talibin', 'sabil-al-muhtadin', 'matla-al-badrain', 'al-umm'];
 let kitab = [], pdfs = [], tahap = 'Semua', untukKitab = null, laluanKini = '';
@@ -17,13 +18,13 @@ const cariKitab = id => kitab.find(b => b.id === id);
 const pengarang = b => b.pengarang === 'Perlu semak' ? 'Pengarang perlu semak' : b.pengarang;
 
 function kulit(b, pautan, nama) {
-  const e = el(pautan ? 'a' : 'span', { className: `kulit k${kitab.indexOf(b) % 5}${b && b.arab.length > 20 ? ' panjang' : ''}${nama ? ' bernama' : ''}` },
+  const e = el(pautan ? 'a' : 'span', { className: `kulit w-${WARNA_TAHAP[b?.tahap] || 'hitam'}${b && b.arab.length > 20 ? ' panjang' : ''}${nama ? ' bernama' : ''}` },
     el('span', {}, el('span', { className: 'arab', lang: 'ar', dir: 'rtl', textContent: b?.arab || 'كتاب' }),
       nama && el('b', { textContent: b.nama }), nama && el('small', { textContent: pengarang(b) })));
   if (pautan) e.href = pautan; else e.ariaHidden = 'true';
   return e;
 }
-const petak = (i, nama, href) => el('a', { href }, ikon(i), nama);
+const petak = (i, nama, href, warna) => el('a', { href, className: 'w-' + warna }, ikon(i), nama);
 const kosong = (teks, ...anak) => el('li', { className: 'kosong' }, teks, el('br'), ...anak);
 
 /* Utama dan Maktabah */
@@ -41,8 +42,8 @@ function paparUtama() {
 }
 
 function paparTetap() {
-  $('bidang').replaceChildren(...BIDANG.map(([i, nama, n]) => petak(i, nama, `#teks/${MATAN}/b${n}`)));
-  $('kategori').replaceChildren(...KATEGORI.map(([i, t]) => petak(i, t, '#senarai/' + t)), petak('pdf', 'PDF Saya', '#pdf'));
+  $('bidang').replaceChildren(...BIDANG.map(([i, nama, n, w]) => petak(i, nama, `#teks/${MATAN}/b${n}`, w)));
+  $('kategori').replaceChildren(...KATEGORI.map(([i, t]) => petak(i, t, '#senarai/' + t, WARNA_TAHAP[t])), petak('pdf', 'PDF Saya', '#pdf', 'hitam'));
   $('rak-asas').replaceChildren(...kitab.filter(b => b.tahap === 'Asas').map(b => kulit(b, '#kitab/' + b.id, true)));
   $('rak-pilihan').replaceChildren(...PILIHAN.map(cariKitab).filter(Boolean).map(b => kulit(b, '#kitab/' + b.id, true)));
   if (kitab.length) $('bil-kitab').textContent = `${kitab.length} Kitab`;

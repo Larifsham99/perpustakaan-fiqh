@@ -4,6 +4,10 @@ import { ambil, kemas, adaTanda, togolTanda, catat, simpanNota, padamNota, notaU
 import { keBerbaris, keGundul } from './baris.js';
 
 const cache = new Map();
+// Bidang utama sentiasa berwarna sama dalam semua kitab; bab lain bergilir.
+const WARNA_BAB = { 'Kitab Bersuci': 'biru', 'Kitab Solat': 'hijau', 'Kitab Zakat': 'kuning', 'Kitab Puasa': 'jambu', 'Kitab Haji': 'hitam', 'Kitab Jual Beli dan Muamalat': 'oren' };
+const GILIR = ['oren', 'biru', 'jambu', 'hijau', 'kuning'];
+const warnaBab = b => WARNA_BAB[b.nama] || GILIR[k.bab.indexOf(b) % GILIR.length];
 const SAIZ = [14, 16, 18, 22, 26];
 const hadSaiz = n => Number.isInteger(n) && n >= 0 && n < SAIZ.length ? n : 1;
 let saiz = hadSaiz(+(localStorage.saizTeks ?? 1)), kini = 0, k, f, julat = [], fokusCari = false;
@@ -50,7 +54,7 @@ function paparIsi(bab) {
   $('kiraan-teks').textContent = `${k.bab.length} bahagian, ${k.fasal.length} fasal`;
   $('isi').replaceChildren(...[
     akhir && !bab && el('a', { className: 'butang utama penuh', href: `#teks/${k.id}/${akhir.n}`, textContent: 'Sambung: ' + akhir.tajuk }),
-    ...k.bab.map(b => el('details', { open: b === bab },
+    ...k.bab.map(b => el('details', { open: b === bab, className: 'w-' + warnaBab(b) },
       el('summary', {}, el('span', { textContent: b.nama }), el('span', { className: 'arab', lang: 'ar', dir: 'rtl', textContent: b.arab })),
       el('ul', { className: 'isi' }, ...b.fasal.map(g => pautan(g))))),
     el('p', { className: 'kecil', textContent: 'Sumber teks: ' + k.sumber }),
@@ -106,6 +110,7 @@ function paparBadan() {
 function paparFasal() {
   const i = k.fasal.indexOf(f);
   try { localStorage['fasal-' + k.id] = f.n; } catch {}
+  $('fasal').className = 'pembaca w-' + warnaBab(f.bab);
   $('tajuk-fasal').textContent = k.nama;
   $('daftar-fasal').href = '#teks/' + k.id;
   $('f-kira').textContent = `${i + 1} / ${k.fasal.length}`;
