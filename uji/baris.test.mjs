@@ -1,18 +1,23 @@
 // Jalankan: node --test uji/
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { readFileSync, readdirSync } from 'node:fs';
 import { buangBaris, keBerbaris, keGundul } from '../baris.js';
 
 const baca = f => JSON.parse(readFileSync(new URL(`../kitab/${f}`, import.meta.url)));
-const kitab = baca('matan-abi-syuja.json'), baris = baca('matan-abi-syuja.baris.json');
-const semua = [...kitab.bab.map((b, i) => ['bab ' + i, b.arab, baris.bab[i]]),
-  ...kitab.bab.flatMap(b => b.fasal.map(f => ['fasal ' + f.n, f.arab, baris.fasal[f.n]]))];
+// Semua kitab yang menghidupkan "baris" diuji secara automatik.
+const senarai = readdirSync(new URL('../kitab/', import.meta.url)).filter(f => !f.endsWith('.baris.json'))
+  .map(baca).filter(k => k.baris).map(k => [k, baca(k.id + '.baris.json')]);
+const semua = senarai.flatMap(([k, b]) => [...k.bab.map((x, i) => [`${k.id} bab ${i}`, x.arab, b.bab[i]]),
+  ...k.bab.flatMap(x => x.fasal.map(f => [`${k.id} fasal ${f.n}`, f.arab, b.fasal[f.n]]))]);
 const kata = semua.flatMap(([n, , t]) => t.split(' ').map((w, i, a) => [n, w, a[i + 1] || '']));
 
 test('huruf teks berbaris sama tepat dengan teks gundul', () => {
-  assert.equal(Object.keys(baris.fasal).length, 145);
-  assert.equal(baris.bab.length, kitab.bab.length);
+  assert.ok(senarai.length >= 2);
+  for (const [k, b] of senarai) {
+    assert.equal(Object.keys(b.fasal).length, k.bab.flatMap(x => x.fasal).length, k.id);
+    assert.equal(b.bab.length, k.bab.length, k.id);
+  }
   for (const [n, gundul, t] of semua) assert.equal(buangBaris(t), gundul, n);
 });
 

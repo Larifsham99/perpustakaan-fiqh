@@ -4,6 +4,7 @@
  "arab": "سفينة النجا في أصول الدين والفقه",
  "pengarang": "Salim bin Sumair al-Hadrami (fasal puasa: Muhammad Nawawi al-Jawi)",
  "disemak": false,
+ "baris": true,
  "sumber": "Teks Arab matan digital OpenITI/al-Maktabah al-Syamilah, dibetulkan ejaan dan bahagian yang tercicir dengan membandingkannya dengan teks imbasan Kasyifah al-Saja (Nawawi al-Jawi, cetakan Maktabah al-Turmusi) dan cetakan Dar al-Minhaj. Matan asal berakhir pada zakat; fasal puasa ialah tambahan Nawawi al-Jawi. Tajuk bahagian dan fasal, terjemahan dan huraian ialah tulisan aplikasi ini.",
  "bab": [
   {
