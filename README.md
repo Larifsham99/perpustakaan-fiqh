@@ -7,6 +7,7 @@ PWA senarai kitab fiqah mazhab Syafie dengan pembaca PDF luar talian. HTML/CSS/J
 - Bookmark, nota, highlight, sejarah dan profil disimpan dalam `localStorage` peranti (`simpan.js`). Tiada akaun atau pelayan.
 - Ilustrasi dalam `imej/` dilukis untuk aplikasi ini. Fon Amiri dan Noto (OFL-1.1) dalam `vendor/fonts`.
 - Teks penuh: `kitab/<id>.json`, diaktifkan dengan `"teks": true` dalam `books.json` dan disenaraikan dalam `FAIL` di `sw.js`. Tukar `disemak` kepada `true` selepas guru menyemaknya.
+- Teks berbaris: `kitab/<id>.baris.json`, diaktifkan dengan `"baris": true` dalam `kitab/<id>.json`. Hurufnya mesti sama tepat dengan teks gundul; semak dengan `node --test uji/*.mjs`. Tempat yang perlu dirujuk kepada guru ada dalam `docs/semakan-baris.md`; tukar `disemak` kepada `true` selepas guru mengesahkannya.
 - Repo ini tidak mengandungi PDF. PDF pengguna kekal dalam IndexedDB peranti.
 - pdf.js 4.10.38 (Apache-2.0) disimpan dalam `vendor/pdfjs`. Naikkan `VERSI` dalam `sw.js` jika ia dikemas kini.
 
