@@ -23,11 +23,11 @@ jobs:
           test -z "$(git ls-files | grep -i '\.pdf$')"
           jq -e 'all(.[]; .hak != "C" or .archive == null)' books.json
       - name: Uji teks berbaris
-        run: node --test uji/*.mjs
+        run: node --test uji/*.mjs talaqqi/ujian/*.test.js
       - name: Sediakan fail laman
         run: |
           mkdir _site
-          cp -r index.html style.css app.js db.js reader.js teks.js baris.js ui.js simpan.js sw.js books.json manifest.webmanifest icons imej vendor kitab _site/
+          cp -r index.html style.css app.js db.js reader.js teks.js baris.js ui.js simpan.js sw.js books.json manifest.webmanifest icons imej vendor kitab talaqqi _site/
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:

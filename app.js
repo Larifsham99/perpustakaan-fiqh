@@ -197,6 +197,7 @@ function paparProfil() {
   const item = (i, t, buka, kanan) => el('li', {}, el(typeof buka === 'string' ? 'a' : 'button', typeof buka === 'string' ? { href: buka } : { onclick: buka },
     ikon(i), el('span', { textContent: t }), kanan && el('small', { textContent: kanan }), ikon('lagi')));
   $('menu-profil').replaceChildren(
+    item('pena', 'Pengajian talaqqi', '#talaqqi'),
     item('jam', 'Riwayat bacaan', '#sejarah'),
     item('pdf', 'PDF saya', '#pdf', pdfs.length ? String(pdfs.length) : ''),
     item('gear', 'Tetapan pembacaan', tetapanBaca),
@@ -204,7 +205,8 @@ function paparProfil() {
     item('info', 'Maklumat aplikasi', () => lembar('Maklumat aplikasi',
       el('p', { textContent: 'Maktabah Kitab Pondok ialah senarai kitab fiqah mazhab Syafie dengan pembaca teks dan PDF yang berfungsi tanpa Internet.' }),
       el('p', { textContent: "Terjemahan dan huraian kitab teks penuh belum disemak oleh guru agama. Guna sebagai bantuan belajar, bukan fatwa. Untuk masalah sebenar, rujuk ustaz atau pejabat mufti." }),
-      el('p', { textContent: 'Profil, bookmark, nota dan PDF kekal dalam peranti ini. Semuanya hilang jika data pelayar dipadam.' }))),
+      el('p', { textContent: 'Profil, bookmark, nota, PDF dan rakaman talaqqi disimpan dalam peranti ini. Semuanya hilang jika data pelayar dipadam.' }),
+      el('p', { textContent: 'Pengajian talaqqi memerlukan Internet dan kunci Gemini anda sendiri untuk transkrip dan dhobit. Audio kelas dihantar kepada Google, dan Google boleh menggunakan data tier percuma untuk menambah baik produknya. Jangan rakam perkara sulit.' }))),
     item('bantuan', 'Bantuan', () => lembar('Bantuan',
       el('h3', { textContent: 'Highlight ayat' }), el('p', { textContent: 'Tekan lama pada ayat untuk memilihnya, kemudian tekan Highlight. Tekan ayat yang berwarna untuk membuangnya.' }),
       el('h3', { textContent: 'Baca PDF tanpa Internet' }), el('p', { textContent: 'Buka halaman kitab, tekan "Buka sumber di archive.org" dan muat turun PDF. Kemudian tekan "Import PDF" pada halaman kitab yang sama.' }),
@@ -228,9 +230,10 @@ $('ubah-profil').onclick = () => {
 };
 
 /* Laluan */
-const SEKSYEN = { utama: 'utama', maktabah: 'maktabah', senarai: 'senarai', kitab: 'kitab', teks: 'teks', pdf: 'pdf', simpanan: 'simpanan', nota: 'simpanan', sejarah: 'simpanan', profil: 'profil' };
+const SEKSYEN = { utama: 'utama', maktabah: 'maktabah', senarai: 'senarai', kitab: 'kitab', teks: 'teks', pdf: 'pdf', simpanan: 'simpanan', nota: 'simpanan', sejarah: 'simpanan', profil: 'profil', talaqqi: 'talaqqi' };
 const NAV = { senarai: 'maktabah', kitab: 'maktabah', teks: 'maktabah', pdf: 'maktabah', sejarah: 'simpanan' };
 const INDUK = { senarai: '#maktabah', kitab: '#senarai', pdf: '#maktabah', baca: '#pdf' };
+let talaqqi; // modul dimuat hanya apabila dibuka
 
 function laluan() {
   jejak();
@@ -242,6 +245,7 @@ function laluan() {
   laluanKini = [v, id, n].filter(Boolean).join('/');
   tutupPembaca();
   if (v !== 'teks') tutupTeks();
+  if (v !== 'talaqqi') talaqqi?.tutup();
   if (v === 'baca') { $('utama').hidden = true; return bukaPembaca(id, n); }
   if (v === 'teks') {
     const sah = kitab.find(b => b.teks && b.id === id) || kitab.find(b => b.teks);
@@ -265,6 +269,8 @@ function laluan() {
   if (v === 'kitab') paparKitab(id);
   if (SEKSYEN[v] === 'simpanan') paparSimpanan(v);
   if (v === 'profil') paparProfil();
+  if (v === 'talaqqi') import('./talaqqi/js/app.js').then(m => { talaqqi = m; if (laluanKini.split('/')[0] === 'talaqqi') return m.buka(); })
+    .catch(() => mesej('Talaqqi gagal dimuatkan. Semak sambungan dan cuba lagi.'));
   segar().then(() => { if (laluanKini === 'profil') paparProfil(); });
 }
 
@@ -280,7 +286,7 @@ $('import').onclick = () => pilihFail(null);
 $('tukar-tema').onclick = () => setTema(document.documentElement.dataset.tema === 'gelap' ? 'terang' : 'gelap');
 for (const b of document.querySelectorAll('.balik')) b.onclick = () => {
   const [v, id, n] = laluanKini.split('/');
-  kembali(v === 'teks' ? (n ? '#teks/' + id : '#utama') : INDUK[v] || '#utama');
+  kembali(v === 'teks' ? (n ? '#teks/' + id : '#utama') : v === 'talaqqi' && id ? '#talaqqi' : INDUK[v] || '#utama');
 };
 addEventListener('simpan-gagal', () => mesej('Tidak dapat disimpan. Ruang peranti penuh atau pelayar dalam mod peribadi.'));
 

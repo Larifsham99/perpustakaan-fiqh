@@ -299,3 +299,6 @@ dialog label .medan{margin-top:.3rem;font-weight:400}
 @media(min-width:1000px) and (max-width:1279px){.petak a{padding-inline:.8rem;gap:.7rem;font-size:1.1rem}.petak img{margin-left:0;width:4.2rem;height:4.2rem}.petak .anak{display:none}}
 @media(min-width:1280px){.wira::before{-webkit-mask:none;mask:none}}
 [data-tema=gelap] .sisi-atas img{filter:brightness(1.7)}
+
+body.talaqqi-rakam #nav,body.talaqqi-rakam #v-talaqqi>.palang{display:none}
+[data-tema=gelap] #talaqqi{--merah:#ff8f8f}
