@@ -1,5 +1,7 @@
-// Naikkan VERSI apabila vendor/ atau senarai FAIL berubah. Fail lain dikemas kini sendiri semasa dalam talian.
-const VERSI = 'fiqah-v10';
+// Semasa deploy, VERSI di bawah diganti dengan ID commit (lihat .github/workflows), jadi setiap terbitan mempunyai
+// cache lengkapnya sendiri dan fail boleh dihidang terus dari peranti tanpa menunggu rangkaian.
+const VERSI = 'fiqah-dev';
+const DITERBIT = VERSI !== 'fiqah-' + 'dev';
 const FONT = ['FoxitDingbats.pfb', 'FoxitFixed.pfb', 'FoxitFixedBold.pfb', 'FoxitFixedBoldItalic.pfb', 'FoxitFixedItalic.pfb', 'FoxitSerif.pfb', 'FoxitSerifBold.pfb', 'FoxitSerifBoldItalic.pfb', 'FoxitSerifItalic.pfb', 'FoxitSymbol.pfb', 'LiberationSans-Bold.ttf', 'LiberationSans-BoldItalic.ttf', 'LiberationSans-Italic.ttf', 'LiberationSans-Regular.ttf'];
 const FAIL = ['./', 'index.html', 'style.css', 'app.js', 'db.js', 'reader.js', 'teks.js', 'baris.js', 'ui.js', 'simpan.js', 'books.json', 'kitab/safinah-al-naja.json', 'kitab/safinah-al-naja.baris.json', 'kitab/al-muqaddimah-al-hadramiyyah.json', 'kitab/matan-abi-syuja.json', 'kitab/matan-abi-syuja.baris.json', 'manifest.webmanifest',
   ...['gaya.css', 'js/app.js', 'js/db.js', 'js/gemini.js', 'js/istilah.js', 'js/loghat.js', 'js/mp3.js', 'js/otak.js', 'js/pekerja-audio.js', 'js/pemotong.js', 'js/quran.js', 'js/rakam.js', 'js/teks.js', 'vendor/lamejs.js', 'vendor/quran.json'].map(f => 'talaqqi/' + f),
@@ -9,7 +11,7 @@ const FAIL = ['./', 'index.html', 'style.css', 'app.js', 'db.js', 'reader.js', '
   'vendor/pdfjs/pdf.min.js', 'vendor/pdfjs/pdf.worker.min.js', ...FONT.map(f => 'vendor/pdfjs/standard_fonts/' + f)];
 
 self.addEventListener('install', e => e.waitUntil(
-  caches.open(VERSI).then(c => c.addAll(FAIL.map(f => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting())));
+  caches.open(VERSI).then(c => c.addAll(FAIL.map(f => new Request(f, { cache: 'no-cache' })))).then(() => self.skipWaiting())));
 
 self.addEventListener('activate', e => e.waitUntil(
   caches.keys().then(k => Promise.all(k.filter(n => n.startsWith('fiqah-') && n !== VERSI).map(n => caches.delete(n)))).then(() => self.clients.claim())));
@@ -23,14 +25,14 @@ self.addEventListener('fetch', e => {
 async function jawab(e, url) {
   const c = await caches.open(VERSI);
   const ada = await c.match(e.request, { ignoreSearch: true });
-  if (ada && /\/(vendor|icons)\//.test(url.pathname)) return ada;
+  if (ada && (DITERBIT || /\/(vendor|icons)\//.test(url.pathname))) return ada;
   const rangkaian = fetch(e.request, { cache: 'no-cache' }).then(async r => {
     if (r.ok && ada) await c.put(e.request, r.clone());
     return r;
   });
   if (!ada) return rangkaian;
   e.waitUntil(rangkaian.catch(() => {}));
-  // Rangkaian dahulu, tetapi jangan tunggu lama pada talian perlahan.
+  // Pembangunan setempat: rangkaian dahulu, tetapi jangan tunggu lama pada talian perlahan.
   return Promise.race([
     rangkaian.then(r => r.ok ? r : ada, () => ada),
     new Promise(ok => setTimeout(ok, 2500, ada)),

@@ -1,7 +1,7 @@
 import { senaraiPdf, tambahPdf, padamPdf } from './db.js';
 import { bukaPembaca, tutupPembaca } from './reader.js';
 import { bukaTeks, tutupTeks, borangNota, tetapanBaca } from './teks.js';
-import { $, el, ikon, ringkas, mesej, lembar, tutupLembar, tarikh, jejak, kembali, setTema, temaKini, TEMA } from './ui.js';
+import { $, el, ikon, ringkas, mesej, lembar, tutupLembar, tarikh, jejak, pulihTatal, kembali, undur, setTema, temaKini, TEMA } from './ui.js';
 import { ambil, kemas, catat, togolTanda, pautanRujukan, lupakanPdf } from './simpan.js';
 
 const TAHAP = ['Semua', 'Asas', 'Pertengahan', 'Lanjutan', 'Rujukan', 'Moden'];
@@ -123,14 +123,20 @@ function paparPdf() {
   if (!pdfs.length) $('senarai-pdf').append(kosong('Belum ada PDF. Muat turun melalui "Buka sumber" pada halaman kitab, kemudian tekan "Simpan PDF saya".'));
 }
 
+let pdfsKini; // senarai PDF yang terakhir dilukis
 async function segar() {
   try { pdfs = (await senaraiPdf()).sort((a, b) => b.masa - a.masa); }
   catch { mesej('Simpanan peranti tidak dapat dibuka. Elakkan mod peribadi pelayar.'); }
+  // Halaman sudah dilukis oleh laluan(); lukis semula hanya jika PDF berubah.
+  const kunci = JSON.stringify(pdfs);
+  if (kunci === pdfsKini) return;
+  pdfsKini = kunci;
   paparRak();
   const [v, id] = laluanKini.split('/');
   if (v === 'senarai') paparSenarai();
   if (v === 'pdf') paparPdf();
   if (v === 'kitab') paparKitab(id);
+  if (v === 'profil') paparProfil();
 }
 
 function pilihFail(id) {
@@ -249,7 +255,7 @@ function laluan() {
   if (v === 'teks') {
     const sah = kitab.find(b => b.teks && b.id === id) || kitab.find(b => b.teks);
     laluanKini = `teks/${sah?.id}/${n || ''}`;
-    if (sah) bukaTeks(sah.id, sah.id === id ? n : '').catch(() => {
+    if (sah) bukaTeks(sah.id, sah.id === id ? n : '').then(() => { if (undur) pulihTatal(); }).catch(() => {
       tutupTeks(); $('utama').hidden = false;
       mesej('Teks kitab gagal dimuatkan. Semak sambungan dan cuba lagi.');
     });
@@ -270,7 +276,9 @@ function laluan() {
   if (v === 'profil') paparProfil();
   if (v === 'talaqqi') import('./talaqqi/js/app.js').then(m => { talaqqi = m; if (laluanKini.split('/')[0] === 'talaqqi') return m.buka(); })
     .catch(() => mesej('Talaqqi gagal dimuatkan. Semak sambungan dan cuba lagi.'));
-  segar().then(() => { if (laluanKini === 'profil') paparProfil(); });
+  if (v === 'pdf' && pdfsKini !== undefined) paparPdf();
+  if (undur && dulu !== laluanKini) pulihTatal(); // selepas kandungan dilukis
+  segar();
 }
 
 $('cari').oninput = paparSenarai;

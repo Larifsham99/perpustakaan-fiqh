@@ -1,5 +1,5 @@
 // Kitab teks penuh (kitab/<id>.json): daftar isi, carian dan pembaca fasal.
-import { $, el, ikon, ringkas, lembar, tutupLembar, mesej, setTema, gantiLaluan } from './ui.js';
+import { $, el, ikon, ringkas, lembar, tutupLembar, mesej, setTema, gantiLaluan, undur } from './ui.js';
 import { ambil, kemas, adaTanda, togolTanda, catat, simpanNota, padamNota, notaUntuk, warnaUntuk, tambahWarna, buangWarna } from './simpan.js';
 import { keBerbaris, keGundul } from './baris.js';
 
@@ -42,6 +42,12 @@ function petik(g, kata) {
   return `${g.bab.nama}: ${mula ? '…' : ''}${t.slice(mula, i + 80)}…`;
 }
 
+const butangSambung = () => {
+  const akhir = k.fasal.find(g => g.n === +localStorage['fasal-' + k.id]);
+  return akhir && el('a', { id: 'sambung-isi', className: 'butang utama penuh', href: `#teks/${k.id}/${akhir.n}`, textContent: 'Sambung: ' + akhir.tajuk });
+};
+
+let isiKini; // laluan daftar isi yang sedang terlukis
 function paparIsi(bab) {
   const kata = ringkas($('cari-teks').value).split(' ').filter(Boolean);
   if (kata.length) {
@@ -50,10 +56,9 @@ function paparIsi(bab) {
     $('isi').replaceChildren(el('ul', { className: 'isi' }, ...hasil.map(g => pautan(g, petik(g, kata)))));
     return;
   }
-  const akhir = k.fasal.find(g => g.n === +localStorage['fasal-' + k.id]);
   $('kiraan-teks').textContent = `${k.bab.length} bahagian, ${k.fasal.length} fasal`;
   $('isi').replaceChildren(...[
-    akhir && !bab && el('a', { className: 'butang utama penuh', href: `#teks/${k.id}/${akhir.n}`, textContent: 'Sambung: ' + akhir.tajuk }),
+    !bab && butangSambung(),
     ...k.bab.map(b => el('details', { open: b === bab, className: 'w-' + warnaBab(b) },
       el('summary', {}, el('span', { textContent: b.nama }), el('span', { className: 'arab', lang: 'ar', dir: 'rtl', textContent: b.arab })),
       el('ul', { className: 'isi' }, ...b.fasal.map(g => pautan(g))))),
@@ -236,11 +241,13 @@ export async function bukaTeks(id, n = '') {
   $('utama').hidden = !!f;
   if (f) return paparFasal();
   const bab = /^b\d+$/.test(n) && k.bab[n.slice(1)];
-  if (bab) $('cari-teks').value = '';
   $('tajuk-teks').textContent = k.nama;
   $('arab-teks').textContent = k.arab;
   $('amaran').hidden = k.disemak;
   $('cari-teks').oninput = () => paparIsi();
-  paparIsi(bab);
+  // Kembali dari fasal: kekalkan bab yang terbuka dan hasil carian supaya tempat tatal tidak hilang.
+  if (undur && isiKini === `${id}/${n}`) $('sambung-isi')?.replaceWith(butangSambung());
+  else { if (bab) $('cari-teks').value = ''; paparIsi(bab); }
+  isiKini = `${id}/${n}`;
   if (fokusCari) { fokusCari = false; $('cari-teks').focus(); }
 }

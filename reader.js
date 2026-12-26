@@ -96,12 +96,14 @@ function kawalan(aktif) {
   $('zum-asal').textContent = Math.round(zum * 100) + '%';
 }
 
-async function lukis() {
+// Muka baharu dilukis pada kanvas berasingan; muka lama kekal kelihatan sehingga ia siap.
+async function lukis(keAtas = false) {
   if (!pdf) return;
-  const g = ++giliran, kotak = $('kanvas-kotak'), kanvas = $('kanvas');
+  const g = ++giliran, kotak = $('kanvas-kotak'), lama = $('kanvas'), kanvas = document.createElement('canvas');
   kawalan(true);
   if (lukisan) { lukisan.cancel(); await lukisan.promise.catch(() => {}); }
   if (g !== giliran) return;
+  lama.className = 'menunggu';
   try {
     const m = await pdf.getPage(halaman);
     if (g !== giliran) return;
@@ -117,10 +119,17 @@ async function lukis() {
     kanvas.style.height = Math.floor(paparan.height) + 'px';
     lukisan = m.render({ canvasContext: kanvas.getContext('2d'), viewport: vp });
     await lukisan.promise;
-    if (g === giliran) $('status-pdf').textContent = '';
+    if (g !== giliran) { kanvas.width = 0; return; }
+    kanvas.id = 'kanvas';
+    lama.replaceWith(kanvas);
+    lama.width = lama.height = 0; // lepaskan memori segera (Safari iOS)
+    if (keAtas) kotak.scrollTop = 0;
+    $('status-pdf').textContent = '';
   } catch (e) {
+    kanvas.width = 0;
     if (g !== giliran || e.name === 'RenderingCancelledException') return;
     console.error(e);
+    lama.width = lama.height = 0;
     $('status-pdf').textContent = 'Muka surat ini tidak dapat dipaparkan.';
   }
 }
@@ -130,10 +139,9 @@ function pergi(n) {
   n = Math.round(n);
   if (!(n >= 1)) { $('ms').value = halaman; return; }
   halaman = Math.min(n, pdf.numPages);
-  $('kanvas-kotak').scrollTop = 0;
   kemasInfo(info.id, { halaman }).catch(() => {});
   rekod();
-  lukis();
+  lukis(true);
 }
 
 function setZum(z) {
@@ -166,5 +174,5 @@ addEventListener('resize', () => {
   if (innerWidth === lebar) return; // papan kekunci telefon hanya mengubah tinggi
   lebar = innerWidth;
   clearTimeout(tangguh);
-  tangguh = setTimeout(lukis, 200);
+  tangguh = setTimeout(() => lukis(), 200);
 });

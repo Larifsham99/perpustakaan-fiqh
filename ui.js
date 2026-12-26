@@ -47,12 +47,20 @@ export const tarikh = m => FORMAT.format(m);
 
 // Kedudukan dalam sejarah pelayar, supaya "Kembali" tidak keluar daripada aplikasi.
 let dalam = history.state?.d ?? 0, ganti = false;
+export let undur = false; // benar apabila pengguna kembali ke halaman yang sudah dilawati
 history.replaceState({ d: dalam }, '');
 export function jejak() {
+  undur = history.state?.d !== undefined;
+  if (undur) tatal.set(dalam, scrollY);
   if (history.state?.d === undefined) history.replaceState({ d: ganti ? dalam : dalam + 1 }, '');
   dalam = history.state.d;
   ganti = false;
 }
+// Kedudukan tatal setiap halaman yang dilawati. Disimpan semasa klik kerana pelayar boleh menatal ke #id sebelum hashchange.
+history.scrollRestoration = 'manual';
+const tatal = new Map();
+document.addEventListener('click', () => tatal.set(dalam, scrollY), true);
+export const pulihTatal = () => scrollTo(0, undur && tatal.get(dalam) || 0);
 export const gantiLaluan = h => { if (location.hash === h) return; ganti = true; location.replace(h); };
 export const kembali = lalai => { if (dalam > 0) history.back(); else gantiLaluan(lalai); };
 

@@ -15,7 +15,7 @@
 [data-tema=gelap]{color-scheme:dark;--kepala:#0b3f8f;--dasar:#0b1226;--latar:#121b34;--pasir:#1d294a;--dakwat:#e9eefb;--pudar:#a5b2d3;--garis:#2c3a61;--tekan:#7db4ff;--atas-tekan:#0b1226;--lembut:#22386b;--warna:#75591a;--bar:#080d1c;--wt:#7db4ff;--bayang:0 6px 20px rgb(0 0 0/.35)}
 [data-tema=gelap] .w-biru{--wt:#7db4ff}[data-tema=gelap] .w-hijau{--wt:#74d492}[data-tema=gelap] .w-kuning{--wt:#ffc94d}
 [data-tema=gelap] .w-ungu{--wt:#f09ad6}[data-tema=gelap] .w-hitam{--wt:#c5cef0}[data-tema=gelap] .w-oren{--wt:#ffa27d}
-*{box-sizing:border-box}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 [hidden]{display:none!important}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--dasar);color:var(--dakwat);font:1rem/1.5 "Noto Sans",system-ui,sans-serif;overflow-wrap:anywhere}
@@ -76,7 +76,7 @@ input,textarea{font:inherit;color:inherit}
 .petak .ikon{width:2.1rem;height:2.1rem;margin-inline:.2rem}
 .petak .anak{display:none}
 @media(max-width:480px){.petak a{padding-inline:.5rem;gap:.45rem;font-size:.96rem}.petak img{width:3.1rem;height:3.1rem}}
-.petak a:active{transform:scale(.97)}
+.petak a:active,.kulit:active,.sambung:active,.butang:active{transform:scale(.97)}
 .sambung{display:flex;align-items:center;gap:.9rem;margin-top:.9rem;padding:.8rem;text-decoration:none}
 .sambung .kulit{width:3.6rem}
 .sambung>div{flex:1;min-width:0}
@@ -194,7 +194,7 @@ summary .arab{color:var(--wt);font-size:1.3rem;line-height:1.5}
 .pembaca{position:fixed;inset:0;--kepala:var(--w);--atas-kepala:var(--aw);display:flex;flex-direction:column;background:var(--bar)}
 .pembaca .palang{gap:.1rem;background-image:none;min-height:0;padding-bottom:.6rem}
 .pembaca .palang h1{font:600 1.05rem/1.3 "Noto Sans",sans-serif;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-#badan{flex:1;min-height:0;overflow:auto;background:var(--latar);padding:1.2rem max(1.1rem,calc((100% - 42rem)/2)) 2rem;line-height:1.75;outline-offset:-3px}
+#badan{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;background:var(--latar);padding:1.2rem max(1.1rem,calc((100% - 42rem)/2)) 2rem;line-height:1.75;outline-offset:-3px}
 .bingkai{position:relative;width:fit-content;min-width:min(17rem,80%);max-width:92%;margin:0 auto 1.1rem;padding:.35rem 2.4rem;text-align:center;border-block:1.5px solid var(--wt);font:700 1.5rem/1.6 var(--naskh)}
 .bingkai::before,.bingkai::after{content:"";position:absolute;top:50%;width:2rem;height:2rem;border:1.5px solid var(--wt);transform:translateY(-50%) rotate(45deg);background:radial-gradient(circle,var(--wt) 3px,transparent 4px),var(--latar);left:-1rem}
 .bingkai::after{left:auto;right:-1rem}
@@ -214,9 +214,10 @@ mark{background:var(--warna);color:inherit;border-radius:3px;cursor:pointer}
 .deret button{min-width:56px;min-height:46px;padding:0;display:inline-grid;place-items:center;font-weight:600;border-radius:10px}
 .deret button[aria-pressed=true]{color:var(--emas)}
 .muka{display:flex;align-items:center}
-#kanvas-kotak{flex:1;min-height:0;overflow:auto;background:#d9d2c3;outline-offset:-3px}
+#kanvas-kotak{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;background:#d9d2c3;outline-offset:-3px}
 [data-tema=gelap] #kanvas-kotak{background:#0c1613}
 #kanvas{display:block;margin:auto;background:#fff}
+#kanvas.menunggu{opacity:.45;transition:opacity .2s .25s}
 #status-pdf{text-align:center;padding:1rem}
 #status-pdf:empty{display:none}
 #ms{width:4rem;height:38px;text-align:center;border:1px solid rgb(255 255 255/.35);border-radius:8px;background:none;appearance:textfield;-moz-appearance:textfield}
@@ -226,7 +227,13 @@ mark{background:var(--warna);color:inherit;border-radius:3px;cursor:pointer}
 /* Lembar bawah */
 dialog{width:min(100%,34rem);max-width:none;max-height:88dvh;margin:auto auto 0;border:0;border-radius:22px 22px 0 0;background:var(--latar);color:inherit;padding:1.2rem 1.2rem calc(1.2rem + env(safe-area-inset-bottom));overflow:auto}
 dialog::backdrop{background:rgb(4 24 18/.6)}
-@media(prefers-reduced-motion:no-preference){dialog[open]{animation:naik .22s ease-out}}
+@media(prefers-reduced-motion:no-preference){
+  dialog[open]{animation:naik .22s ease-out}
+  /* Kelegapan sahaja: transform akan mengubah kedudukan elemen fixed di dalamnya */
+  main>section,.pembaca{animation:muncul .16s ease-out}
+  .petak a,.kulit,.sambung,.butang{transition:transform .12s}
+}
+@keyframes muncul{from{opacity:0}}
 @keyframes naik{from{transform:translateY(40%)}}
 .lembar-kepala{display:flex;align-items:center;justify-content:space-between;margin-bottom:.6rem}
 .lembar-kepala h2{font:700 1.2rem/1.3 var(--serif)}
