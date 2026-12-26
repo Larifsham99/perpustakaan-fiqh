@@ -1,16 +1,19 @@
 const STOR = { kelas: 'id', segmen: ['kelasId', 'no'], audio: ['kelasId', 'no'], akhir: ['kelasId', 'blok'], ingatan: 'id' };
-let janji;
+// Pangkalan data berasingan. TalaqqiPro dan perpustakaan-fiqh berkongsi 'talaqqipro' pada domain yang sama;
+// menaikkan versinya akan menghalang app yang belum dikemas kini daripada membuka kelas.
+const STOR_KITAB = { kitab: 'id', muka: ['kitabId', 'no'], gambar: ['kitabId', 'no'] };
+const janji = {};
 
-function buka() {
-  return (janji ||= new Promise((ok, gagal) => {
-    const r = indexedDB.open('talaqqipro', 1);
-    r.onupgradeneeded = () => Object.entries(STOR).forEach(([n, keyPath]) => r.result.createObjectStore(n, { keyPath }));
+function buka(nama, senarai) {
+  return (janji[nama] ||= new Promise((ok, gagal) => {
+    const r = indexedDB.open(nama, 1);
+    r.onupgradeneeded = () => Object.entries(senarai).forEach(([n, keyPath]) => r.result.createObjectStore(n, { keyPath }));
     r.onsuccess = () => ok(r.result);
-    r.onerror = () => { janji = null; gagal(r.error); };
+    r.onerror = () => { janji[nama] = null; gagal(r.error); };
   }));
 }
 async function tx(stor, mod, buat) {
-  const db = await buka();
+  const db = await ([stor].flat()[0] in STOR_KITAB ? buka('talaqqipro-kitab', STOR_KITAB) : buka('talaqqipro', STOR));
   return new Promise((ok, gagal) => {
     const t = db.transaction(stor, mod);
     const r = buat(t);
@@ -43,12 +46,25 @@ export const buangKelas = (id) => tx(['kelas', 'segmen', 'audio', 'akhir'], 'rea
 });
 export const buangAudio = (id) => tx('audio', 'readwrite', (t) => { t.objectStore('audio').delete(julat(id)); });
 
+// Muka dan gambarnya mesti masuk bersama.
+export const simpanMuka = (muka, data) => tx(['muka', 'gambar'], 'readwrite', (t) => {
+  t.objectStore('muka').put(muka);
+  t.objectStore('gambar').put({ kitabId: muka.kitabId, no: muka.no, data });
+});
+export const buangMuka = (id, no) => tx(['muka', 'gambar'], 'readwrite', (t) => { for (const s of ['muka', 'gambar']) t.objectStore(s).delete([id, no]); });
+export const buangKitab = (id) => tx(['kitab', 'muka', 'gambar'], 'readwrite', (t) => {
+  t.objectStore('kitab').delete(id);
+  for (const s of ['muka', 'gambar']) t.objectStore(s).delete(julat(id));
+});
+
+const SANDAR = ['kelas', 'segmen', 'akhir', 'ingatan'], SANDAR_KITAB = ['kitab', 'muka'];
 export async function sandaran() {
-  const [kelas, segmen, akhir, ingatan] = await Promise.all(['kelas', 'segmen', 'akhir', 'ingatan'].map((s) => semua(s)));
-  return { app: 'talaqqipro', versi: 1, kelas, segmen, akhir, ingatan };
+  const nama = [...SANDAR, ...SANDAR_KITAB];
+  const isi = await Promise.all(nama.map((s) => semua(s)));
+  return { app: 'talaqqipro', versi: 2, ...Object.fromEntries(nama.map((s, i) => [s, isi[i]])) };
 }
-export function pulih(d) {
+export async function pulih(d) {
   if (d?.app !== 'talaqqipro' || !Array.isArray(d.kelas)) throw new Error('Fail ini bukan sandaran TalaqqiPro.');
-  const s = ['kelas', 'segmen', 'akhir', 'ingatan'];
-  return tx(s, 'readwrite', (t) => { for (const n of s) for (const v of d[n] || []) t.objectStore(n).put(v); });
+  for (const s of [SANDAR, SANDAR_KITAB])
+    await tx(s, 'readwrite', (t) => { for (const n of s) for (const v of d[n] || []) t.objectStore(n).put(v); });
 }

@@ -56,7 +56,7 @@ function paparRak() {
   if (kunci === rakKini) return;
   rakKini = kunci;
   const adaTahap = t => ada.some(b => b.tahap === t), rak = b => kulit(b, '#kitab/' + b.id, true);
-  $('kategori').replaceChildren(...KATEGORI.filter(([, t]) => adaTahap(t)).map(([i, t]) => petak(i, t, '#senarai/' + t, WARNA_TAHAP[t])), petak('pdf', 'PDF Saya', '#pdf', 'hitam'));
+  $('kategori').replaceChildren(...KATEGORI.filter(([, t]) => adaTahap(t)).map(([i, t]) => petak(i, t, '#senarai/' + t, WARNA_TAHAP[t])), petak('pdf', 'PDF Saya', '#pdf', 'hitam'), petak('pena', 'Kitab Saya', '#talaqqi/kitab', 'hitam'));
   $('rak-asas').replaceChildren(...ada.filter(b => b.tahap === 'Asas').map(rak));
   $('rak-pilihan').replaceChildren(...ada.map(rak));
   if (ada.length) $('bil-kitab').textContent = `${ada.length} Kitab`;
@@ -210,8 +210,8 @@ function paparProfil() {
     item('info', 'Maklumat aplikasi', () => lembar('Maklumat aplikasi',
       el('p', { textContent: 'Maktabah Kitab Pondok ialah senarai kitab fiqah mazhab Syafie dengan pembaca teks dan PDF yang berfungsi tanpa Internet.' }),
       el('p', { textContent: "Terjemahan dan huraian kitab teks penuh belum disemak oleh guru agama. Guna sebagai bantuan belajar, bukan fatwa. Untuk masalah sebenar, rujuk ustaz atau pejabat mufti." }),
-      el('p', { textContent: 'Profil, bookmark, nota, PDF dan rakaman talaqqi disimpan dalam peranti ini. Semuanya hilang jika data pelayar dipadam.' }),
-      el('p', { textContent: 'Pengajian talaqqi memerlukan Internet dan kunci Gemini anda sendiri untuk transkrip dan dhobit. Audio kelas dihantar kepada Google, dan Google boleh menggunakan data tier percuma untuk menambah baik produknya. Jangan rakam perkara sulit.' }))),
+      el('p', { textContent: 'Profil, bookmark, nota, PDF, gambar kitab dan rakaman talaqqi disimpan dalam peranti ini. Semuanya hilang jika data pelayar dipadam.' }),
+      el('p', { textContent: 'Pengajian talaqqi memerlukan Internet dan kunci Gemini anda sendiri untuk transkrip dan dhobit. Kitab Saya juga memerlukannya untuk membaca gambar muka kitab. Audio kelas dan gambar itu dihantar kepada Google, dan Google boleh menggunakan data tier percuma untuk menambah baik produknya. Jangan rakam atau ambil gambar perkara sulit.' }))),
     item('bantuan', 'Bantuan', () => lembar('Bantuan',
       el('h3', { textContent: 'Highlight ayat' }), el('p', { textContent: 'Tekan lama pada ayat untuk memilihnya, kemudian tekan Highlight. Tekan ayat yang berwarna untuk membuangnya.' }),
       el('h3', { textContent: 'Baca PDF tanpa Internet' }), el('p', { textContent: 'Buka halaman kitab, tekan "Buka sumber di archive.org" dan muat turun PDF. Kemudian tekan "Import PDF" pada halaman kitab yang sama.' }),

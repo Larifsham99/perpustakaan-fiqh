@@ -10,6 +10,7 @@ PWA senarai kitab fiqah mazhab Syafie dengan pembaca PDF luar talian. HTML/CSS/J
 - Teks penuh: `kitab/<id>.json`, diaktifkan dengan `"teks": true` dalam `books.json` dan disenaraikan dalam `FAIL` di `sw.js`. Tukar `disemak` kepada `true` selepas guru menyemaknya.
 - Teks berbaris: `kitab/<id>.baris.json`, diaktifkan dengan `"baris": true` dalam `kitab/<id>.json`. Hurufnya mesti sama tepat dengan teks gundul; semak dengan `node --test uji/*.mjs`. Tempat yang perlu dirujuk kepada guru ada dalam `docs/semakan-baris.md`; tukar `disemak` kepada `true` selepas guru mengesahkannya.
 - Pengajian talaqqi (`#talaqqi`): rakam kelas, transkrip dan dhobit, dalam folder `talaqqi/`. Berasal daripada repo `talaqqipro`; rekod penuh ada dalam `docs/REKOD-PENUH.md` repo itu. Audio dihantar kepada Gemini dengan kunci pengguna, yang disimpan dalam peranti. **Jangan letak kunci dalam repo ini.** Kelas disimpan dalam IndexedDB `talaqqipro`, dikongsi dengan app TalaqqiPro pada domain yang sama.
+- Kitab Saya (`#talaqqi/kitab`): gambar muka kitab yang kurang masyhur disalin menjadi teks untuk dibaca, dicari dan dirujuk ketika transkrip. Disimpan dalam IndexedDB `talaqqipro-kitab`. Jangan naikkan versi `talaqqipro`; app TalaqqiPro yang berasingan akan gagal membukanya.
 - `talaqqi/vendor`: teks Al-Quran daripada quranenc.com melalui quran-json 3.1.2 (CC BY 4.0, tidak diubah) dan `@breezystack/lamejs` (LGPL 3.0).
 - Repo ini tidak mengandungi PDF. PDF pengguna kekal dalam IndexedDB peranti.
 - pdf.js 4.10.38 (Apache-2.0) disimpan dalam `vendor/pdfjs`.
