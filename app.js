@@ -197,7 +197,6 @@ function paparProfil() {
   const item = (i, t, buka, kanan) => el('li', {}, el(typeof buka === 'string' ? 'a' : 'button', typeof buka === 'string' ? { href: buka } : { onclick: buka },
     ikon(i), el('span', { textContent: t }), kanan && el('small', { textContent: kanan }), ikon('lagi')));
   $('menu-profil').replaceChildren(
-    item('pena', 'Pengajian talaqqi', '#talaqqi'),
     item('jam', 'Riwayat bacaan', '#sejarah'),
     item('pdf', 'PDF saya', '#pdf', pdfs.length ? String(pdfs.length) : ''),
     item('gear', 'Tetapan pembacaan', tetapanBaca),
@@ -231,7 +230,7 @@ $('ubah-profil').onclick = () => {
 
 /* Laluan */
 const SEKSYEN = { utama: 'utama', maktabah: 'maktabah', senarai: 'senarai', kitab: 'kitab', teks: 'teks', pdf: 'pdf', simpanan: 'simpanan', nota: 'simpanan', sejarah: 'simpanan', profil: 'profil', talaqqi: 'talaqqi' };
-const NAV = { senarai: 'maktabah', kitab: 'maktabah', teks: 'maktabah', pdf: 'maktabah', sejarah: 'simpanan' };
+const NAV = { senarai: 'maktabah', kitab: 'maktabah', teks: 'maktabah', pdf: 'maktabah', nota: 'simpanan', sejarah: 'simpanan' };
 const INDUK = { senarai: '#maktabah', kitab: '#senarai', pdf: '#maktabah', baca: '#pdf' };
 let talaqqi; // modul dimuat hanya apabila dibuka
 
